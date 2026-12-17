@@ -10,6 +10,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -19,6 +20,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        listaDePalavras = carregarPalavras(this)   // carrega o banco
         setContent {
             DieArtikelTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
@@ -29,12 +31,14 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// As telas que o app tem
 enum class Tela { INICIO, QUIZ, FINAL }
 
-// O "porteiro": decide qual tela aparece
 @Composable
 fun DieArtikelApp(modifier: Modifier = Modifier) {
+    // Abre o caderninho de progresso uma vez
+    val context = LocalContext.current
+    val progresso = remember { Progresso(context) }
+
     var tela by remember { mutableStateOf(Tela.INICIO) }
 
     var palavrasDaSessao by remember { mutableStateOf(listOf<Palavra>()) }
@@ -58,6 +62,7 @@ fun DieArtikelApp(modifier: Modifier = Modifier) {
             TelaQuiz(
                 palavrasDisponiveis = palavrasDaSessao,
                 quantidade = quantidade,
+                progresso = progresso,
                 aoTerminar = { acertos, total ->
                     acertosFinal = acertos
                     totalFinal = total
@@ -71,7 +76,7 @@ fun DieArtikelApp(modifier: Modifier = Modifier) {
             acertos = acertosFinal,
             total = totalFinal,
             aoJogarDeNovo = {
-                rodada++              // mesmas escolhas, novo sorteio
+                rodada++
                 tela = Tela.QUIZ
             },
             aoVoltarInicio = { tela = Tela.INICIO },
@@ -84,11 +89,12 @@ fun DieArtikelApp(modifier: Modifier = Modifier) {
 fun TelaQuiz(
     palavrasDisponiveis: List<Palavra>,
     quantidade: Int,
+    progresso: Progresso,
     aoTerminar: (acertos: Int, total: Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // Embaralha só as palavras das categorias escolhidas
-    val palavras = remember { palavrasDisponiveis.shuffled().take(quantidade) }
+    // Sorteio inteligente: as erradas têm mais chance
+    val palavras = remember { progresso.sortear(palavrasDisponiveis, quantidade) }
 
     var indice by remember { mutableIntStateOf(0) }
     var acertos by remember { mutableIntStateOf(0) }
@@ -141,7 +147,9 @@ fun TelaQuiz(
                     onClick = {
                         if (!respondeu) {
                             respostaEscolhida = artigo
-                            if (artigo == palavraAtual.artigo) acertos++
+                            val acertou = artigo == palavraAtual.artigo
+                            if (acertou) acertos++
+                            progresso.registrarResposta(palavraAtual, acertou)   // anota no caderninho
                         }
                     },
                     colors = ButtonDefaults.buttonColors(containerColor = cor)
