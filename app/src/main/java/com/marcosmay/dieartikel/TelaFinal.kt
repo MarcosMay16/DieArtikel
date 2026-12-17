@@ -15,11 +15,11 @@ fun TelaFinal(
     acertos: Int,
     total: Int,
     aoJogarDeNovo: () -> Unit,
+    aoVoltarInicio: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val porcentagem = acertos * 100 / total
 
-    // Escolhe o título e a mensagem conforme o resultado
     val (titulo, mensagem) = when {
         porcentagem >= 90 -> "Ausgezeichnet! 🏆" to "Você está dominando os artigos!"
         porcentagem >= 70 -> "Sehr gut! 👏" to "Mais um pouco e você chega lá."
@@ -55,6 +55,9 @@ fun TelaFinal(
         Button(onClick = aoJogarDeNovo) {
             Text("Jogar de novo", fontSize = 18.sp)
         }
+        Spacer(modifier = Modifier.height(8.dp))
+        OutlinedButton(onClick = aoVoltarInicio) {
+            Text("Voltar ao início", fontSize = 18.sp)
+        }
     }
 }
-

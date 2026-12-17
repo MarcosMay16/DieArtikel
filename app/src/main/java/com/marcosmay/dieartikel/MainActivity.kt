@@ -29,49 +29,66 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// Decide qual tela aparece: o quiz ou a tela final
+// As telas que o app tem
+enum class Tela { INICIO, QUIZ, FINAL }
+
+// O "porteiro": decide qual tela aparece
 @Composable
 fun DieArtikelApp(modifier: Modifier = Modifier) {
-    val quantidade = 10
+    var tela by remember { mutableStateOf(Tela.INICIO) }
 
-    var terminou by remember { mutableStateOf(false) }
+    var palavrasDaSessao by remember { mutableStateOf(listOf<Palavra>()) }
+    var quantidade by remember { mutableIntStateOf(10) }
     var acertosFinal by remember { mutableIntStateOf(0) }
     var totalFinal by remember { mutableIntStateOf(0) }
     var rodada by remember { mutableIntStateOf(0) }
 
-    if (terminou) {
-        TelaFinal(
-            acertos = acertosFinal,
-            total = totalFinal,
-            aoJogarDeNovo = {
-                terminou = false
-                rodada++   // nova rodada = novo sorteio
+    when (tela) {
+        Tela.INICIO -> TelaInicial(
+            aoComecar = { palavras, qtd ->
+                palavrasDaSessao = palavras
+                quantidade = qtd
+                rodada++
+                tela = Tela.QUIZ
             },
             modifier = modifier
         )
-    } else {
-        key(rodada) {
+
+        Tela.QUIZ -> key(rodada) {
             TelaQuiz(
+                palavrasDisponiveis = palavrasDaSessao,
                 quantidade = quantidade,
                 aoTerminar = { acertos, total ->
                     acertosFinal = acertos
                     totalFinal = total
-                    terminou = true
+                    tela = Tela.FINAL
                 },
                 modifier = modifier
             )
         }
+
+        Tela.FINAL -> TelaFinal(
+            acertos = acertosFinal,
+            total = totalFinal,
+            aoJogarDeNovo = {
+                rodada++              // mesmas escolhas, novo sorteio
+                tela = Tela.QUIZ
+            },
+            aoVoltarInicio = { tela = Tela.INICIO },
+            modifier = modifier
+        )
     }
 }
 
 @Composable
 fun TelaQuiz(
+    palavrasDisponiveis: List<Palavra>,
     quantidade: Int,
     aoTerminar: (acertos: Int, total: Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // Embaralha e pega só a quantidade da sessão
-    val palavras = remember { listaDePalavras.shuffled().take(quantidade) }
+    // Embaralha só as palavras das categorias escolhidas
+    val palavras = remember { palavrasDisponiveis.shuffled().take(quantidade) }
 
     var indice by remember { mutableIntStateOf(0) }
     var acertos by remember { mutableIntStateOf(0) }
@@ -124,7 +141,7 @@ fun TelaQuiz(
                     onClick = {
                         if (!respondeu) {
                             respostaEscolhida = artigo
-                            if (artigo == palavraAtual.artigo) acertos++   // conta o acerto
+                            if (artigo == palavraAtual.artigo) acertos++
                         }
                     },
                     colors = ButtonDefaults.buttonColors(containerColor = cor)
@@ -146,7 +163,7 @@ fun TelaQuiz(
             Spacer(modifier = Modifier.height(16.dp))
             Button(onClick = {
                 if (ultima) {
-                    aoTerminar(acertos, palavras.size)   // acabou a sessão
+                    aoTerminar(acertos, palavras.size)
                 } else {
                     respostaEscolhida = null
                     mostrarTraducao = false
