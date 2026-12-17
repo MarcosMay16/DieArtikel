@@ -30,7 +30,6 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         listaDePalavras = carregarPalavras(this)
         setContent {
-            // Sempre o tema claro, sem as cores automáticas do papel de parede
             DieArtikelTheme(darkTheme = false, dynamicColor = false) {
                 Scaffold(
                     modifier = Modifier.fillMaxSize(),
@@ -43,14 +42,14 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Tela { INICIO, QUIZ, FINAL }
+enum class Tela { ABERTURA, INICIO, QUIZ, FINAL }
 
 @Composable
 fun DieArtikelApp(modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val progresso = remember { Progresso(context) }
 
-    var tela by remember { mutableStateOf(Tela.INICIO) }
+    var tela by remember { mutableStateOf(Tela.ABERTURA) }
 
     var palavrasDaSessao by remember { mutableStateOf(listOf<Palavra>()) }
     var quantidade by remember { mutableIntStateOf(10) }
@@ -59,6 +58,11 @@ fun DieArtikelApp(modifier: Modifier = Modifier) {
     var rodada by remember { mutableIntStateOf(0) }
 
     when (tela) {
+        Tela.ABERTURA -> TelaAbertura(
+            aoTerminar = { tela = Tela.INICIO },
+            modifier = modifier
+        )
+
         Tela.INICIO -> TelaInicial(
             aoComecar = { palavras, qtd ->
                 palavrasDaSessao = palavras
@@ -121,7 +125,6 @@ fun TelaQuiz(
             .fillMaxSize()
             .padding(24.dp)
     ) {
-        // Contador e acertos
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween
@@ -132,7 +135,6 @@ fun TelaQuiz(
 
         Spacer(modifier = Modifier.height(10.dp))
 
-        // Barra de progresso: um trilho cinza com uma parte amarela por cima
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -151,7 +153,6 @@ fun TelaQuiz(
 
         Spacer(modifier = Modifier.height(40.dp))
 
-        // Cartão branco com a palavra
         Column(
             modifier = Modifier
                 .fillMaxWidth()
@@ -186,7 +187,6 @@ fun TelaQuiz(
 
         Spacer(modifier = Modifier.height(32.dp))
 
-        // Botões der, die, das
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -219,7 +219,6 @@ fun TelaQuiz(
             }
         }
 
-        // Mensagem de acerto ou erro
         if (respondeu) {
             Spacer(modifier = Modifier.height(20.dp))
             Text(
@@ -233,7 +232,6 @@ fun TelaQuiz(
 
         Spacer(modifier = Modifier.weight(1f))
 
-        // Botão amarelo Próxima
         if (respondeu) {
             Button(
                 onClick = {
