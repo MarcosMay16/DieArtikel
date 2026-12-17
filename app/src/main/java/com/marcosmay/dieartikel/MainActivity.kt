@@ -22,25 +22,65 @@ class MainActivity : ComponentActivity() {
         setContent {
             DieArtikelTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    TelaQuiz(modifier = Modifier.padding(innerPadding))
+                    DieArtikelApp(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
     }
 }
 
+// Decide qual tela aparece: o quiz ou a tela final
 @Composable
-fun TelaQuiz(modifier: Modifier = Modifier) {
-    // Embaralha as palavras uma vez, quando a tela abre
-    val palavras = remember { listaDePalavras.shuffled() }
+fun DieArtikelApp(modifier: Modifier = Modifier) {
+    val quantidade = 10
 
-    // Memória da tela
+    var terminou by remember { mutableStateOf(false) }
+    var acertosFinal by remember { mutableIntStateOf(0) }
+    var totalFinal by remember { mutableIntStateOf(0) }
+    var rodada by remember { mutableIntStateOf(0) }
+
+    if (terminou) {
+        TelaFinal(
+            acertos = acertosFinal,
+            total = totalFinal,
+            aoJogarDeNovo = {
+                terminou = false
+                rodada++   // nova rodada = novo sorteio
+            },
+            modifier = modifier
+        )
+    } else {
+        key(rodada) {
+            TelaQuiz(
+                quantidade = quantidade,
+                aoTerminar = { acertos, total ->
+                    acertosFinal = acertos
+                    totalFinal = total
+                    terminou = true
+                },
+                modifier = modifier
+            )
+        }
+    }
+}
+
+@Composable
+fun TelaQuiz(
+    quantidade: Int,
+    aoTerminar: (acertos: Int, total: Int) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    // Embaralha e pega só a quantidade da sessão
+    val palavras = remember { listaDePalavras.shuffled().take(quantidade) }
+
     var indice by remember { mutableIntStateOf(0) }
+    var acertos by remember { mutableIntStateOf(0) }
     var respostaEscolhida by remember { mutableStateOf<String?>(null) }
     var mostrarTraducao by remember { mutableStateOf(false) }
 
     val palavraAtual = palavras[indice]
     val respondeu = respostaEscolhida != null
+    val ultima = indice == palavras.size - 1
 
     Column(
         modifier = modifier
@@ -49,7 +89,6 @@ fun TelaQuiz(modifier: Modifier = Modifier) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        // Contador
         Text(
             text = "Palavra ${indice + 1} de ${palavras.size}",
             fontSize = 16.sp,
@@ -58,14 +97,12 @@ fun TelaQuiz(modifier: Modifier = Modifier) {
 
         Spacer(modifier = Modifier.height(16.dp))
 
-        // Palavra: sem artigo antes de responder, com artigo depois
         Text(
             text = if (respondeu) "${palavraAtual.artigo} ${palavraAtual.alemao}" else palavraAtual.alemao,
             fontSize = 40.sp,
             fontWeight = FontWeight.Bold
         )
 
-        // Seta da tradução
         TextButton(onClick = { mostrarTraducao = !mostrarTraducao }) {
             Text(if (mostrarTraducao) "▲ esconder tradução" else "▼ ver tradução")
         }
@@ -75,7 +112,6 @@ fun TelaQuiz(modifier: Modifier = Modifier) {
 
         Spacer(modifier = Modifier.height(32.dp))
 
-        // Os três botões
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             listOf("der", "die", "das").forEach { artigo ->
                 val cor = when {
@@ -85,7 +121,12 @@ fun TelaQuiz(modifier: Modifier = Modifier) {
                     else -> Color.Gray
                 }
                 Button(
-                    onClick = { if (!respondeu) respostaEscolhida = artigo },
+                    onClick = {
+                        if (!respondeu) {
+                            respostaEscolhida = artigo
+                            if (artigo == palavraAtual.artigo) acertos++   // conta o acerto
+                        }
+                    },
                     colors = ButtonDefaults.buttonColors(containerColor = cor)
                 ) {
                     Text(artigo, fontSize = 20.sp)
@@ -93,7 +134,6 @@ fun TelaQuiz(modifier: Modifier = Modifier) {
             }
         }
 
-        // Depois de responder: mensagem + botão Próxima
         if (respondeu) {
             Spacer(modifier = Modifier.height(24.dp))
             Text(
@@ -105,12 +145,15 @@ fun TelaQuiz(modifier: Modifier = Modifier) {
             )
             Spacer(modifier = Modifier.height(16.dp))
             Button(onClick = {
-                respostaEscolhida = null
-                mostrarTraducao = false
-                // Vai para a próxima; depois da última, volta para a primeira
-                indice = (indice + 1) % palavras.size
+                if (ultima) {
+                    aoTerminar(acertos, palavras.size)   // acabou a sessão
+                } else {
+                    respostaEscolhida = null
+                    mostrarTraducao = false
+                    indice++
+                }
             }) {
-                Text("Próxima →")
+                Text(if (ultima) "Ver resultado" else "Próxima →")
             }
         }
     }
