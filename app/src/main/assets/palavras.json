@@ -1,0 +1,6218 @@
+[
+ {
+  "de": "Haus",
+  "artigo": "das",
+  "pt": "a casa",
+  "categoria": "casa"
+ },
+ {
+  "de": "Wohnung",
+  "artigo": "die",
+  "pt": "o apartamento",
+  "categoria": "casa"
+ },
+ {
+  "de": "Zimmer",
+  "artigo": "das",
+  "pt": "o quarto / o cômodo",
+  "categoria": "casa"
+ },
+ {
+  "de": "Küche",
+  "artigo": "die",
+  "pt": "a cozinha",
+  "categoria": "casa"
+ },
+ {
+  "de": "Bad",
+  "artigo": "das",
+  "pt": "o banheiro",
+  "categoria": "casa"
+ },
+ {
+  "de": "Badezimmer",
+  "artigo": "das",
+  "pt": "o banheiro",
+  "categoria": "casa"
+ },
+ {
+  "de": "Schlafzimmer",
+  "artigo": "das",
+  "pt": "o quarto de dormir",
+  "categoria": "casa"
+ },
+ {
+  "de": "Wohnzimmer",
+  "artigo": "das",
+  "pt": "a sala de estar",
+  "categoria": "casa"
+ },
+ {
+  "de": "Esszimmer",
+  "artigo": "das",
+  "pt": "a sala de jantar",
+  "categoria": "casa"
+ },
+ {
+  "de": "Flur",
+  "artigo": "der",
+  "pt": "o corredor",
+  "categoria": "casa"
+ },
+ {
+  "de": "Tür",
+  "artigo": "die",
+  "pt": "a porta",
+  "categoria": "casa"
+ },
+ {
+  "de": "Fenster",
+  "artigo": "das",
+  "pt": "a janela",
+  "categoria": "casa"
+ },
+ {
+  "de": "Wand",
+  "artigo": "die",
+  "pt": "a parede",
+  "categoria": "casa"
+ },
+ {
+  "de": "Boden",
+  "artigo": "der",
+  "pt": "o chão",
+  "categoria": "casa"
+ },
+ {
+  "de": "Decke",
+  "artigo": "die",
+  "pt": "o teto / o cobertor",
+  "categoria": "casa"
+ },
+ {
+  "de": "Dach",
+  "artigo": "das",
+  "pt": "o telhado",
+  "categoria": "casa"
+ },
+ {
+  "de": "Treppe",
+  "artigo": "die",
+  "pt": "a escada",
+  "categoria": "casa"
+ },
+ {
+  "de": "Keller",
+  "artigo": "der",
+  "pt": "o porão",
+  "categoria": "casa"
+ },
+ {
+  "de": "Garten",
+  "artigo": "der",
+  "pt": "o jardim",
+  "categoria": "casa"
+ },
+ {
+  "de": "Balkon",
+  "artigo": "der",
+  "pt": "a varanda",
+  "categoria": "casa"
+ },
+ {
+  "de": "Terrasse",
+  "artigo": "die",
+  "pt": "o terraço",
+  "categoria": "casa"
+ },
+ {
+  "de": "Garage",
+  "artigo": "die",
+  "pt": "a garagem",
+  "categoria": "casa"
+ },
+ {
+  "de": "Tisch",
+  "artigo": "der",
+  "pt": "a mesa",
+  "categoria": "casa"
+ },
+ {
+  "de": "Stuhl",
+  "artigo": "der",
+  "pt": "a cadeira",
+  "categoria": "casa"
+ },
+ {
+  "de": "Bett",
+  "artigo": "das",
+  "pt": "a cama",
+  "categoria": "casa"
+ },
+ {
+  "de": "Schrank",
+  "artigo": "der",
+  "pt": "o armário",
+  "categoria": "casa"
+ },
+ {
+  "de": "Kleiderschrank",
+  "artigo": "der",
+  "pt": "o guarda-roupa",
+  "categoria": "casa"
+ },
+ {
+  "de": "Sofa",
+  "artigo": "das",
+  "pt": "o sofá",
+  "categoria": "casa"
+ },
+ {
+  "de": "Sessel",
+  "artigo": "der",
+  "pt": "a poltrona",
+  "categoria": "casa"
+ },
+ {
+  "de": "Lampe",
+  "artigo": "die",
+  "pt": "a luminária",
+  "categoria": "casa"
+ },
+ {
+  "de": "Spiegel",
+  "artigo": "der",
+  "pt": "o espelho",
+  "categoria": "casa"
+ },
+ {
+  "de": "Teppich",
+  "artigo": "der",
+  "pt": "o tapete",
+  "categoria": "casa"
+ },
+ {
+  "de": "Regal",
+  "artigo": "das",
+  "pt": "a estante",
+  "categoria": "casa"
+ },
+ {
+  "de": "Kühlschrank",
+  "artigo": "der",
+  "pt": "a geladeira",
+  "categoria": "casa"
+ },
+ {
+  "de": "Herd",
+  "artigo": "der",
+  "pt": "o fogão",
+  "categoria": "casa"
+ },
+ {
+  "de": "Ofen",
+  "artigo": "der",
+  "pt": "o forno",
+  "categoria": "casa"
+ },
+ {
+  "de": "Mikrowelle",
+  "artigo": "die",
+  "pt": "o micro-ondas",
+  "categoria": "casa"
+ },
+ {
+  "de": "Spülmaschine",
+  "artigo": "die",
+  "pt": "a lava-louças",
+  "categoria": "casa"
+ },
+ {
+  "de": "Waschmaschine",
+  "artigo": "die",
+  "pt": "a máquina de lavar",
+  "categoria": "casa"
+ },
+ {
+  "de": "Staubsauger",
+  "artigo": "der",
+  "pt": "o aspirador de pó",
+  "categoria": "casa"
+ },
+ {
+  "de": "Schlüssel",
+  "artigo": "der",
+  "pt": "a chave",
+  "categoria": "casa"
+ },
+ {
+  "de": "Heizung",
+  "artigo": "die",
+  "pt": "o aquecedor",
+  "categoria": "casa"
+ },
+ {
+  "de": "Dusche",
+  "artigo": "die",
+  "pt": "o chuveiro",
+  "categoria": "casa"
+ },
+ {
+  "de": "Badewanne",
+  "artigo": "die",
+  "pt": "a banheira",
+  "categoria": "casa"
+ },
+ {
+  "de": "Toilette",
+  "artigo": "die",
+  "pt": "o vaso sanitário",
+  "categoria": "casa"
+ },
+ {
+  "de": "Waschbecken",
+  "artigo": "das",
+  "pt": "a pia do banheiro",
+  "categoria": "casa"
+ },
+ {
+  "de": "Wasserhahn",
+  "artigo": "der",
+  "pt": "a torneira",
+  "categoria": "casa"
+ },
+ {
+  "de": "Handtuch",
+  "artigo": "das",
+  "pt": "a toalha",
+  "categoria": "casa"
+ },
+ {
+  "de": "Kissen",
+  "artigo": "das",
+  "pt": "a almofada / o travesseiro",
+  "categoria": "casa"
+ },
+ {
+  "de": "Bettdecke",
+  "artigo": "die",
+  "pt": "o edredom",
+  "categoria": "casa"
+ },
+ {
+  "de": "Müll",
+  "artigo": "der",
+  "pt": "o lixo",
+  "categoria": "casa"
+ },
+ {
+  "de": "Mülleimer",
+  "artigo": "der",
+  "pt": "a lixeira",
+  "categoria": "casa"
+ },
+ {
+  "de": "Vorhang",
+  "artigo": "der",
+  "pt": "a cortina",
+  "categoria": "casa"
+ },
+ {
+  "de": "Uhr",
+  "artigo": "die",
+  "pt": "o relógio",
+  "categoria": "casa"
+ },
+ {
+  "de": "Wecker",
+  "artigo": "der",
+  "pt": "o despertador",
+  "categoria": "casa"
+ },
+ {
+  "de": "Steckdose",
+  "artigo": "die",
+  "pt": "a tomada",
+  "categoria": "casa"
+ },
+ {
+  "de": "Strom",
+  "artigo": "der",
+  "pt": "a eletricidade",
+  "categoria": "casa"
+ },
+ {
+  "de": "Klingel",
+  "artigo": "die",
+  "pt": "a campainha",
+  "categoria": "casa"
+ },
+ {
+  "de": "Briefkasten",
+  "artigo": "der",
+  "pt": "a caixa de correio",
+  "categoria": "casa"
+ },
+ {
+  "de": "Aufzug",
+  "artigo": "der",
+  "pt": "o elevador",
+  "categoria": "casa"
+ },
+ {
+  "de": "Miete",
+  "artigo": "die",
+  "pt": "o aluguel",
+  "categoria": "casa"
+ },
+ {
+  "de": "Vermieter",
+  "artigo": "der",
+  "pt": "o proprietário (do imóvel)",
+  "categoria": "casa"
+ },
+ {
+  "de": "Seife",
+  "artigo": "die",
+  "pt": "o sabonete",
+  "categoria": "casa"
+ },
+ {
+  "de": "Zahnbürste",
+  "artigo": "die",
+  "pt": "a escova de dentes",
+  "categoria": "casa"
+ },
+ {
+  "de": "Zahnpasta",
+  "artigo": "die",
+  "pt": "a pasta de dente",
+  "categoria": "casa"
+ },
+ {
+  "de": "Shampoo",
+  "artigo": "das",
+  "pt": "o xampu",
+  "categoria": "casa"
+ },
+ {
+  "de": "Kamm",
+  "artigo": "der",
+  "pt": "o pente",
+  "categoria": "casa"
+ },
+ {
+  "de": "Kerze",
+  "artigo": "die",
+  "pt": "a vela",
+  "categoria": "casa"
+ },
+ {
+  "de": "Pflanze",
+  "artigo": "die",
+  "pt": "a planta",
+  "categoria": "casa"
+ },
+ {
+  "de": "Hof",
+  "artigo": "der",
+  "pt": "o pátio",
+  "categoria": "casa"
+ },
+ {
+  "de": "Zaun",
+  "artigo": "der",
+  "pt": "a cerca",
+  "categoria": "casa"
+ },
+ {
+  "de": "Eingang",
+  "artigo": "der",
+  "pt": "a entrada",
+  "categoria": "casa"
+ },
+ {
+  "de": "Ausgang",
+  "artigo": "der",
+  "pt": "a saída",
+  "categoria": "casa"
+ },
+ {
+  "de": "Teller",
+  "artigo": "der",
+  "pt": "o prato",
+  "categoria": "casa"
+ },
+ {
+  "de": "Tasse",
+  "artigo": "die",
+  "pt": "a xícara",
+  "categoria": "casa"
+ },
+ {
+  "de": "Glas",
+  "artigo": "das",
+  "pt": "o copo",
+  "categoria": "casa"
+ },
+ {
+  "de": "Gabel",
+  "artigo": "die",
+  "pt": "o garfo",
+  "categoria": "casa"
+ },
+ {
+  "de": "Messer",
+  "artigo": "das",
+  "pt": "a faca",
+  "categoria": "casa"
+ },
+ {
+  "de": "Löffel",
+  "artigo": "der",
+  "pt": "a colher",
+  "categoria": "casa"
+ },
+ {
+  "de": "Topf",
+  "artigo": "der",
+  "pt": "a panela",
+  "categoria": "casa"
+ },
+ {
+  "de": "Pfanne",
+  "artigo": "die",
+  "pt": "a frigideira",
+  "categoria": "casa"
+ },
+ {
+  "de": "Flasche",
+  "artigo": "die",
+  "pt": "a garrafa",
+  "categoria": "casa"
+ },
+ {
+  "de": "Schüssel",
+  "artigo": "die",
+  "pt": "a tigela",
+  "categoria": "casa"
+ },
+ {
+  "de": "Besteck",
+  "artigo": "das",
+  "pt": "os talheres",
+  "categoria": "casa"
+ },
+ {
+  "de": "Becher",
+  "artigo": "der",
+  "pt": "a caneca",
+  "categoria": "casa"
+ },
+ {
+  "de": "Kanne",
+  "artigo": "die",
+  "pt": "o bule / a jarra",
+  "categoria": "casa"
+ },
+ {
+  "de": "Deckel",
+  "artigo": "der",
+  "pt": "a tampa",
+  "categoria": "casa"
+ },
+ {
+  "de": "Brot",
+  "artigo": "das",
+  "pt": "o pão",
+  "categoria": "comida"
+ },
+ {
+  "de": "Brötchen",
+  "artigo": "das",
+  "pt": "o pãozinho",
+  "categoria": "comida"
+ },
+ {
+  "de": "Butter",
+  "artigo": "die",
+  "pt": "a manteiga",
+  "categoria": "comida"
+ },
+ {
+  "de": "Käse",
+  "artigo": "der",
+  "pt": "o queijo",
+  "categoria": "comida"
+ },
+ {
+  "de": "Milch",
+  "artigo": "die",
+  "pt": "o leite",
+  "categoria": "comida"
+ },
+ {
+  "de": "Ei",
+  "artigo": "das",
+  "pt": "o ovo",
+  "categoria": "comida"
+ },
+ {
+  "de": "Fleisch",
+  "artigo": "das",
+  "pt": "a carne",
+  "categoria": "comida"
+ },
+ {
+  "de": "Fisch",
+  "artigo": "der",
+  "pt": "o peixe",
+  "categoria": "comida"
+ },
+ {
+  "de": "Hähnchen",
+  "artigo": "das",
+  "pt": "o frango",
+  "categoria": "comida"
+ },
+ {
+  "de": "Wurst",
+  "artigo": "die",
+  "pt": "a linguiça / a salsicha",
+  "categoria": "comida"
+ },
+ {
+  "de": "Schinken",
+  "artigo": "der",
+  "pt": "o presunto",
+  "categoria": "comida"
+ },
+ {
+  "de": "Reis",
+  "artigo": "der",
+  "pt": "o arroz",
+  "categoria": "comida"
+ },
+ {
+  "de": "Nudel",
+  "artigo": "die",
+  "pt": "o macarrão",
+  "categoria": "comida"
+ },
+ {
+  "de": "Kartoffel",
+  "artigo": "die",
+  "pt": "a batata",
+  "categoria": "comida"
+ },
+ {
+  "de": "Tomate",
+  "artigo": "die",
+  "pt": "o tomate",
+  "categoria": "comida"
+ },
+ {
+  "de": "Zwiebel",
+  "artigo": "die",
+  "pt": "a cebola",
+  "categoria": "comida"
+ },
+ {
+  "de": "Knoblauch",
+  "artigo": "der",
+  "pt": "o alho",
+  "categoria": "comida"
+ },
+ {
+  "de": "Karotte",
+  "artigo": "die",
+  "pt": "a cenoura",
+  "categoria": "comida"
+ },
+ {
+  "de": "Salat",
+  "artigo": "der",
+  "pt": "a salada / a alface",
+  "categoria": "comida"
+ },
+ {
+  "de": "Gurke",
+  "artigo": "die",
+  "pt": "o pepino",
+  "categoria": "comida"
+ },
+ {
+  "de": "Apfel",
+  "artigo": "der",
+  "pt": "a maçã",
+  "categoria": "comida"
+ },
+ {
+  "de": "Banane",
+  "artigo": "die",
+  "pt": "a banana",
+  "categoria": "comida"
+ },
+ {
+  "de": "Orange",
+  "artigo": "die",
+  "pt": "a laranja",
+  "categoria": "comida"
+ },
+ {
+  "de": "Zitrone",
+  "artigo": "die",
+  "pt": "o limão",
+  "categoria": "comida"
+ },
+ {
+  "de": "Erdbeere",
+  "artigo": "die",
+  "pt": "o morango",
+  "categoria": "comida"
+ },
+ {
+  "de": "Birne",
+  "artigo": "die",
+  "pt": "a pera",
+  "categoria": "comida"
+ },
+ {
+  "de": "Traube",
+  "artigo": "die",
+  "pt": "a uva",
+  "categoria": "comida"
+ },
+ {
+  "de": "Kirsche",
+  "artigo": "die",
+  "pt": "a cereja",
+  "categoria": "comida"
+ },
+ {
+  "de": "Ananas",
+  "artigo": "die",
+  "pt": "o abacaxi",
+  "categoria": "comida"
+ },
+ {
+  "de": "Melone",
+  "artigo": "die",
+  "pt": "o melão",
+  "categoria": "comida"
+ },
+ {
+  "de": "Pfirsich",
+  "artigo": "der",
+  "pt": "o pêssego",
+  "categoria": "comida"
+ },
+ {
+  "de": "Pflaume",
+  "artigo": "die",
+  "pt": "a ameixa",
+  "categoria": "comida"
+ },
+ {
+  "de": "Suppe",
+  "artigo": "die",
+  "pt": "a sopa",
+  "categoria": "comida"
+ },
+ {
+  "de": "Kuchen",
+  "artigo": "der",
+  "pt": "o bolo",
+  "categoria": "comida"
+ },
+ {
+  "de": "Torte",
+  "artigo": "die",
+  "pt": "a torta",
+  "categoria": "comida"
+ },
+ {
+  "de": "Eis",
+  "artigo": "das",
+  "pt": "o sorvete / o gelo",
+  "categoria": "comida"
+ },
+ {
+  "de": "Schokolade",
+  "artigo": "die",
+  "pt": "o chocolate",
+  "categoria": "comida"
+ },
+ {
+  "de": "Zucker",
+  "artigo": "der",
+  "pt": "o açúcar",
+  "categoria": "comida"
+ },
+ {
+  "de": "Salz",
+  "artigo": "das",
+  "pt": "o sal",
+  "categoria": "comida"
+ },
+ {
+  "de": "Pfeffer",
+  "artigo": "der",
+  "pt": "a pimenta-do-reino",
+  "categoria": "comida"
+ },
+ {
+  "de": "Öl",
+  "artigo": "das",
+  "pt": "o óleo",
+  "categoria": "comida"
+ },
+ {
+  "de": "Essig",
+  "artigo": "der",
+  "pt": "o vinagre",
+  "categoria": "comida"
+ },
+ {
+  "de": "Mehl",
+  "artigo": "das",
+  "pt": "a farinha",
+  "categoria": "comida"
+ },
+ {
+  "de": "Honig",
+  "artigo": "der",
+  "pt": "o mel",
+  "categoria": "comida"
+ },
+ {
+  "de": "Marmelade",
+  "artigo": "die",
+  "pt": "a geleia",
+  "categoria": "comida"
+ },
+ {
+  "de": "Sahne",
+  "artigo": "die",
+  "pt": "o creme de leite",
+  "categoria": "comida"
+ },
+ {
+  "de": "Pizza",
+  "artigo": "die",
+  "pt": "a pizza",
+  "categoria": "comida"
+ },
+ {
+  "de": "Soße",
+  "artigo": "die",
+  "pt": "o molho",
+  "categoria": "comida"
+ },
+ {
+  "de": "Senf",
+  "artigo": "der",
+  "pt": "a mostarda",
+  "categoria": "comida"
+ },
+ {
+  "de": "Gemüse",
+  "artigo": "das",
+  "pt": "os legumes / as verduras",
+  "categoria": "comida"
+ },
+ {
+  "de": "Obst",
+  "artigo": "das",
+  "pt": "as frutas",
+  "categoria": "comida"
+ },
+ {
+  "de": "Pilz",
+  "artigo": "der",
+  "pt": "o cogumelo",
+  "categoria": "comida"
+ },
+ {
+  "de": "Bohne",
+  "artigo": "die",
+  "pt": "o feijão",
+  "categoria": "comida"
+ },
+ {
+  "de": "Erbse",
+  "artigo": "die",
+  "pt": "a ervilha",
+  "categoria": "comida"
+ },
+ {
+  "de": "Mais",
+  "artigo": "der",
+  "pt": "o milho",
+  "categoria": "comida"
+ },
+ {
+  "de": "Kohl",
+  "artigo": "der",
+  "pt": "o repolho",
+  "categoria": "comida"
+ },
+ {
+  "de": "Spinat",
+  "artigo": "der",
+  "pt": "o espinafre",
+  "categoria": "comida"
+ },
+ {
+  "de": "Steak",
+  "artigo": "das",
+  "pt": "o bife",
+  "categoria": "comida"
+ },
+ {
+  "de": "Würstchen",
+  "artigo": "das",
+  "pt": "a salsichinha",
+  "categoria": "comida"
+ },
+ {
+  "de": "Quark",
+  "artigo": "der",
+  "pt": "o quark (queijo fresco)",
+  "categoria": "comida"
+ },
+ {
+  "de": "Müsli",
+  "artigo": "das",
+  "pt": "a granola",
+  "categoria": "comida"
+ },
+ {
+  "de": "Toast",
+  "artigo": "der",
+  "pt": "a torrada",
+  "categoria": "comida"
+ },
+ {
+  "de": "Getränk",
+  "artigo": "das",
+  "pt": "a bebida",
+  "categoria": "comida"
+ },
+ {
+  "de": "Wasser",
+  "artigo": "das",
+  "pt": "a água",
+  "categoria": "comida"
+ },
+ {
+  "de": "Kaffee",
+  "artigo": "der",
+  "pt": "o café",
+  "categoria": "comida"
+ },
+ {
+  "de": "Tee",
+  "artigo": "der",
+  "pt": "o chá",
+  "categoria": "comida"
+ },
+ {
+  "de": "Saft",
+  "artigo": "der",
+  "pt": "o suco",
+  "categoria": "comida"
+ },
+ {
+  "de": "Bier",
+  "artigo": "das",
+  "pt": "a cerveja",
+  "categoria": "comida"
+ },
+ {
+  "de": "Wein",
+  "artigo": "der",
+  "pt": "o vinho",
+  "categoria": "comida"
+ },
+ {
+  "de": "Limonade",
+  "artigo": "die",
+  "pt": "o refrigerante",
+  "categoria": "comida"
+ },
+ {
+  "de": "Frühstück",
+  "artigo": "das",
+  "pt": "o café da manhã",
+  "categoria": "comida"
+ },
+ {
+  "de": "Mittagessen",
+  "artigo": "das",
+  "pt": "o almoço",
+  "categoria": "comida"
+ },
+ {
+  "de": "Abendessen",
+  "artigo": "das",
+  "pt": "o jantar",
+  "categoria": "comida"
+ },
+ {
+  "de": "Mahlzeit",
+  "artigo": "die",
+  "pt": "a refeição",
+  "categoria": "comida"
+ },
+ {
+  "de": "Rezept",
+  "artigo": "das",
+  "pt": "a receita",
+  "categoria": "comida"
+ },
+ {
+  "de": "Hunger",
+  "artigo": "der",
+  "pt": "a fome",
+  "categoria": "comida"
+ },
+ {
+  "de": "Durst",
+  "artigo": "der",
+  "pt": "a sede",
+  "categoria": "comida"
+ },
+ {
+  "de": "Nachtisch",
+  "artigo": "der",
+  "pt": "a sobremesa",
+  "categoria": "comida"
+ },
+ {
+  "de": "Speisekarte",
+  "artigo": "die",
+  "pt": "o cardápio",
+  "categoria": "comida"
+ },
+ {
+  "de": "Single",
+  "artigo": "der",
+  "pt": "o solteiro",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Hausfrau",
+  "artigo": "die",
+  "pt": "a dona de casa",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Rentner",
+  "artigo": "der",
+  "pt": "o aposentado",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Rentnerin",
+  "artigo": "die",
+  "pt": "a aposentada",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Vorname",
+  "artigo": "der",
+  "pt": "o primeiro nome",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Nachname",
+  "artigo": "der",
+  "pt": "o sobrenome",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Mann",
+  "artigo": "der",
+  "pt": "o homem / o marido",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Frau",
+  "artigo": "die",
+  "pt": "a mulher / a esposa",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Kind",
+  "artigo": "das",
+  "pt": "a criança",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Junge",
+  "artigo": "der",
+  "pt": "o menino",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Mädchen",
+  "artigo": "das",
+  "pt": "a menina",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Baby",
+  "artigo": "das",
+  "pt": "o bebê",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Mutter",
+  "artigo": "die",
+  "pt": "a mãe",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Vater",
+  "artigo": "der",
+  "pt": "o pai",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Bruder",
+  "artigo": "der",
+  "pt": "o irmão",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Schwester",
+  "artigo": "die",
+  "pt": "a irmã",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Sohn",
+  "artigo": "der",
+  "pt": "o filho",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Tochter",
+  "artigo": "die",
+  "pt": "a filha",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Oma",
+  "artigo": "die",
+  "pt": "a vovó",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Opa",
+  "artigo": "der",
+  "pt": "o vovô",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Großmutter",
+  "artigo": "die",
+  "pt": "a avó",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Großvater",
+  "artigo": "der",
+  "pt": "o avô",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Onkel",
+  "artigo": "der",
+  "pt": "o tio",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Tante",
+  "artigo": "die",
+  "pt": "a tia",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Cousin",
+  "artigo": "der",
+  "pt": "o primo",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Cousine",
+  "artigo": "die",
+  "pt": "a prima",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Neffe",
+  "artigo": "der",
+  "pt": "o sobrinho",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Nichte",
+  "artigo": "die",
+  "pt": "a sobrinha",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Enkel",
+  "artigo": "der",
+  "pt": "o neto",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Enkelin",
+  "artigo": "die",
+  "pt": "a neta",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Ehemann",
+  "artigo": "der",
+  "pt": "o marido",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Ehefrau",
+  "artigo": "die",
+  "pt": "a esposa",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Freund",
+  "artigo": "der",
+  "pt": "o amigo / o namorado",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Freundin",
+  "artigo": "die",
+  "pt": "a amiga / a namorada",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Nachbar",
+  "artigo": "der",
+  "pt": "o vizinho",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Nachbarin",
+  "artigo": "die",
+  "pt": "a vizinha",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Familie",
+  "artigo": "die",
+  "pt": "a família",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Mensch",
+  "artigo": "der",
+  "pt": "o ser humano",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Person",
+  "artigo": "die",
+  "pt": "a pessoa",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Gast",
+  "artigo": "der",
+  "pt": "o convidado / o hóspede",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Herr",
+  "artigo": "der",
+  "pt": "o senhor",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Dame",
+  "artigo": "die",
+  "pt": "a senhora",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Bürger",
+  "artigo": "der",
+  "pt": "o cidadão",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Partner",
+  "artigo": "der",
+  "pt": "o parceiro",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Partnerin",
+  "artigo": "die",
+  "pt": "a parceira",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Schwiegervater",
+  "artigo": "der",
+  "pt": "o sogro",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Schwiegermutter",
+  "artigo": "die",
+  "pt": "a sogra",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Schwager",
+  "artigo": "der",
+  "pt": "o cunhado",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Schwägerin",
+  "artigo": "die",
+  "pt": "a cunhada",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Zwilling",
+  "artigo": "der",
+  "pt": "o gêmeo",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Mitbewohner",
+  "artigo": "der",
+  "pt": "o colega de casa",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Mitbewohnerin",
+  "artigo": "die",
+  "pt": "a colega de casa",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Besuch",
+  "artigo": "der",
+  "pt": "a visita",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Feind",
+  "artigo": "der",
+  "pt": "o inimigo",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Held",
+  "artigo": "der",
+  "pt": "o herói",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Paar",
+  "artigo": "das",
+  "pt": "o casal",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Teenager",
+  "artigo": "der",
+  "pt": "o adolescente",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "König",
+  "artigo": "der",
+  "pt": "o rei",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Königin",
+  "artigo": "die",
+  "pt": "a rainha",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Braut",
+  "artigo": "die",
+  "pt": "a noiva",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Bräutigam",
+  "artigo": "der",
+  "pt": "o noivo",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Einwohner",
+  "artigo": "der",
+  "pt": "o habitante",
+  "categoria": "pessoas"
+ },
+ {
+  "de": "Augenbraue",
+  "artigo": "die",
+  "pt": "a sobrancelha",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Augenlid",
+  "artigo": "das",
+  "pt": "a pálpebra",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Wimper",
+  "artigo": "die",
+  "pt": "o cílio",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Nacken",
+  "artigo": "der",
+  "pt": "a nuca",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Hüfte",
+  "artigo": "die",
+  "pt": "o quadril",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Po",
+  "artigo": "der",
+  "pt": "o bumbum",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Handgelenk",
+  "artigo": "das",
+  "pt": "o pulso",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Atem",
+  "artigo": "der",
+  "pt": "a respiração",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Schweiß",
+  "artigo": "der",
+  "pt": "o suor",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Träne",
+  "artigo": "die",
+  "pt": "a lágrima",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Zahnarzt",
+  "artigo": "der",
+  "pt": "o dentista",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Kopf",
+  "artigo": "der",
+  "pt": "a cabeça",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Gesicht",
+  "artigo": "das",
+  "pt": "o rosto",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Auge",
+  "artigo": "das",
+  "pt": "o olho",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Ohr",
+  "artigo": "das",
+  "pt": "a orelha",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Nase",
+  "artigo": "die",
+  "pt": "o nariz",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Mund",
+  "artigo": "der",
+  "pt": "a boca",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Lippe",
+  "artigo": "die",
+  "pt": "o lábio",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Zahn",
+  "artigo": "der",
+  "pt": "o dente",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Zunge",
+  "artigo": "die",
+  "pt": "a língua",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Haar",
+  "artigo": "das",
+  "pt": "o cabelo",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Bart",
+  "artigo": "der",
+  "pt": "a barba",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Stirn",
+  "artigo": "die",
+  "pt": "a testa",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Wange",
+  "artigo": "die",
+  "pt": "a bochecha",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Kinn",
+  "artigo": "das",
+  "pt": "o queixo",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Hals",
+  "artigo": "der",
+  "pt": "o pescoço / a garganta",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Schulter",
+  "artigo": "die",
+  "pt": "o ombro",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Arm",
+  "artigo": "der",
+  "pt": "o braço",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Ellbogen",
+  "artigo": "der",
+  "pt": "o cotovelo",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Hand",
+  "artigo": "die",
+  "pt": "a mão",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Finger",
+  "artigo": "der",
+  "pt": "o dedo",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Daumen",
+  "artigo": "der",
+  "pt": "o polegar",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Fingernagel",
+  "artigo": "der",
+  "pt": "a unha",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Brust",
+  "artigo": "die",
+  "pt": "o peito",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Bauch",
+  "artigo": "der",
+  "pt": "a barriga",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Rücken",
+  "artigo": "der",
+  "pt": "as costas",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Bein",
+  "artigo": "das",
+  "pt": "a perna",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Knie",
+  "artigo": "das",
+  "pt": "o joelho",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Fuß",
+  "artigo": "der",
+  "pt": "o pé",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Zehe",
+  "artigo": "die",
+  "pt": "o dedo do pé",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Ferse",
+  "artigo": "die",
+  "pt": "o calcanhar",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Herz",
+  "artigo": "das",
+  "pt": "o coração",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Blut",
+  "artigo": "das",
+  "pt": "o sangue",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Haut",
+  "artigo": "die",
+  "pt": "a pele",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Knochen",
+  "artigo": "der",
+  "pt": "o osso",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Muskel",
+  "artigo": "der",
+  "pt": "o músculo",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Gehirn",
+  "artigo": "das",
+  "pt": "o cérebro",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Lunge",
+  "artigo": "die",
+  "pt": "o pulmão",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Magen",
+  "artigo": "der",
+  "pt": "o estômago",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Leber",
+  "artigo": "die",
+  "pt": "o fígado",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Niere",
+  "artigo": "die",
+  "pt": "o rim",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Gelenk",
+  "artigo": "das",
+  "pt": "a articulação",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Körper",
+  "artigo": "der",
+  "pt": "o corpo",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Gesundheit",
+  "artigo": "die",
+  "pt": "a saúde",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Krankheit",
+  "artigo": "die",
+  "pt": "a doença",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Schmerz",
+  "artigo": "der",
+  "pt": "a dor",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Fieber",
+  "artigo": "das",
+  "pt": "a febre",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Erkältung",
+  "artigo": "die",
+  "pt": "o resfriado",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Husten",
+  "artigo": "der",
+  "pt": "a tosse",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Schnupfen",
+  "artigo": "der",
+  "pt": "a coriza",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Grippe",
+  "artigo": "die",
+  "pt": "a gripe",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Wunde",
+  "artigo": "die",
+  "pt": "a ferida",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Medikament",
+  "artigo": "das",
+  "pt": "o remédio",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Tablette",
+  "artigo": "die",
+  "pt": "o comprimido",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Pflaster",
+  "artigo": "das",
+  "pt": "o curativo (band-aid)",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Spritze",
+  "artigo": "die",
+  "pt": "a injeção",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Verletzung",
+  "artigo": "die",
+  "pt": "o ferimento",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Allergie",
+  "artigo": "die",
+  "pt": "a alergia",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Krankenwagen",
+  "artigo": "der",
+  "pt": "a ambulância",
+  "categoria": "corpo"
+ },
+ {
+  "de": "Kündigung",
+  "artigo": "die",
+  "pt": "a demissão",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Überstunde",
+  "artigo": "die",
+  "pt": "a hora extra",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Rente",
+  "artigo": "die",
+  "pt": "a aposentadoria",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Arbeitsplatz",
+  "artigo": "der",
+  "pt": "o local de trabalho",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Arbeitgeber",
+  "artigo": "der",
+  "pt": "o empregador",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Arbeitnehmer",
+  "artigo": "der",
+  "pt": "o empregado",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Arbeit",
+  "artigo": "die",
+  "pt": "o trabalho",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Beruf",
+  "artigo": "der",
+  "pt": "a profissão",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Job",
+  "artigo": "der",
+  "pt": "o emprego",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Chef",
+  "artigo": "der",
+  "pt": "o chefe",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Chefin",
+  "artigo": "die",
+  "pt": "a chefe",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kollege",
+  "artigo": "der",
+  "pt": "o colega",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kollegin",
+  "artigo": "die",
+  "pt": "a colega",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Büro",
+  "artigo": "das",
+  "pt": "o escritório",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Firma",
+  "artigo": "die",
+  "pt": "a empresa",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Unternehmen",
+  "artigo": "das",
+  "pt": "a empresa",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Betrieb",
+  "artigo": "der",
+  "pt": "a empresa / a fábrica",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Geld",
+  "artigo": "das",
+  "pt": "o dinheiro",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Lohn",
+  "artigo": "der",
+  "pt": "o salário",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Gehalt",
+  "artigo": "das",
+  "pt": "o salário",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Rechnung",
+  "artigo": "die",
+  "pt": "a conta (fatura)",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Vertrag",
+  "artigo": "der",
+  "pt": "o contrato",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Termin",
+  "artigo": "der",
+  "pt": "o horário marcado",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Besprechung",
+  "artigo": "die",
+  "pt": "a reunião",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Meeting",
+  "artigo": "das",
+  "pt": "a reunião",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Bewerbung",
+  "artigo": "die",
+  "pt": "a candidatura",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Lebenslauf",
+  "artigo": "der",
+  "pt": "o currículo",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Vorstellungsgespräch",
+  "artigo": "das",
+  "pt": "a entrevista de emprego",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Stelle",
+  "artigo": "die",
+  "pt": "a vaga / o lugar",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Praktikum",
+  "artigo": "das",
+  "pt": "o estágio",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Praktikant",
+  "artigo": "der",
+  "pt": "o estagiário",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Ausbildung",
+  "artigo": "die",
+  "pt": "a formação profissional",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Feierabend",
+  "artigo": "der",
+  "pt": "o fim do expediente",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Pause",
+  "artigo": "die",
+  "pt": "o intervalo",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Schicht",
+  "artigo": "die",
+  "pt": "o turno",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kunde",
+  "artigo": "der",
+  "pt": "o cliente",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kundin",
+  "artigo": "die",
+  "pt": "a cliente",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Auftrag",
+  "artigo": "der",
+  "pt": "o pedido / a encomenda",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Projekt",
+  "artigo": "das",
+  "pt": "o projeto",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Aufgabe",
+  "artigo": "die",
+  "pt": "a tarefa",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Erfolg",
+  "artigo": "der",
+  "pt": "o sucesso",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Steuer",
+  "artigo": "die",
+  "pt": "o imposto",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Versicherung",
+  "artigo": "die",
+  "pt": "o seguro",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Konto",
+  "artigo": "das",
+  "pt": "a conta bancária",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kasse",
+  "artigo": "die",
+  "pt": "o caixa",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Preis",
+  "artigo": "der",
+  "pt": "o preço",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Arzt",
+  "artigo": "der",
+  "pt": "o médico",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Ärztin",
+  "artigo": "die",
+  "pt": "a médica",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Lehrer",
+  "artigo": "der",
+  "pt": "o professor",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Lehrerin",
+  "artigo": "die",
+  "pt": "a professora",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Koch",
+  "artigo": "der",
+  "pt": "o cozinheiro",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Köchin",
+  "artigo": "die",
+  "pt": "a cozinheira",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Verkäufer",
+  "artigo": "der",
+  "pt": "o vendedor",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Verkäuferin",
+  "artigo": "die",
+  "pt": "a vendedora",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kellner",
+  "artigo": "der",
+  "pt": "o garçom",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Kellnerin",
+  "artigo": "die",
+  "pt": "a garçonete",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Polizist",
+  "artigo": "der",
+  "pt": "o policial",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Ingenieur",
+  "artigo": "der",
+  "pt": "o engenheiro",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Entwickler",
+  "artigo": "der",
+  "pt": "o desenvolvedor",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Programmierer",
+  "artigo": "der",
+  "pt": "o programador",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Fahrer",
+  "artigo": "der",
+  "pt": "o motorista",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Bäcker",
+  "artigo": "der",
+  "pt": "o padeiro",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Friseur",
+  "artigo": "der",
+  "pt": "o cabeleireiro",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Handwerker",
+  "artigo": "der",
+  "pt": "o artesão / o técnico",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Mechaniker",
+  "artigo": "der",
+  "pt": "o mecânico",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Krankenschwester",
+  "artigo": "die",
+  "pt": "a enfermeira",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Anwalt",
+  "artigo": "der",
+  "pt": "o advogado",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Journalist",
+  "artigo": "der",
+  "pt": "o jornalista",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Journalistin",
+  "artigo": "die",
+  "pt": "a jornalista",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Student",
+  "artigo": "der",
+  "pt": "o estudante (universitário)",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Studentin",
+  "artigo": "die",
+  "pt": "a estudante (universitária)",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Mitarbeiter",
+  "artigo": "der",
+  "pt": "o funcionário",
+  "categoria": "trabalho"
+ },
+ {
+  "de": "Stadt",
+  "artigo": "die",
+  "pt": "a cidade",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Dorf",
+  "artigo": "das",
+  "pt": "a vila / a aldeia",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Straße",
+  "artigo": "die",
+  "pt": "a rua",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Platz",
+  "artigo": "der",
+  "pt": "a praça / o lugar",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Ecke",
+  "artigo": "die",
+  "pt": "a esquina / o canto",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Bahnhof",
+  "artigo": "der",
+  "pt": "a estação de trem",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Flughafen",
+  "artigo": "der",
+  "pt": "o aeroporto",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Haltestelle",
+  "artigo": "die",
+  "pt": "o ponto de ônibus",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Kirche",
+  "artigo": "die",
+  "pt": "a igreja",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Dom",
+  "artigo": "der",
+  "pt": "a catedral",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Schule",
+  "artigo": "die",
+  "pt": "a escola",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Universität",
+  "artigo": "die",
+  "pt": "a universidade",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Krankenhaus",
+  "artigo": "das",
+  "pt": "o hospital",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Apotheke",
+  "artigo": "die",
+  "pt": "a farmácia",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Bank",
+  "artigo": "die",
+  "pt": "o banco",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Post",
+  "artigo": "die",
+  "pt": "os correios",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Supermarkt",
+  "artigo": "der",
+  "pt": "o supermercado",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Geschäft",
+  "artigo": "das",
+  "pt": "a loja",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Laden",
+  "artigo": "der",
+  "pt": "a lojinha",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Bäckerei",
+  "artigo": "die",
+  "pt": "a padaria",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Metzgerei",
+  "artigo": "die",
+  "pt": "o açougue",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Restaurant",
+  "artigo": "das",
+  "pt": "o restaurante",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Café",
+  "artigo": "das",
+  "pt": "a cafeteria",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Kneipe",
+  "artigo": "die",
+  "pt": "o bar",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Hotel",
+  "artigo": "das",
+  "pt": "o hotel",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Kino",
+  "artigo": "das",
+  "pt": "o cinema",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Theater",
+  "artigo": "das",
+  "pt": "o teatro",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Museum",
+  "artigo": "das",
+  "pt": "o museu",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Bibliothek",
+  "artigo": "die",
+  "pt": "a biblioteca",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Park",
+  "artigo": "der",
+  "pt": "o parque",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Spielplatz",
+  "artigo": "der",
+  "pt": "o parquinho",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Schwimmbad",
+  "artigo": "das",
+  "pt": "a piscina pública",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Stadion",
+  "artigo": "das",
+  "pt": "o estádio",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Brücke",
+  "artigo": "die",
+  "pt": "a ponte",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Markt",
+  "artigo": "der",
+  "pt": "a feira / o mercado",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Polizei",
+  "artigo": "die",
+  "pt": "a polícia",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Rathaus",
+  "artigo": "das",
+  "pt": "a prefeitura",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Amt",
+  "artigo": "das",
+  "pt": "a repartição pública",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Botschaft",
+  "artigo": "die",
+  "pt": "a embaixada",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Gebäude",
+  "artigo": "das",
+  "pt": "o prédio",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Turm",
+  "artigo": "der",
+  "pt": "a torre",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Schloss",
+  "artigo": "das",
+  "pt": "o castelo / a fechadura",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Burg",
+  "artigo": "die",
+  "pt": "a fortaleza (castelo)",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Mauer",
+  "artigo": "die",
+  "pt": "o muro",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Brunnen",
+  "artigo": "der",
+  "pt": "a fonte / o poço",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Denkmal",
+  "artigo": "das",
+  "pt": "o monumento",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Fabrik",
+  "artigo": "die",
+  "pt": "a fábrica",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Zentrum",
+  "artigo": "das",
+  "pt": "o centro",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Innenstadt",
+  "artigo": "die",
+  "pt": "o centro da cidade",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Stadtteil",
+  "artigo": "der",
+  "pt": "o bairro",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Hauptstadt",
+  "artigo": "die",
+  "pt": "a capital",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Kreuzung",
+  "artigo": "die",
+  "pt": "o cruzamento",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Bürgersteig",
+  "artigo": "der",
+  "pt": "a calçada",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Parkplatz",
+  "artigo": "der",
+  "pt": "o estacionamento",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Tankstelle",
+  "artigo": "die",
+  "pt": "o posto de gasolina",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Werkstatt",
+  "artigo": "die",
+  "pt": "a oficina",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Einkaufszentrum",
+  "artigo": "das",
+  "pt": "o shopping",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Friedhof",
+  "artigo": "der",
+  "pt": "o cemitério",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Gefängnis",
+  "artigo": "das",
+  "pt": "a prisão",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Feuerwehr",
+  "artigo": "die",
+  "pt": "os bombeiros",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Viertel",
+  "artigo": "das",
+  "pt": "o bairro",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Gasse",
+  "artigo": "die",
+  "pt": "a viela",
+  "categoria": "cidade"
+ },
+ {
+  "de": "Rückfahrt",
+  "artigo": "die",
+  "pt": "a volta (viagem de volta)",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Landung",
+  "artigo": "die",
+  "pt": "o pouso",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Abflug",
+  "artigo": "der",
+  "pt": "a decolagem (partida do voo)",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Wagen",
+  "artigo": "der",
+  "pt": "o carro / o vagão",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Fahrgast",
+  "artigo": "der",
+  "pt": "o passageiro (de ônibus/trem)",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Auto",
+  "artigo": "das",
+  "pt": "o carro",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Bus",
+  "artigo": "der",
+  "pt": "o ônibus",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Zug",
+  "artigo": "der",
+  "pt": "o trem",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Bahn",
+  "artigo": "die",
+  "pt": "o trem / a ferrovia",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Straßenbahn",
+  "artigo": "die",
+  "pt": "o bonde",
+  "categoria": "transporte"
+ },
+ {
+  "de": "U-Bahn",
+  "artigo": "die",
+  "pt": "o metrô",
+  "categoria": "transporte"
+ },
+ {
+  "de": "S-Bahn",
+  "artigo": "die",
+  "pt": "o trem urbano",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Fahrrad",
+  "artigo": "das",
+  "pt": "a bicicleta",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Flugzeug",
+  "artigo": "das",
+  "pt": "o avião",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Schiff",
+  "artigo": "das",
+  "pt": "o navio",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Boot",
+  "artigo": "das",
+  "pt": "o barco",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Taxi",
+  "artigo": "das",
+  "pt": "o táxi",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Motorrad",
+  "artigo": "das",
+  "pt": "a moto",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Lastwagen",
+  "artigo": "der",
+  "pt": "o caminhão",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Roller",
+  "artigo": "der",
+  "pt": "a patinete / a scooter",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Fähre",
+  "artigo": "die",
+  "pt": "a balsa",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Hubschrauber",
+  "artigo": "der",
+  "pt": "o helicóptero",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Fahrkarte",
+  "artigo": "die",
+  "pt": "a passagem",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Ticket",
+  "artigo": "das",
+  "pt": "o bilhete",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Fahrplan",
+  "artigo": "der",
+  "pt": "o horário (de transporte)",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Bahnsteig",
+  "artigo": "der",
+  "pt": "a plataforma",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Gleis",
+  "artigo": "das",
+  "pt": "o trilho / a linha",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Abfahrt",
+  "artigo": "die",
+  "pt": "a partida",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Ankunft",
+  "artigo": "die",
+  "pt": "a chegada",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Verspätung",
+  "artigo": "die",
+  "pt": "o atraso",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Weg",
+  "artigo": "der",
+  "pt": "o caminho",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Ampel",
+  "artigo": "die",
+  "pt": "o semáforo",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Autobahn",
+  "artigo": "die",
+  "pt": "a rodovia",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Stau",
+  "artigo": "der",
+  "pt": "o engarrafamento",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Kurve",
+  "artigo": "die",
+  "pt": "a curva",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Rad",
+  "artigo": "das",
+  "pt": "a roda",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Reifen",
+  "artigo": "der",
+  "pt": "o pneu",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Lenkrad",
+  "artigo": "das",
+  "pt": "o volante",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Motor",
+  "artigo": "der",
+  "pt": "o motor",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Benzin",
+  "artigo": "das",
+  "pt": "a gasolina",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Führerschein",
+  "artigo": "der",
+  "pt": "a carteira de motorista",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Unfall",
+  "artigo": "der",
+  "pt": "o acidente",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Reise",
+  "artigo": "die",
+  "pt": "a viagem",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Koffer",
+  "artigo": "der",
+  "pt": "a mala",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Pass",
+  "artigo": "der",
+  "pt": "o passaporte",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Gepäck",
+  "artigo": "das",
+  "pt": "a bagagem",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Grenze",
+  "artigo": "die",
+  "pt": "a fronteira",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Stadtplan",
+  "artigo": "der",
+  "pt": "o mapa da cidade",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Richtung",
+  "artigo": "die",
+  "pt": "a direção",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Entfernung",
+  "artigo": "die",
+  "pt": "a distância",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Kilometer",
+  "artigo": "der",
+  "pt": "o quilômetro",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Geschwindigkeit",
+  "artigo": "die",
+  "pt": "a velocidade",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Gurt",
+  "artigo": "der",
+  "pt": "o cinto (de segurança)",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Panne",
+  "artigo": "die",
+  "pt": "a pane",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Hafen",
+  "artigo": "der",
+  "pt": "o porto",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Flug",
+  "artigo": "der",
+  "pt": "o voo",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Passagier",
+  "artigo": "der",
+  "pt": "o passageiro",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Pilot",
+  "artigo": "der",
+  "pt": "o piloto",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Station",
+  "artigo": "die",
+  "pt": "a estação",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Ausflug",
+  "artigo": "der",
+  "pt": "o passeio",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Fahrt",
+  "artigo": "die",
+  "pt": "a viagem / o trajeto",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Tourist",
+  "artigo": "der",
+  "pt": "o turista",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Unterkunft",
+  "artigo": "die",
+  "pt": "a hospedagem",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Buchung",
+  "artigo": "die",
+  "pt": "a reserva",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Sitzplatz",
+  "artigo": "der",
+  "pt": "o assento",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Schalter",
+  "artigo": "der",
+  "pt": "o balcão (de atendimento)",
+  "categoria": "transporte"
+ },
+ {
+  "de": "Hagel",
+  "artigo": "der",
+  "pt": "o granizo",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Frost",
+  "artigo": "der",
+  "pt": "a geada",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Hitze",
+  "artigo": "die",
+  "pt": "o calor",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Kälte",
+  "artigo": "die",
+  "pt": "o frio",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Sturm",
+  "artigo": "der",
+  "pt": "a tempestade (vento)",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Pfütze",
+  "artigo": "die",
+  "pt": "a poça",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Busch",
+  "artigo": "der",
+  "pt": "o arbusto",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Tanne",
+  "artigo": "die",
+  "pt": "o pinheiro",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Eiche",
+  "artigo": "die",
+  "pt": "o carvalho",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Kaktus",
+  "artigo": "der",
+  "pt": "o cacto",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Gebirge",
+  "artigo": "das",
+  "pt": "a cordilheira",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Sonne",
+  "artigo": "die",
+  "pt": "o sol",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Mond",
+  "artigo": "der",
+  "pt": "a lua",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Stern",
+  "artigo": "der",
+  "pt": "a estrela",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Himmel",
+  "artigo": "der",
+  "pt": "o céu",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wetter",
+  "artigo": "das",
+  "pt": "o tempo (clima)",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Regen",
+  "artigo": "der",
+  "pt": "a chuva",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Schnee",
+  "artigo": "der",
+  "pt": "a neve",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wind",
+  "artigo": "der",
+  "pt": "o vento",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wolke",
+  "artigo": "die",
+  "pt": "a nuvem",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Gewitter",
+  "artigo": "das",
+  "pt": "a tempestade",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Blitz",
+  "artigo": "der",
+  "pt": "o relâmpago",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Donner",
+  "artigo": "der",
+  "pt": "o trovão",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Nebel",
+  "artigo": "der",
+  "pt": "a neblina",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Temperatur",
+  "artigo": "die",
+  "pt": "a temperatura",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Baum",
+  "artigo": "der",
+  "pt": "a árvore",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Blume",
+  "artigo": "die",
+  "pt": "a flor",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Gras",
+  "artigo": "das",
+  "pt": "a grama",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Blatt",
+  "artigo": "das",
+  "pt": "a folha",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Ast",
+  "artigo": "der",
+  "pt": "o galho",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wurzel",
+  "artigo": "die",
+  "pt": "a raiz",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Rose",
+  "artigo": "die",
+  "pt": "a rosa",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wald",
+  "artigo": "der",
+  "pt": "a floresta",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Berg",
+  "artigo": "der",
+  "pt": "a montanha",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Hügel",
+  "artigo": "der",
+  "pt": "a colina",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Tal",
+  "artigo": "das",
+  "pt": "o vale",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Fluss",
+  "artigo": "der",
+  "pt": "o rio",
+  "categoria": "natureza"
+ },
+ {
+  "de": "See",
+  "artigo": "der",
+  "pt": "o lago",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Meer",
+  "artigo": "das",
+  "pt": "o mar",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Ozean",
+  "artigo": "der",
+  "pt": "o oceano",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Strand",
+  "artigo": "der",
+  "pt": "a praia",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Insel",
+  "artigo": "die",
+  "pt": "a ilha",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Küste",
+  "artigo": "die",
+  "pt": "a costa",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Welle",
+  "artigo": "die",
+  "pt": "a onda",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Sand",
+  "artigo": "der",
+  "pt": "a areia",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Stein",
+  "artigo": "der",
+  "pt": "a pedra",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Felsen",
+  "artigo": "der",
+  "pt": "a rocha",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wüste",
+  "artigo": "die",
+  "pt": "o deserto",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Feld",
+  "artigo": "das",
+  "pt": "o campo (de plantação)",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wiese",
+  "artigo": "die",
+  "pt": "o prado",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Natur",
+  "artigo": "die",
+  "pt": "a natureza",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Feuer",
+  "artigo": "das",
+  "pt": "o fogo",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Luft",
+  "artigo": "die",
+  "pt": "o ar",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Erde",
+  "artigo": "die",
+  "pt": "a terra",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Welt",
+  "artigo": "die",
+  "pt": "o mundo",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Land",
+  "artigo": "das",
+  "pt": "o país / o campo",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Planet",
+  "artigo": "der",
+  "pt": "o planeta",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Universum",
+  "artigo": "das",
+  "pt": "o universo",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Umwelt",
+  "artigo": "die",
+  "pt": "o meio ambiente",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Sonnenschein",
+  "artigo": "der",
+  "pt": "a luz do sol",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Regenbogen",
+  "artigo": "der",
+  "pt": "o arco-íris",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Landschaft",
+  "artigo": "die",
+  "pt": "a paisagem",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Wasserfall",
+  "artigo": "der",
+  "pt": "a cachoeira",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Höhle",
+  "artigo": "die",
+  "pt": "a caverna",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Vulkan",
+  "artigo": "der",
+  "pt": "o vulcão",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Klima",
+  "artigo": "das",
+  "pt": "o clima",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Jahreszeit",
+  "artigo": "die",
+  "pt": "a estação do ano",
+  "categoria": "natureza"
+ },
+ {
+  "de": "Weile",
+  "artigo": "die",
+  "pt": "o tempinho (um tempo)",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Mal",
+  "artigo": "das",
+  "pt": "a vez",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Frist",
+  "artigo": "die",
+  "pt": "o prazo",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Verabredung",
+  "artigo": "die",
+  "pt": "o encontro marcado",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Sonnenaufgang",
+  "artigo": "der",
+  "pt": "o nascer do sol",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Sonnenuntergang",
+  "artigo": "der",
+  "pt": "o pôr do sol",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Jugend",
+  "artigo": "die",
+  "pt": "a juventude",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Kindheit",
+  "artigo": "die",
+  "pt": "a infância",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Alter",
+  "artigo": "das",
+  "pt": "a idade / a velhice",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Zeit",
+  "artigo": "die",
+  "pt": "o tempo",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Tag",
+  "artigo": "der",
+  "pt": "o dia",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Nacht",
+  "artigo": "die",
+  "pt": "a noite (madrugada)",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Morgen",
+  "artigo": "der",
+  "pt": "a manhã",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Vormittag",
+  "artigo": "der",
+  "pt": "a manhã (antes do meio-dia)",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Mittag",
+  "artigo": "der",
+  "pt": "o meio-dia",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Nachmittag",
+  "artigo": "der",
+  "pt": "a tarde",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Abend",
+  "artigo": "der",
+  "pt": "o fim de tarde / a noite",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Mitternacht",
+  "artigo": "die",
+  "pt": "a meia-noite",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Woche",
+  "artigo": "die",
+  "pt": "a semana",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Monat",
+  "artigo": "der",
+  "pt": "o mês",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Jahr",
+  "artigo": "das",
+  "pt": "o ano",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Jahrhundert",
+  "artigo": "das",
+  "pt": "o século",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Jahrzehnt",
+  "artigo": "das",
+  "pt": "a década",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Stunde",
+  "artigo": "die",
+  "pt": "a hora",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Minute",
+  "artigo": "die",
+  "pt": "o minuto",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Sekunde",
+  "artigo": "die",
+  "pt": "o segundo",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Moment",
+  "artigo": "der",
+  "pt": "o momento",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Augenblick",
+  "artigo": "der",
+  "pt": "o instante",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Montag",
+  "artigo": "der",
+  "pt": "a segunda-feira",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Dienstag",
+  "artigo": "der",
+  "pt": "a terça-feira",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Mittwoch",
+  "artigo": "der",
+  "pt": "a quarta-feira",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Donnerstag",
+  "artigo": "der",
+  "pt": "a quinta-feira",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Freitag",
+  "artigo": "der",
+  "pt": "a sexta-feira",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Samstag",
+  "artigo": "der",
+  "pt": "o sábado",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Sonntag",
+  "artigo": "der",
+  "pt": "o domingo",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Januar",
+  "artigo": "der",
+  "pt": "janeiro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Februar",
+  "artigo": "der",
+  "pt": "fevereiro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "März",
+  "artigo": "der",
+  "pt": "março",
+  "categoria": "tempo"
+ },
+ {
+  "de": "April",
+  "artigo": "der",
+  "pt": "abril",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Mai",
+  "artigo": "der",
+  "pt": "maio",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Juni",
+  "artigo": "der",
+  "pt": "junho",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Juli",
+  "artigo": "der",
+  "pt": "julho",
+  "categoria": "tempo"
+ },
+ {
+  "de": "August",
+  "artigo": "der",
+  "pt": "agosto",
+  "categoria": "tempo"
+ },
+ {
+  "de": "September",
+  "artigo": "der",
+  "pt": "setembro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Oktober",
+  "artigo": "der",
+  "pt": "outubro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "November",
+  "artigo": "der",
+  "pt": "novembro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Dezember",
+  "artigo": "der",
+  "pt": "dezembro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Frühling",
+  "artigo": "der",
+  "pt": "a primavera",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Sommer",
+  "artigo": "der",
+  "pt": "o verão",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Herbst",
+  "artigo": "der",
+  "pt": "o outono",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Winter",
+  "artigo": "der",
+  "pt": "o inverno",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Wochenende",
+  "artigo": "das",
+  "pt": "o fim de semana",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Urlaub",
+  "artigo": "der",
+  "pt": "as férias",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Feiertag",
+  "artigo": "der",
+  "pt": "o feriado",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Geburtstag",
+  "artigo": "der",
+  "pt": "o aniversário",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Datum",
+  "artigo": "das",
+  "pt": "a data",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Kalender",
+  "artigo": "der",
+  "pt": "o calendário",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Vergangenheit",
+  "artigo": "die",
+  "pt": "o passado",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Zukunft",
+  "artigo": "die",
+  "pt": "o futuro",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Gegenwart",
+  "artigo": "die",
+  "pt": "o presente",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Anfang",
+  "artigo": "der",
+  "pt": "o começo",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Ende",
+  "artigo": "das",
+  "pt": "o fim",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Uhrzeit",
+  "artigo": "die",
+  "pt": "o horário",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Alltag",
+  "artigo": "der",
+  "pt": "o dia a dia",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Dauer",
+  "artigo": "die",
+  "pt": "a duração",
+  "categoria": "tempo"
+ },
+ {
+  "de": "Qualle",
+  "artigo": "die",
+  "pt": "a água-viva",
+  "categoria": "animais"
+ },
+ {
+  "de": "Hamster",
+  "artigo": "der",
+  "pt": "o hamster",
+  "categoria": "animais"
+ },
+ {
+  "de": "Pony",
+  "artigo": "das",
+  "pt": "o pônei",
+  "categoria": "animais"
+ },
+ {
+  "de": "Kröte",
+  "artigo": "die",
+  "pt": "o sapo (cururu)",
+  "categoria": "animais"
+ },
+ {
+  "de": "Marienkäfer",
+  "artigo": "der",
+  "pt": "a joaninha",
+  "categoria": "animais"
+ },
+ {
+  "de": "Hund",
+  "artigo": "der",
+  "pt": "o cachorro",
+  "categoria": "animais"
+ },
+ {
+  "de": "Katze",
+  "artigo": "die",
+  "pt": "o gato",
+  "categoria": "animais"
+ },
+ {
+  "de": "Pferd",
+  "artigo": "das",
+  "pt": "o cavalo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Kuh",
+  "artigo": "die",
+  "pt": "a vaca",
+  "categoria": "animais"
+ },
+ {
+  "de": "Schwein",
+  "artigo": "das",
+  "pt": "o porco",
+  "categoria": "animais"
+ },
+ {
+  "de": "Huhn",
+  "artigo": "das",
+  "pt": "a galinha",
+  "categoria": "animais"
+ },
+ {
+  "de": "Hahn",
+  "artigo": "der",
+  "pt": "o galo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Vogel",
+  "artigo": "der",
+  "pt": "o pássaro",
+  "categoria": "animais"
+ },
+ {
+  "de": "Maus",
+  "artigo": "die",
+  "pt": "o rato / o mouse",
+  "categoria": "animais"
+ },
+ {
+  "de": "Ratte",
+  "artigo": "die",
+  "pt": "a ratazana",
+  "categoria": "animais"
+ },
+ {
+  "de": "Bär",
+  "artigo": "der",
+  "pt": "o urso",
+  "categoria": "animais"
+ },
+ {
+  "de": "Löwe",
+  "artigo": "der",
+  "pt": "o leão",
+  "categoria": "animais"
+ },
+ {
+  "de": "Tiger",
+  "artigo": "der",
+  "pt": "o tigre",
+  "categoria": "animais"
+ },
+ {
+  "de": "Elefant",
+  "artigo": "der",
+  "pt": "o elefante",
+  "categoria": "animais"
+ },
+ {
+  "de": "Affe",
+  "artigo": "der",
+  "pt": "o macaco",
+  "categoria": "animais"
+ },
+ {
+  "de": "Giraffe",
+  "artigo": "die",
+  "pt": "a girafa",
+  "categoria": "animais"
+ },
+ {
+  "de": "Zebra",
+  "artigo": "das",
+  "pt": "a zebra",
+  "categoria": "animais"
+ },
+ {
+  "de": "Krokodil",
+  "artigo": "das",
+  "pt": "o crocodilo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Schlange",
+  "artigo": "die",
+  "pt": "a cobra / a fila",
+  "categoria": "animais"
+ },
+ {
+  "de": "Frosch",
+  "artigo": "der",
+  "pt": "o sapo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Schildkröte",
+  "artigo": "die",
+  "pt": "a tartaruga",
+  "categoria": "animais"
+ },
+ {
+  "de": "Biene",
+  "artigo": "die",
+  "pt": "a abelha",
+  "categoria": "animais"
+ },
+ {
+  "de": "Spinne",
+  "artigo": "die",
+  "pt": "a aranha",
+  "categoria": "animais"
+ },
+ {
+  "de": "Fliege",
+  "artigo": "die",
+  "pt": "a mosca",
+  "categoria": "animais"
+ },
+ {
+  "de": "Mücke",
+  "artigo": "die",
+  "pt": "o mosquito",
+  "categoria": "animais"
+ },
+ {
+  "de": "Schmetterling",
+  "artigo": "der",
+  "pt": "a borboleta",
+  "categoria": "animais"
+ },
+ {
+  "de": "Ameise",
+  "artigo": "die",
+  "pt": "a formiga",
+  "categoria": "animais"
+ },
+ {
+  "de": "Käfer",
+  "artigo": "der",
+  "pt": "o besouro",
+  "categoria": "animais"
+ },
+ {
+  "de": "Wurm",
+  "artigo": "der",
+  "pt": "a minhoca",
+  "categoria": "animais"
+ },
+ {
+  "de": "Schnecke",
+  "artigo": "die",
+  "pt": "o caracol",
+  "categoria": "animais"
+ },
+ {
+  "de": "Tier",
+  "artigo": "das",
+  "pt": "o animal",
+  "categoria": "animais"
+ },
+ {
+  "de": "Ente",
+  "artigo": "die",
+  "pt": "o pato",
+  "categoria": "animais"
+ },
+ {
+  "de": "Gans",
+  "artigo": "die",
+  "pt": "o ganso",
+  "categoria": "animais"
+ },
+ {
+  "de": "Schaf",
+  "artigo": "das",
+  "pt": "a ovelha",
+  "categoria": "animais"
+ },
+ {
+  "de": "Ziege",
+  "artigo": "die",
+  "pt": "a cabra",
+  "categoria": "animais"
+ },
+ {
+  "de": "Esel",
+  "artigo": "der",
+  "pt": "o burro",
+  "categoria": "animais"
+ },
+ {
+  "de": "Hase",
+  "artigo": "der",
+  "pt": "a lebre",
+  "categoria": "animais"
+ },
+ {
+  "de": "Kaninchen",
+  "artigo": "das",
+  "pt": "o coelho",
+  "categoria": "animais"
+ },
+ {
+  "de": "Eichhörnchen",
+  "artigo": "das",
+  "pt": "o esquilo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Fuchs",
+  "artigo": "der",
+  "pt": "a raposa",
+  "categoria": "animais"
+ },
+ {
+  "de": "Wolf",
+  "artigo": "der",
+  "pt": "o lobo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Reh",
+  "artigo": "das",
+  "pt": "a corça",
+  "categoria": "animais"
+ },
+ {
+  "de": "Hirsch",
+  "artigo": "der",
+  "pt": "o cervo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Eule",
+  "artigo": "die",
+  "pt": "a coruja",
+  "categoria": "animais"
+ },
+ {
+  "de": "Adler",
+  "artigo": "der",
+  "pt": "a águia",
+  "categoria": "animais"
+ },
+ {
+  "de": "Taube",
+  "artigo": "die",
+  "pt": "a pomba",
+  "categoria": "animais"
+ },
+ {
+  "de": "Papagei",
+  "artigo": "der",
+  "pt": "o papagaio",
+  "categoria": "animais"
+ },
+ {
+  "de": "Pinguin",
+  "artigo": "der",
+  "pt": "o pinguim",
+  "categoria": "animais"
+ },
+ {
+  "de": "Hai",
+  "artigo": "der",
+  "pt": "o tubarão",
+  "categoria": "animais"
+ },
+ {
+  "de": "Wal",
+  "artigo": "der",
+  "pt": "a baleia",
+  "categoria": "animais"
+ },
+ {
+  "de": "Delfin",
+  "artigo": "der",
+  "pt": "o golfinho",
+  "categoria": "animais"
+ },
+ {
+  "de": "Robbe",
+  "artigo": "die",
+  "pt": "a foca",
+  "categoria": "animais"
+ },
+ {
+  "de": "Haustier",
+  "artigo": "das",
+  "pt": "o animal de estimação",
+  "categoria": "animais"
+ },
+ {
+  "de": "Igel",
+  "artigo": "der",
+  "pt": "o ouriço",
+  "categoria": "animais"
+ },
+ {
+  "de": "Fledermaus",
+  "artigo": "die",
+  "pt": "o morcego",
+  "categoria": "animais"
+ },
+ {
+  "de": "Kamel",
+  "artigo": "das",
+  "pt": "o camelo",
+  "categoria": "animais"
+ },
+ {
+  "de": "Känguru",
+  "artigo": "das",
+  "pt": "o canguru",
+  "categoria": "animais"
+ },
+ {
+  "de": "Storch",
+  "artigo": "der",
+  "pt": "a cegonha",
+  "categoria": "animais"
+ },
+ {
+  "de": "Möwe",
+  "artigo": "die",
+  "pt": "a gaivota",
+  "categoria": "animais"
+ },
+ {
+  "de": "Insekt",
+  "artigo": "das",
+  "pt": "o inseto",
+  "categoria": "animais"
+ },
+ {
+  "de": "Pulli",
+  "artigo": "der",
+  "pt": "o moletom",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Schürze",
+  "artigo": "die",
+  "pt": "o avental",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kostüm",
+  "artigo": "das",
+  "pt": "a fantasia / o tailleur",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Halskette",
+  "artigo": "die",
+  "pt": "o colar",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Sohle",
+  "artigo": "die",
+  "pt": "a sola",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Ärmel",
+  "artigo": "der",
+  "pt": "a manga",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kragen",
+  "artigo": "der",
+  "pt": "a gola",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kleidung",
+  "artigo": "die",
+  "pt": "a roupa",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Hemd",
+  "artigo": "das",
+  "pt": "a camisa",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Bluse",
+  "artigo": "die",
+  "pt": "a blusa",
+  "categoria": "roupas"
+ },
+ {
+  "de": "T-Shirt",
+  "artigo": "das",
+  "pt": "a camiseta",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Hose",
+  "artigo": "die",
+  "pt": "a calça",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Jeans",
+  "artigo": "die",
+  "pt": "a calça jeans",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Rock",
+  "artigo": "der",
+  "pt": "a saia",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kleid",
+  "artigo": "das",
+  "pt": "o vestido",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Jacke",
+  "artigo": "die",
+  "pt": "a jaqueta",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Mantel",
+  "artigo": "der",
+  "pt": "o casaco",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Anzug",
+  "artigo": "der",
+  "pt": "o terno",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Krawatte",
+  "artigo": "die",
+  "pt": "a gravata",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Schuh",
+  "artigo": "der",
+  "pt": "o sapato",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Stiefel",
+  "artigo": "der",
+  "pt": "a bota",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Turnschuh",
+  "artigo": "der",
+  "pt": "o tênis",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Sandale",
+  "artigo": "die",
+  "pt": "a sandália",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Socke",
+  "artigo": "die",
+  "pt": "a meia",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Strumpf",
+  "artigo": "der",
+  "pt": "a meia (longa)",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Strumpfhose",
+  "artigo": "die",
+  "pt": "a meia-calça",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Unterhose",
+  "artigo": "die",
+  "pt": "a cueca / a calcinha",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Hut",
+  "artigo": "der",
+  "pt": "o chapéu",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Mütze",
+  "artigo": "die",
+  "pt": "o gorro",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kappe",
+  "artigo": "die",
+  "pt": "o boné",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Schal",
+  "artigo": "der",
+  "pt": "o cachecol",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Handschuh",
+  "artigo": "der",
+  "pt": "a luva",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Brille",
+  "artigo": "die",
+  "pt": "os óculos",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Sonnenbrille",
+  "artigo": "die",
+  "pt": "os óculos de sol",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Tasche",
+  "artigo": "die",
+  "pt": "a bolsa / o bolso",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Handtasche",
+  "artigo": "die",
+  "pt": "a bolsa de mão",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Rucksack",
+  "artigo": "der",
+  "pt": "a mochila",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Gürtel",
+  "artigo": "der",
+  "pt": "o cinto",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Pullover",
+  "artigo": "der",
+  "pt": "a blusa de frio",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Weste",
+  "artigo": "die",
+  "pt": "o colete",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Schlafanzug",
+  "artigo": "der",
+  "pt": "o pijama",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Bademantel",
+  "artigo": "der",
+  "pt": "o roupão",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Badeanzug",
+  "artigo": "der",
+  "pt": "o maiô",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Badehose",
+  "artigo": "die",
+  "pt": "a sunga",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Regenschirm",
+  "artigo": "der",
+  "pt": "o guarda-chuva",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Armbanduhr",
+  "artigo": "die",
+  "pt": "o relógio de pulso",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Ring",
+  "artigo": "der",
+  "pt": "o anel",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kette",
+  "artigo": "die",
+  "pt": "o colar / a corrente",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Ohrring",
+  "artigo": "der",
+  "pt": "o brinco",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Armband",
+  "artigo": "das",
+  "pt": "a pulseira",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Knopf",
+  "artigo": "der",
+  "pt": "o botão",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Reißverschluss",
+  "artigo": "der",
+  "pt": "o zíper",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Größe",
+  "artigo": "die",
+  "pt": "o tamanho",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Stoff",
+  "artigo": "der",
+  "pt": "o tecido",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Wolle",
+  "artigo": "die",
+  "pt": "a lã",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Baumwolle",
+  "artigo": "die",
+  "pt": "o algodão",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Leder",
+  "artigo": "das",
+  "pt": "o couro",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Mode",
+  "artigo": "die",
+  "pt": "a moda",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Geldbeutel",
+  "artigo": "der",
+  "pt": "a carteira",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Portemonnaie",
+  "artigo": "das",
+  "pt": "a carteira",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Kapuze",
+  "artigo": "die",
+  "pt": "o capuz",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Uniform",
+  "artigo": "die",
+  "pt": "o uniforme",
+  "categoria": "roupas"
+ },
+ {
+  "de": "Schild",
+  "artigo": "das",
+  "pt": "a placa",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Zettel",
+  "artigo": "der",
+  "pt": "o bilhete (papelzinho)",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Notizbuch",
+  "artigo": "das",
+  "pt": "o bloco de anotações",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Mappe",
+  "artigo": "die",
+  "pt": "a pasta (de papéis)",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Ordner",
+  "artigo": "der",
+  "pt": "a pasta-arquivo",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Lupe",
+  "artigo": "die",
+  "pt": "a lupa",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Schirm",
+  "artigo": "der",
+  "pt": "o guarda-chuva / a tela",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Lautsprecher",
+  "artigo": "der",
+  "pt": "o alto-falante",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Kopfhörer",
+  "artigo": "der",
+  "pt": "o fone de ouvido",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Mikrofon",
+  "artigo": "das",
+  "pt": "o microfone",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Fernbedienung",
+  "artigo": "die",
+  "pt": "o controle remoto",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Stecker",
+  "artigo": "der",
+  "pt": "o plugue",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Glühbirne",
+  "artigo": "die",
+  "pt": "a lâmpada",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Buch",
+  "artigo": "das",
+  "pt": "o livro",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Heft",
+  "artigo": "das",
+  "pt": "o caderno",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Stift",
+  "artigo": "der",
+  "pt": "a caneta",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Bleistift",
+  "artigo": "der",
+  "pt": "o lápis",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Kugelschreiber",
+  "artigo": "der",
+  "pt": "a caneta esferográfica",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Lineal",
+  "artigo": "das",
+  "pt": "a régua",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Schere",
+  "artigo": "die",
+  "pt": "a tesoura",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Kleber",
+  "artigo": "der",
+  "pt": "a cola",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Papier",
+  "artigo": "das",
+  "pt": "o papel",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Brief",
+  "artigo": "der",
+  "pt": "a carta",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Umschlag",
+  "artigo": "der",
+  "pt": "o envelope",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Briefmarke",
+  "artigo": "die",
+  "pt": "o selo",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Paket",
+  "artigo": "das",
+  "pt": "o pacote",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Zeitung",
+  "artigo": "die",
+  "pt": "o jornal",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Zeitschrift",
+  "artigo": "die",
+  "pt": "a revista",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Handy",
+  "artigo": "das",
+  "pt": "o celular",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Telefon",
+  "artigo": "das",
+  "pt": "o telefone",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Computer",
+  "artigo": "der",
+  "pt": "o computador",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Tablet",
+  "artigo": "das",
+  "pt": "o tablet",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Bildschirm",
+  "artigo": "der",
+  "pt": "a tela",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Tastatur",
+  "artigo": "die",
+  "pt": "o teclado",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Drucker",
+  "artigo": "der",
+  "pt": "a impressora",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Kabel",
+  "artigo": "das",
+  "pt": "o cabo",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Ladegerät",
+  "artigo": "das",
+  "pt": "o carregador",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Akku",
+  "artigo": "der",
+  "pt": "a bateria (recarregável)",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Batterie",
+  "artigo": "die",
+  "pt": "a pilha",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Fernseher",
+  "artigo": "der",
+  "pt": "a televisão",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Radio",
+  "artigo": "das",
+  "pt": "o rádio",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Kamera",
+  "artigo": "die",
+  "pt": "a câmera",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Bild",
+  "artigo": "das",
+  "pt": "a imagem / o quadro",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Foto",
+  "artigo": "das",
+  "pt": "a foto",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Ball",
+  "artigo": "der",
+  "pt": "a bola",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Karte",
+  "artigo": "die",
+  "pt": "o cartão / o mapa",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Spielzeug",
+  "artigo": "das",
+  "pt": "o brinquedo",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Puppe",
+  "artigo": "die",
+  "pt": "a boneca",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Werkzeug",
+  "artigo": "das",
+  "pt": "a ferramenta",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Hammer",
+  "artigo": "der",
+  "pt": "o martelo",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Nagel",
+  "artigo": "der",
+  "pt": "o prego",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Schraube",
+  "artigo": "die",
+  "pt": "o parafuso",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Säge",
+  "artigo": "die",
+  "pt": "a serra",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Leiter",
+  "artigo": "die",
+  "pt": "a escada (de mão)",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Seil",
+  "artigo": "das",
+  "pt": "a corda",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Kiste",
+  "artigo": "die",
+  "pt": "a caixa",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Korb",
+  "artigo": "der",
+  "pt": "o cesto",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Sack",
+  "artigo": "der",
+  "pt": "o saco",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Tüte",
+  "artigo": "die",
+  "pt": "a sacola",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Dose",
+  "artigo": "die",
+  "pt": "a lata",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Eimer",
+  "artigo": "der",
+  "pt": "o balde",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Taschenlampe",
+  "artigo": "die",
+  "pt": "a lanterna",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Feuerzeug",
+  "artigo": "das",
+  "pt": "o isqueiro",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Zigarette",
+  "artigo": "die",
+  "pt": "o cigarro",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Geschenk",
+  "artigo": "das",
+  "pt": "o presente",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Ding",
+  "artigo": "das",
+  "pt": "a coisa",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Gegenstand",
+  "artigo": "der",
+  "pt": "o objeto",
+  "categoria": "objetos"
+ },
+ {
+  "de": "Grundschule",
+  "artigo": "die",
+  "pt": "a escola primária",
+  "categoria": "escola"
+ },
+ {
+  "de": "Gymnasium",
+  "artigo": "das",
+  "pt": "o ensino médio (Gymnasium)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Professor",
+  "artigo": "der",
+  "pt": "o professor (universitário)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Professorin",
+  "artigo": "die",
+  "pt": "a professora (universitária)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Ergebnis",
+  "artigo": "das",
+  "pt": "o resultado",
+  "categoria": "escola"
+ },
+ {
+  "de": "Unterschied",
+  "artigo": "der",
+  "pt": "a diferença",
+  "categoria": "escola"
+ },
+ {
+  "de": "Silbe",
+  "artigo": "die",
+  "pt": "a sílaba",
+  "categoria": "escola"
+ },
+ {
+  "de": "Verb",
+  "artigo": "das",
+  "pt": "o verbo",
+  "categoria": "escola"
+ },
+ {
+  "de": "Nomen",
+  "artigo": "das",
+  "pt": "o substantivo",
+  "categoria": "escola"
+ },
+ {
+  "de": "Artikel",
+  "artigo": "der",
+  "pt": "o artigo",
+  "categoria": "escola"
+ },
+ {
+  "de": "Endung",
+  "artigo": "die",
+  "pt": "a terminação",
+  "categoria": "escola"
+ },
+ {
+  "de": "Plural",
+  "artigo": "der",
+  "pt": "o plural",
+  "categoria": "escola"
+ },
+ {
+  "de": "Dialog",
+  "artigo": "der",
+  "pt": "o diálogo",
+  "categoria": "escola"
+ },
+ {
+  "de": "Klasse",
+  "artigo": "die",
+  "pt": "a turma / a sala de aula",
+  "categoria": "escola"
+ },
+ {
+  "de": "Unterricht",
+  "artigo": "der",
+  "pt": "a aula",
+  "categoria": "escola"
+ },
+ {
+  "de": "Fach",
+  "artigo": "das",
+  "pt": "a matéria",
+  "categoria": "escola"
+ },
+ {
+  "de": "Prüfung",
+  "artigo": "die",
+  "pt": "a prova",
+  "categoria": "escola"
+ },
+ {
+  "de": "Test",
+  "artigo": "der",
+  "pt": "o teste",
+  "categoria": "escola"
+ },
+ {
+  "de": "Note",
+  "artigo": "die",
+  "pt": "a nota",
+  "categoria": "escola"
+ },
+ {
+  "de": "Hausaufgabe",
+  "artigo": "die",
+  "pt": "o dever de casa",
+  "categoria": "escola"
+ },
+ {
+  "de": "Übung",
+  "artigo": "die",
+  "pt": "o exercício",
+  "categoria": "escola"
+ },
+ {
+  "de": "Lektion",
+  "artigo": "die",
+  "pt": "a lição",
+  "categoria": "escola"
+ },
+ {
+  "de": "Kurs",
+  "artigo": "der",
+  "pt": "o curso",
+  "categoria": "escola"
+ },
+ {
+  "de": "Studium",
+  "artigo": "das",
+  "pt": "os estudos (faculdade)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Vorlesung",
+  "artigo": "die",
+  "pt": "a aula (na universidade)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Semester",
+  "artigo": "das",
+  "pt": "o semestre",
+  "categoria": "escola"
+ },
+ {
+  "de": "Zeugnis",
+  "artigo": "das",
+  "pt": "o boletim / o certificado",
+  "categoria": "escola"
+ },
+ {
+  "de": "Diplom",
+  "artigo": "das",
+  "pt": "o diploma",
+  "categoria": "escola"
+ },
+ {
+  "de": "Tafel",
+  "artigo": "die",
+  "pt": "o quadro (lousa)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Wörterbuch",
+  "artigo": "das",
+  "pt": "o dicionário",
+  "categoria": "escola"
+ },
+ {
+  "de": "Sprache",
+  "artigo": "die",
+  "pt": "a língua (idioma)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Wort",
+  "artigo": "das",
+  "pt": "a palavra",
+  "categoria": "escola"
+ },
+ {
+  "de": "Satz",
+  "artigo": "der",
+  "pt": "a frase",
+  "categoria": "escola"
+ },
+ {
+  "de": "Text",
+  "artigo": "der",
+  "pt": "o texto",
+  "categoria": "escola"
+ },
+ {
+  "de": "Grammatik",
+  "artigo": "die",
+  "pt": "a gramática",
+  "categoria": "escola"
+ },
+ {
+  "de": "Aussprache",
+  "artigo": "die",
+  "pt": "a pronúncia",
+  "categoria": "escola"
+ },
+ {
+  "de": "Buchstabe",
+  "artigo": "der",
+  "pt": "a letra",
+  "categoria": "escola"
+ },
+ {
+  "de": "Zahl",
+  "artigo": "die",
+  "pt": "o número (algarismo)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Nummer",
+  "artigo": "die",
+  "pt": "o número",
+  "categoria": "escola"
+ },
+ {
+  "de": "Frage",
+  "artigo": "die",
+  "pt": "a pergunta",
+  "categoria": "escola"
+ },
+ {
+  "de": "Antwort",
+  "artigo": "die",
+  "pt": "a resposta",
+  "categoria": "escola"
+ },
+ {
+  "de": "Fehler",
+  "artigo": "der",
+  "pt": "o erro",
+  "categoria": "escola"
+ },
+ {
+  "de": "Beispiel",
+  "artigo": "das",
+  "pt": "o exemplo",
+  "categoria": "escola"
+ },
+ {
+  "de": "Bedeutung",
+  "artigo": "die",
+  "pt": "o significado",
+  "categoria": "escola"
+ },
+ {
+  "de": "Übersetzung",
+  "artigo": "die",
+  "pt": "a tradução",
+  "categoria": "escola"
+ },
+ {
+  "de": "Mathematik",
+  "artigo": "die",
+  "pt": "a matemática",
+  "categoria": "escola"
+ },
+ {
+  "de": "Geschichte",
+  "artigo": "die",
+  "pt": "a história",
+  "categoria": "escola"
+ },
+ {
+  "de": "Wissenschaft",
+  "artigo": "die",
+  "pt": "a ciência",
+  "categoria": "escola"
+ },
+ {
+  "de": "Kunst",
+  "artigo": "die",
+  "pt": "a arte",
+  "categoria": "escola"
+ },
+ {
+  "de": "Musik",
+  "artigo": "die",
+  "pt": "a música",
+  "categoria": "escola"
+ },
+ {
+  "de": "Sport",
+  "artigo": "der",
+  "pt": "o esporte",
+  "categoria": "escola"
+ },
+ {
+  "de": "Erdkunde",
+  "artigo": "die",
+  "pt": "a geografia",
+  "categoria": "escola"
+ },
+ {
+  "de": "Biologie",
+  "artigo": "die",
+  "pt": "a biologia",
+  "categoria": "escola"
+ },
+ {
+  "de": "Chemie",
+  "artigo": "die",
+  "pt": "a química",
+  "categoria": "escola"
+ },
+ {
+  "de": "Physik",
+  "artigo": "die",
+  "pt": "a física",
+  "categoria": "escola"
+ },
+ {
+  "de": "Wissen",
+  "artigo": "das",
+  "pt": "o conhecimento",
+  "categoria": "escola"
+ },
+ {
+  "de": "Idee",
+  "artigo": "die",
+  "pt": "a ideia",
+  "categoria": "escola"
+ },
+ {
+  "de": "Thema",
+  "artigo": "das",
+  "pt": "o tema",
+  "categoria": "escola"
+ },
+ {
+  "de": "Seite",
+  "artigo": "die",
+  "pt": "a página / o lado",
+  "categoria": "escola"
+ },
+ {
+  "de": "Kapitel",
+  "artigo": "das",
+  "pt": "o capítulo",
+  "categoria": "escola"
+ },
+ {
+  "de": "Liste",
+  "artigo": "die",
+  "pt": "a lista",
+  "categoria": "escola"
+ },
+ {
+  "de": "Information",
+  "artigo": "die",
+  "pt": "a informação",
+  "categoria": "escola"
+ },
+ {
+  "de": "Erklärung",
+  "artigo": "die",
+  "pt": "a explicação",
+  "categoria": "escola"
+ },
+ {
+  "de": "Problem",
+  "artigo": "das",
+  "pt": "o problema",
+  "categoria": "escola"
+ },
+ {
+  "de": "Lösung",
+  "artigo": "die",
+  "pt": "a solução",
+  "categoria": "escola"
+ },
+ {
+  "de": "Schüler",
+  "artigo": "der",
+  "pt": "o aluno",
+  "categoria": "escola"
+ },
+ {
+  "de": "Schülerin",
+  "artigo": "die",
+  "pt": "a aluna",
+  "categoria": "escola"
+ },
+ {
+  "de": "Kindergarten",
+  "artigo": "der",
+  "pt": "o jardim de infância",
+  "categoria": "escola"
+ },
+ {
+  "de": "Abschluss",
+  "artigo": "der",
+  "pt": "a conclusão (de curso)",
+  "categoria": "escola"
+ },
+ {
+  "de": "Strandkorb",
+  "artigo": "der",
+  "pt": "a cadeira de praia (cesto)",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Kartenspiel",
+  "artigo": "das",
+  "pt": "o jogo de cartas",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Würfel",
+  "artigo": "der",
+  "pt": "o dado",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Lagerfeuer",
+  "artigo": "das",
+  "pt": "a fogueira",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Zirkus",
+  "artigo": "der",
+  "pt": "o circo",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Zoo",
+  "artigo": "der",
+  "pt": "o zoológico",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Freizeitpark",
+  "artigo": "der",
+  "pt": "o parque de diversões",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Kreuzworträtsel",
+  "artigo": "das",
+  "pt": "as palavras cruzadas",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Festival",
+  "artigo": "das",
+  "pt": "o festival",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Tanzkurs",
+  "artigo": "der",
+  "pt": "a aula de dança",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Schwimmen",
+  "artigo": "das",
+  "pt": "a natação",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Radfahren",
+  "artigo": "das",
+  "pt": "o ciclismo (andar de bicicleta)",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Verein",
+  "artigo": "der",
+  "pt": "o clube / a associação",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Hobby",
+  "artigo": "das",
+  "pt": "o hobby",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Freizeit",
+  "artigo": "die",
+  "pt": "o tempo livre",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Film",
+  "artigo": "der",
+  "pt": "o filme",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Lied",
+  "artigo": "das",
+  "pt": "a canção",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Konzert",
+  "artigo": "das",
+  "pt": "o show",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Band",
+  "artigo": "die",
+  "pt": "a banda",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Instrument",
+  "artigo": "das",
+  "pt": "o instrumento",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Gitarre",
+  "artigo": "die",
+  "pt": "o violão",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Klavier",
+  "artigo": "das",
+  "pt": "o piano",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Trommel",
+  "artigo": "die",
+  "pt": "o tambor",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Tanz",
+  "artigo": "der",
+  "pt": "a dança",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Party",
+  "artigo": "die",
+  "pt": "a festa",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Fest",
+  "artigo": "das",
+  "pt": "a festa / a celebração",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Feier",
+  "artigo": "die",
+  "pt": "a comemoração",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Hochzeit",
+  "artigo": "die",
+  "pt": "o casamento",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Fußball",
+  "artigo": "der",
+  "pt": "o futebol",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Tor",
+  "artigo": "das",
+  "pt": "o gol / o portão",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Mannschaft",
+  "artigo": "die",
+  "pt": "o time",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Spiel",
+  "artigo": "das",
+  "pt": "o jogo",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Sieg",
+  "artigo": "der",
+  "pt": "a vitória",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Niederlage",
+  "artigo": "die",
+  "pt": "a derrota",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Training",
+  "artigo": "das",
+  "pt": "o treino",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Fitnessstudio",
+  "artigo": "das",
+  "pt": "a academia",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Spaziergang",
+  "artigo": "der",
+  "pt": "a caminhada (passeio)",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Wanderung",
+  "artigo": "die",
+  "pt": "a trilha",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Picknick",
+  "artigo": "das",
+  "pt": "o piquenique",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Zelt",
+  "artigo": "das",
+  "pt": "a barraca",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Roman",
+  "artigo": "der",
+  "pt": "o romance",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Gedicht",
+  "artigo": "das",
+  "pt": "o poema",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Märchen",
+  "artigo": "das",
+  "pt": "o conto de fadas",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Witz",
+  "artigo": "der",
+  "pt": "a piada",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Rätsel",
+  "artigo": "das",
+  "pt": "o enigma",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Malerei",
+  "artigo": "die",
+  "pt": "a pintura",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Gemälde",
+  "artigo": "das",
+  "pt": "o quadro (pintura)",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Ausstellung",
+  "artigo": "die",
+  "pt": "a exposição",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Bühne",
+  "artigo": "die",
+  "pt": "o palco",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Schauspieler",
+  "artigo": "der",
+  "pt": "o ator",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Schauspielerin",
+  "artigo": "die",
+  "pt": "a atriz",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Sänger",
+  "artigo": "der",
+  "pt": "o cantor",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Sängerin",
+  "artigo": "die",
+  "pt": "a cantora",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Serie",
+  "artigo": "die",
+  "pt": "a série",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Sendung",
+  "artigo": "die",
+  "pt": "o programa (de TV)",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Programm",
+  "artigo": "das",
+  "pt": "o programa",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Kanal",
+  "artigo": "der",
+  "pt": "o canal",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Video",
+  "artigo": "das",
+  "pt": "o vídeo",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Internet",
+  "artigo": "das",
+  "pt": "a internet",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Webseite",
+  "artigo": "die",
+  "pt": "o site",
+  "categoria": "lazer"
+ },
+ {
+  "de": "App",
+  "artigo": "die",
+  "pt": "o aplicativo",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Schach",
+  "artigo": "das",
+  "pt": "o xadrez",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Eintrittskarte",
+  "artigo": "die",
+  "pt": "o ingresso",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Abenteuer",
+  "artigo": "das",
+  "pt": "a aventura",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Urlaubsort",
+  "artigo": "der",
+  "pt": "o destino de férias",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Reiseleitung",
+  "artigo": "die",
+  "pt": "o guia turístico",
+  "categoria": "lazer"
+ },
+ {
+  "de": "Vorteil",
+  "artigo": "der",
+  "pt": "a vantagem",
+  "categoria": "geral"
+ },
+ {
+  "de": "Nachteil",
+  "artigo": "der",
+  "pt": "a desvantagem",
+  "categoria": "geral"
+ },
+ {
+  "de": "Recht",
+  "artigo": "das",
+  "pt": "o direito",
+  "categoria": "geral"
+ },
+ {
+  "de": "Pflicht",
+  "artigo": "die",
+  "pt": "o dever",
+  "categoria": "geral"
+ },
+ {
+  "de": "Streit",
+  "artigo": "der",
+  "pt": "a briga",
+  "categoria": "geral"
+ },
+ {
+  "de": "Freundschaft",
+  "artigo": "die",
+  "pt": "a amizade",
+  "categoria": "geral"
+ },
+ {
+  "de": "Vertrauen",
+  "artigo": "das",
+  "pt": "a confiança",
+  "categoria": "geral"
+ },
+ {
+  "de": "Respekt",
+  "artigo": "der",
+  "pt": "o respeito",
+  "categoria": "geral"
+ },
+ {
+  "de": "Zufriedenheit",
+  "artigo": "die",
+  "pt": "a satisfação",
+  "categoria": "geral"
+ },
+ {
+  "de": "Langeweile",
+  "artigo": "die",
+  "pt": "o tédio",
+  "categoria": "geral"
+ },
+ {
+  "de": "Liebe",
+  "artigo": "die",
+  "pt": "o amor",
+  "categoria": "geral"
+ },
+ {
+  "de": "Glück",
+  "artigo": "das",
+  "pt": "a felicidade / a sorte",
+  "categoria": "geral"
+ },
+ {
+  "de": "Freude",
+  "artigo": "die",
+  "pt": "a alegria",
+  "categoria": "geral"
+ },
+ {
+  "de": "Angst",
+  "artigo": "die",
+  "pt": "o medo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Wut",
+  "artigo": "die",
+  "pt": "a raiva",
+  "categoria": "geral"
+ },
+ {
+  "de": "Trauer",
+  "artigo": "die",
+  "pt": "a tristeza (luto)",
+  "categoria": "geral"
+ },
+ {
+  "de": "Gefühl",
+  "artigo": "das",
+  "pt": "o sentimento",
+  "categoria": "geral"
+ },
+ {
+  "de": "Hoffnung",
+  "artigo": "die",
+  "pt": "a esperança",
+  "categoria": "geral"
+ },
+ {
+  "de": "Traum",
+  "artigo": "der",
+  "pt": "o sonho",
+  "categoria": "geral"
+ },
+ {
+  "de": "Freiheit",
+  "artigo": "die",
+  "pt": "a liberdade",
+  "categoria": "geral"
+ },
+ {
+  "de": "Frieden",
+  "artigo": "der",
+  "pt": "a paz",
+  "categoria": "geral"
+ },
+ {
+  "de": "Krieg",
+  "artigo": "der",
+  "pt": "a guerra",
+  "categoria": "geral"
+ },
+ {
+  "de": "Wahrheit",
+  "artigo": "die",
+  "pt": "a verdade",
+  "categoria": "geral"
+ },
+ {
+  "de": "Lüge",
+  "artigo": "die",
+  "pt": "a mentira",
+  "categoria": "geral"
+ },
+ {
+  "de": "Leben",
+  "artigo": "das",
+  "pt": "a vida",
+  "categoria": "geral"
+ },
+ {
+  "de": "Tod",
+  "artigo": "der",
+  "pt": "a morte",
+  "categoria": "geral"
+ },
+ {
+  "de": "Hilfe",
+  "artigo": "die",
+  "pt": "a ajuda",
+  "categoria": "geral"
+ },
+ {
+  "de": "Grund",
+  "artigo": "der",
+  "pt": "o motivo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Ziel",
+  "artigo": "das",
+  "pt": "o objetivo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Plan",
+  "artigo": "der",
+  "pt": "o plano",
+  "categoria": "geral"
+ },
+ {
+  "de": "Wunsch",
+  "artigo": "der",
+  "pt": "o desejo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Meinung",
+  "artigo": "die",
+  "pt": "a opinião",
+  "categoria": "geral"
+ },
+ {
+  "de": "Entscheidung",
+  "artigo": "die",
+  "pt": "a decisão",
+  "categoria": "geral"
+ },
+ {
+  "de": "Möglichkeit",
+  "artigo": "die",
+  "pt": "a possibilidade",
+  "categoria": "geral"
+ },
+ {
+  "de": "Chance",
+  "artigo": "die",
+  "pt": "a chance",
+  "categoria": "geral"
+ },
+ {
+  "de": "Risiko",
+  "artigo": "das",
+  "pt": "o risco",
+  "categoria": "geral"
+ },
+ {
+  "de": "Gefahr",
+  "artigo": "die",
+  "pt": "o perigo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Erfahrung",
+  "artigo": "die",
+  "pt": "a experiência",
+  "categoria": "geral"
+ },
+ {
+  "de": "Erinnerung",
+  "artigo": "die",
+  "pt": "a lembrança",
+  "categoria": "geral"
+ },
+ {
+  "de": "Geduld",
+  "artigo": "die",
+  "pt": "a paciência",
+  "categoria": "geral"
+ },
+ {
+  "de": "Mut",
+  "artigo": "der",
+  "pt": "a coragem",
+  "categoria": "geral"
+ },
+ {
+  "de": "Ruhe",
+  "artigo": "die",
+  "pt": "a calma / o silêncio",
+  "categoria": "geral"
+ },
+ {
+  "de": "Lärm",
+  "artigo": "der",
+  "pt": "o barulho",
+  "categoria": "geral"
+ },
+ {
+  "de": "Stimme",
+  "artigo": "die",
+  "pt": "a voz",
+  "categoria": "geral"
+ },
+ {
+  "de": "Ton",
+  "artigo": "der",
+  "pt": "o som",
+  "categoria": "geral"
+ },
+ {
+  "de": "Farbe",
+  "artigo": "die",
+  "pt": "a cor",
+  "categoria": "geral"
+ },
+ {
+  "de": "Form",
+  "artigo": "die",
+  "pt": "a forma",
+  "categoria": "geral"
+ },
+ {
+  "de": "Gewicht",
+  "artigo": "das",
+  "pt": "o peso",
+  "categoria": "geral"
+ },
+ {
+  "de": "Länge",
+  "artigo": "die",
+  "pt": "o comprimento",
+  "categoria": "geral"
+ },
+ {
+  "de": "Menge",
+  "artigo": "die",
+  "pt": "a quantidade",
+  "categoria": "geral"
+ },
+ {
+  "de": "Stück",
+  "artigo": "das",
+  "pt": "o pedaço",
+  "categoria": "geral"
+ },
+ {
+  "de": "Name",
+  "artigo": "der",
+  "pt": "o nome",
+  "categoria": "geral"
+ },
+ {
+  "de": "Adresse",
+  "artigo": "die",
+  "pt": "o endereço",
+  "categoria": "geral"
+ },
+ {
+  "de": "Sache",
+  "artigo": "die",
+  "pt": "a coisa / o assunto",
+  "categoria": "geral"
+ },
+ {
+  "de": "Art",
+  "artigo": "die",
+  "pt": "o tipo / o jeito",
+  "categoria": "geral"
+ },
+ {
+  "de": "Regel",
+  "artigo": "die",
+  "pt": "a regra",
+  "categoria": "geral"
+ },
+ {
+  "de": "Gesetz",
+  "artigo": "das",
+  "pt": "a lei",
+  "categoria": "geral"
+ },
+ {
+  "de": "Kultur",
+  "artigo": "die",
+  "pt": "a cultura",
+  "categoria": "geral"
+ },
+ {
+  "de": "Sinn",
+  "artigo": "der",
+  "pt": "o sentido",
+  "categoria": "geral"
+ },
+ {
+  "de": "Überraschung",
+  "artigo": "die",
+  "pt": "a surpresa",
+  "categoria": "geral"
+ },
+ {
+  "de": "Sorge",
+  "artigo": "die",
+  "pt": "a preocupação",
+  "categoria": "geral"
+ },
+ {
+  "de": "Stress",
+  "artigo": "der",
+  "pt": "o estresse",
+  "categoria": "geral"
+ },
+ {
+  "de": "Müdigkeit",
+  "artigo": "die",
+  "pt": "o cansaço",
+  "categoria": "geral"
+ },
+ {
+  "de": "Lächeln",
+  "artigo": "das",
+  "pt": "o sorriso",
+  "categoria": "geral"
+ },
+ {
+  "de": "Kuss",
+  "artigo": "der",
+  "pt": "o beijo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Umarmung",
+  "artigo": "die",
+  "pt": "o abraço",
+  "categoria": "geral"
+ },
+ {
+  "de": "Geheimnis",
+  "artigo": "das",
+  "pt": "o segredo",
+  "categoria": "geral"
+ },
+ {
+  "de": "Ordnung",
+  "artigo": "die",
+  "pt": "a ordem",
+  "categoria": "geral"
+ },
+ {
+  "de": "Chaos",
+  "artigo": "das",
+  "pt": "o caos",
+  "categoria": "geral"
+ },
+ {
+  "de": "Spaß",
+  "artigo": "der",
+  "pt": "a diversão",
+  "categoria": "geral"
+ },
+ {
+  "de": "Lust",
+  "artigo": "die",
+  "pt": "a vontade",
+  "categoria": "geral"
+ },
+ {
+  "de": "Rat",
+  "artigo": "der",
+  "pt": "o conselho",
+  "categoria": "geral"
+ },
+ {
+  "de": "Bitte",
+  "artigo": "die",
+  "pt": "o pedido",
+  "categoria": "geral"
+ },
+ {
+  "de": "Dank",
+  "artigo": "der",
+  "pt": "o agradecimento",
+  "categoria": "geral"
+ },
+ {
+  "de": "Entschuldigung",
+  "artigo": "die",
+  "pt": "a desculpa",
+  "categoria": "geral"
+ },
+ {
+  "de": "Nachricht",
+  "artigo": "die",
+  "pt": "a notícia / a mensagem",
+  "categoria": "geral"
+ },
+ {
+  "de": "Gespräch",
+  "artigo": "das",
+  "pt": "a conversa",
+  "categoria": "geral"
+ },
+ {
+  "de": "Einladung",
+  "artigo": "die",
+  "pt": "o convite",
+  "categoria": "geral"
+ }
+]
