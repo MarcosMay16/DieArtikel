@@ -1,31 +1,71 @@
 package com.marcosmay.dieartikel
 
+import androidx.compose.animation.core.*
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-@OptIn(ExperimentalLayoutApi::class, ExperimentalMaterial3Api::class)
+// Botão arredondado que fica marcado ou desmarcado (categorias e quantidade)
+@Composable
+fun Pilula(
+    texto: String,
+    selecionado: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    habilitado: Boolean = true,
+    corSelecionada: Color = Marinho,
+    textoSelecionado: Color = Branco
+) {
+    Button(
+        onClick = onClick,
+        enabled = habilitado,
+        modifier = modifier.height(44.dp),
+        shape = RoundedCornerShape(22.dp),
+        colors = ButtonDefaults.buttonColors(
+            containerColor = if (selecionado) corSelecionada else Branco,
+            contentColor = if (selecionado) textoSelecionado else TextoMedio,
+            disabledContainerColor = Trilho,
+            disabledContentColor = Color(0xFFA3ACC2)
+        ),
+        border = if (selecionado || !habilitado) null else BorderStroke(1.dp, Borda),
+        contentPadding = PaddingValues(horizontal = 14.dp)
+    ) {
+        Text(
+            text = texto,
+            fontSize = 15.sp,
+            fontWeight = if (selecionado) FontWeight.Bold else FontWeight.SemiBold
+        )
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun TelaInicial(
     aoComecar: (palavras: List<Palavra>, quantidade: Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // Pega as categorias que existem no banco, sem repetir
     val todasCategorias = remember { listaDePalavras.map { it.categoria }.distinct().sorted() }
     val quantidades = listOf(10, 20, 30, 40, 50)
 
-    // Conjunto vazio = "Todas"
     var categoriasEscolhidas by remember { mutableStateOf(setOf<String>()) }
     var quantidadeEscolhida by remember { mutableIntStateOf(10) }
 
-    // Palavras que entram no sorteio, conforme as categorias marcadas
     val disponiveis = if (categoriasEscolhidas.isEmpty()) {
         listaDePalavras
     } else {
@@ -33,68 +73,114 @@ fun TelaInicial(
     }
     val total = disponiveis.size
 
-    // Se a quantidade escolhida não cabe, usa a maior que cabe
     val quantidadeFinal = when {
         total < quantidades.first() -> total
         quantidadeEscolhida <= total -> quantidadeEscolhida
         else -> quantidades.last { it <= total }
     }
 
+    // Animação: o Dieter balança de um lado para o outro, sem parar
+    val balanco = rememberInfiniteTransition(label = "balanco")
+    val angulo by balanco.animateFloat(
+        initialValue = -5f,
+        targetValue = 5f,
+        animationSpec = infiniteRepeatable(
+            animation = tween(durationMillis = 900, easing = FastOutSlowInEasing),
+            repeatMode = RepeatMode.Reverse
+        ),
+        label = "angulo"
+    )
+
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center
+            .padding(24.dp)
     ) {
-        Text(text = "DieArtikel", fontSize = 40.sp, fontWeight = FontWeight.Bold)
-        Text(text = "Treine der, die, das", fontSize = 18.sp, color = Color.Gray)
+        Text(
+            text = buildAnnotatedString {
+                append("Die")
+                withStyle(SpanStyle(color = Marinho)) { append("Artikel") }
+            },
+            fontSize = 28.sp,
+            fontWeight = FontWeight.ExtraBold,
+            color = Tinta
+        )
 
-        Spacer(modifier = Modifier.height(32.dp))
-
-        // Categorias
-        Text(text = "Categorias", fontSize = 20.sp, fontWeight = FontWeight.Bold)
         Spacer(modifier = Modifier.height(8.dp))
+
+        // Dieter acenando + balão de fala
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Image(
+                painter = painterResource(id = R.drawable.dieter_acenando),
+                contentDescription = "Dieter, o mascote, acenando",
+                modifier = Modifier
+                    .size(width = 110.dp, height = 116.dp)
+                    .graphicsLayer {
+                        rotationZ = angulo
+                        transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0.5f, 1f)
+                    }
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            Column(
+                modifier = Modifier
+                    .shadow(6.dp, RoundedCornerShape(18.dp))
+                    .background(Branco, RoundedCornerShape(18.dp))
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
+            ) {
+                Text("Hallo! Bereit?", fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, color = Tinta)
+                Text("Vamos treinar der, die, das comigo?", fontSize = 14.sp, color = TextoSuave)
+            }
+        }
+
+        Spacer(modifier = Modifier.height(20.dp))
+
+        Text(text = "Categorias", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Tinta)
+        Spacer(modifier = Modifier.height(10.dp))
         FlowRow(
-            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            FilterChip(
-                selected = categoriasEscolhidas.isEmpty(),
-                onClick = { categoriasEscolhidas = emptySet() },
-                label = { Text("Todas") }
+            Pilula(
+                texto = "Todas",
+                selecionado = categoriasEscolhidas.isEmpty(),
+                onClick = { categoriasEscolhidas = emptySet() }
             )
             todasCategorias.forEach { categoria ->
-                FilterChip(
-                    selected = categoria in categoriasEscolhidas,
+                Pilula(
+                    texto = categoria.replaceFirstChar { it.uppercase() },
+                    selecionado = categoria in categoriasEscolhidas,
                     onClick = {
                         categoriasEscolhidas = if (categoria in categoriasEscolhidas) {
-                            categoriasEscolhidas - categoria   // desmarca
+                            categoriasEscolhidas - categoria
                         } else {
-                            categoriasEscolhidas + categoria   // marca
+                            categoriasEscolhidas + categoria
                         }
-                    },
-                    label = { Text(categoria.replaceFirstChar { it.uppercase() }) }
+                    }
                 )
             }
         }
 
-        Spacer(modifier = Modifier.height(32.dp))
+        Spacer(modifier = Modifier.height(24.dp))
 
-        // Quantidade
-        Text(text = "Quantas palavras?", fontSize = 20.sp, fontWeight = FontWeight.Bold)
-        Spacer(modifier = Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(text = "Quantas palavras?", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Tinta)
+        Spacer(modifier = Modifier.height(10.dp))
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
             quantidades.forEach { qtd ->
-                FilterChip(
-                    selected = qtd == quantidadeFinal,
+                Pilula(
+                    texto = "$qtd",
+                    selecionado = qtd == quantidadeFinal,
                     onClick = { quantidadeEscolhida = qtd },
-                    label = { Text("$qtd") },
-                    enabled = qtd <= total   // fica cinza se não tiver palavras suficientes
+                    modifier = Modifier.weight(1f),
+                    habilitado = qtd <= total,
+                    corSelecionada = Amarelo,
+                    textoSelecionado = Tinta
                 )
             }
         }
 
-        // Aviso quando a seleção tem poucas palavras
         if (total < quantidades.last()) {
             Spacer(modifier = Modifier.height(8.dp))
             Text(
@@ -103,19 +189,22 @@ fun TelaInicial(
                 else
                     "ⓘ Esta seleção tem $total palavras.",
                 fontSize = 14.sp,
-                color = Color.Gray,
-                textAlign = TextAlign.Center
+                color = TextoSuave
             )
         }
 
-        Spacer(modifier = Modifier.height(32.dp))
+        Spacer(modifier = Modifier.weight(1f))
 
         Button(
             onClick = { aoComecar(disponiveis, quantidadeFinal) },
-            enabled = total > 0
+            enabled = total > 0,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(58.dp),
+            shape = RoundedCornerShape(18.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = Marinho, contentColor = Branco)
         ) {
-            Text("Começar", fontSize = 20.sp)
+            Text("Começar", fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
         }
     }
 }
-
