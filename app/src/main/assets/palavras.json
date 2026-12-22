@@ -3,6216 +3,7252 @@
   "de": "Haus",
   "artigo": "das",
   "pt": "a casa",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Häuser"
  },
  {
   "de": "Wohnung",
   "artigo": "die",
   "pt": "o apartamento",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Wohnungen"
  },
  {
   "de": "Zimmer",
   "artigo": "das",
   "pt": "o quarto / o cômodo",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Zimmer"
  },
  {
   "de": "Küche",
   "artigo": "die",
   "pt": "a cozinha",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Küchen"
  },
  {
   "de": "Bad",
   "artigo": "das",
   "pt": "o banheiro",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Bäder"
  },
  {
   "de": "Badezimmer",
   "artigo": "das",
   "pt": "o banheiro",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Badezimmer"
  },
  {
   "de": "Schlafzimmer",
   "artigo": "das",
   "pt": "o quarto de dormir",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Schlafzimmer"
  },
  {
   "de": "Wohnzimmer",
   "artigo": "das",
   "pt": "a sala de estar",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Wohnzimmer"
  },
  {
   "de": "Esszimmer",
   "artigo": "das",
   "pt": "a sala de jantar",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Esszimmer"
  },
  {
   "de": "Flur",
   "artigo": "der",
   "pt": "o corredor",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Flure"
  },
  {
   "de": "Tür",
   "artigo": "die",
   "pt": "a porta",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Türen"
  },
  {
   "de": "Fenster",
   "artigo": "das",
   "pt": "a janela",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Fenster"
  },
  {
   "de": "Wand",
   "artigo": "die",
   "pt": "a parede",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Wände"
  },
  {
   "de": "Boden",
   "artigo": "der",
   "pt": "o chão",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Böden"
  },
  {
   "de": "Decke",
   "artigo": "die",
   "pt": "o teto / o cobertor",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Decken"
  },
  {
   "de": "Dach",
   "artigo": "das",
   "pt": "o telhado",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Dächer"
  },
  {
   "de": "Treppe",
   "artigo": "die",
   "pt": "a escada",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Treppen"
  },
  {
   "de": "Keller",
   "artigo": "der",
   "pt": "o porão",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Keller"
  },
  {
   "de": "Garten",
   "artigo": "der",
   "pt": "o jardim",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Gärten"
  },
  {
   "de": "Balkon",
   "artigo": "der",
   "pt": "a varanda",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Balkons"
  },
  {
   "de": "Terrasse",
   "artigo": "die",
   "pt": "o terraço",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Terrassen"
  },
  {
   "de": "Garage",
   "artigo": "die",
   "pt": "a garagem",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Garagen"
  },
  {
   "de": "Tisch",
   "artigo": "der",
   "pt": "a mesa",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Tische"
  },
  {
   "de": "Stuhl",
   "artigo": "der",
   "pt": "a cadeira",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Stühle"
  },
  {
   "de": "Bett",
   "artigo": "das",
   "pt": "a cama",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Betten"
  },
  {
   "de": "Schrank",
   "artigo": "der",
   "pt": "o armário",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Schränke"
  },
  {
   "de": "Kleiderschrank",
   "artigo": "der",
   "pt": "o guarda-roupa",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Kleiderschränke"
  },
  {
   "de": "Sofa",
   "artigo": "das",
   "pt": "o sofá",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Sofas"
  },
  {
   "de": "Sessel",
   "artigo": "der",
   "pt": "a poltrona",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Sessel"
  },
  {
   "de": "Lampe",
   "artigo": "die",
   "pt": "a luminária",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Lampen"
  },
  {
   "de": "Spiegel",
   "artigo": "der",
   "pt": "o espelho",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Spiegel"
  },
  {
   "de": "Teppich",
   "artigo": "der",
   "pt": "o tapete",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Teppiche"
  },
  {
   "de": "Regal",
   "artigo": "das",
   "pt": "a estante",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Regale"
  },
  {
   "de": "Kühlschrank",
   "artigo": "der",
   "pt": "a geladeira",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Kühlschränke"
  },
  {
   "de": "Herd",
   "artigo": "der",
   "pt": "o fogão",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Herde"
  },
  {
   "de": "Ofen",
   "artigo": "der",
   "pt": "o forno",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Öfen"
  },
  {
   "de": "Mikrowelle",
   "artigo": "die",
   "pt": "o micro-ondas",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Mikrowellen"
  },
  {
   "de": "Spülmaschine",
   "artigo": "die",
   "pt": "a lava-louças",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Spülmaschinen"
  },
  {
   "de": "Waschmaschine",
   "artigo": "die",
   "pt": "a máquina de lavar",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Waschmaschinen"
  },
  {
   "de": "Staubsauger",
   "artigo": "der",
   "pt": "o aspirador de pó",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Staubsauger"
  },
  {
   "de": "Schlüssel",
   "artigo": "der",
   "pt": "a chave",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Schlüssel"
  },
  {
   "de": "Heizung",
   "artigo": "die",
   "pt": "o aquecedor",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Heizungen"
  },
  {
   "de": "Dusche",
   "artigo": "die",
   "pt": "o chuveiro",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Duschen"
  },
  {
   "de": "Badewanne",
   "artigo": "die",
   "pt": "a banheira",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Badewannen"
  },
  {
   "de": "Toilette",
   "artigo": "die",
   "pt": "o vaso sanitário",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Toiletten"
  },
  {
   "de": "Waschbecken",
   "artigo": "das",
   "pt": "a pia do banheiro",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Waschbecken"
  },
  {
   "de": "Wasserhahn",
   "artigo": "der",
   "pt": "a torneira",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Wasserhähne"
  },
  {
   "de": "Handtuch",
   "artigo": "das",
   "pt": "a toalha",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Handtücher"
  },
  {
   "de": "Kissen",
   "artigo": "das",
   "pt": "a almofada / o travesseiro",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Kissen"
  },
  {
   "de": "Bettdecke",
   "artigo": "die",
   "pt": "o edredom",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Bettdecken"
  },
  {
   "de": "Müll",
   "artigo": "der",
   "pt": "o lixo",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": ""
  },
  {
   "de": "Mülleimer",
   "artigo": "der",
   "pt": "a lixeira",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Mülleimer"
  },
  {
   "de": "Vorhang",
   "artigo": "der",
   "pt": "a cortina",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Vorhänge"
  },
  {
   "de": "Uhr",
   "artigo": "die",
   "pt": "o relógio",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Uhren"
  },
  {
   "de": "Wecker",
   "artigo": "der",
   "pt": "o despertador",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Wecker"
  },
  {
   "de": "Steckdose",
   "artigo": "die",
   "pt": "a tomada",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Steckdosen"
  },
  {
   "de": "Strom",
   "artigo": "der",
   "pt": "a eletricidade",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Ströme"
  },
  {
   "de": "Klingel",
   "artigo": "die",
   "pt": "a campainha",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Klingeln"
  },
  {
   "de": "Briefkasten",
   "artigo": "der",
   "pt": "a caixa de correio",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Briefkästen"
  },
  {
   "de": "Aufzug",
   "artigo": "der",
   "pt": "o elevador",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Aufzüge"
  },
  {
   "de": "Miete",
   "artigo": "die",
   "pt": "o aluguel",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Mieten"
  },
  {
   "de": "Vermieter",
   "artigo": "der",
   "pt": "o proprietário (do imóvel)",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Vermieter"
  },
  {
   "de": "Seife",
   "artigo": "die",
   "pt": "o sabonete",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Seifen"
  },
  {
   "de": "Zahnbürste",
   "artigo": "die",
   "pt": "a escova de dentes",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Zahnbürsten"
  },
  {
   "de": "Zahnpasta",
   "artigo": "die",
   "pt": "a pasta de dente",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Zahnpasten"
  },
  {
   "de": "Shampoo",
   "artigo": "das",
   "pt": "o xampu",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Shampoos"
  },
  {
   "de": "Kamm",
   "artigo": "der",
   "pt": "o pente",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Kämme"
  },
  {
   "de": "Kerze",
   "artigo": "die",
   "pt": "a vela",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Kerzen"
  },
  {
   "de": "Pflanze",
   "artigo": "die",
   "pt": "a planta",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Pflanzen"
  },
  {
   "de": "Hof",
   "artigo": "der",
   "pt": "o pátio",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Höfe"
  },
  {
   "de": "Zaun",
   "artigo": "der",
   "pt": "a cerca",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Zäune"
  },
  {
   "de": "Eingang",
   "artigo": "der",
   "pt": "a entrada",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Eingänge"
  },
  {
   "de": "Ausgang",
   "artigo": "der",
   "pt": "a saída",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Ausgänge"
  },
  {
   "de": "Teller",
   "artigo": "der",
   "pt": "o prato",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Teller"
  },
  {
   "de": "Tasse",
   "artigo": "die",
   "pt": "a xícara",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Tassen"
  },
  {
   "de": "Glas",
   "artigo": "das",
   "pt": "o copo",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Gläser"
  },
  {
   "de": "Gabel",
   "artigo": "die",
   "pt": "o garfo",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Gabeln"
  },
  {
   "de": "Messer",
   "artigo": "das",
   "pt": "a faca",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Messer"
  },
  {
   "de": "Löffel",
   "artigo": "der",
   "pt": "a colher",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Löffel"
  },
  {
   "de": "Topf",
   "artigo": "der",
   "pt": "a panela",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Töpfe"
  },
  {
   "de": "Pfanne",
   "artigo": "die",
   "pt": "a frigideira",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Pfannen"
  },
  {
   "de": "Flasche",
   "artigo": "die",
   "pt": "a garrafa",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Flaschen"
  },
  {
   "de": "Schüssel",
   "artigo": "die",
   "pt": "a tigela",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Schüsseln"
  },
  {
   "de": "Besteck",
   "artigo": "das",
   "pt": "os talheres",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Bestecke"
  },
  {
   "de": "Becher",
   "artigo": "der",
   "pt": "a caneca",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Becher"
  },
  {
   "de": "Kanne",
   "artigo": "die",
   "pt": "o bule / a jarra",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Kannen"
  },
  {
   "de": "Deckel",
   "artigo": "der",
   "pt": "a tampa",
-  "categoria": "casa"
+  "categoria": "casa",
+  "plural": "Deckel"
  },
  {
   "de": "Brot",
   "artigo": "das",
   "pt": "o pão",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Brote"
  },
  {
   "de": "Brötchen",
   "artigo": "das",
   "pt": "o pãozinho",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Brötchen"
  },
  {
   "de": "Butter",
   "artigo": "die",
   "pt": "a manteiga",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Käse",
   "artigo": "der",
   "pt": "o queijo",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Käse"
  },
  {
   "de": "Milch",
   "artigo": "die",
   "pt": "o leite",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Milche"
  },
  {
   "de": "Ei",
   "artigo": "das",
   "pt": "o ovo",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Eier"
  },
  {
   "de": "Fleisch",
   "artigo": "das",
   "pt": "a carne",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Fisch",
   "artigo": "der",
   "pt": "o peixe",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Fische"
  },
  {
   "de": "Hähnchen",
   "artigo": "das",
   "pt": "o frango",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Hähnchen"
  },
  {
   "de": "Wurst",
   "artigo": "die",
   "pt": "a linguiça / a salsicha",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Würste"
  },
  {
   "de": "Schinken",
   "artigo": "der",
   "pt": "o presunto",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Schinken"
  },
  {
   "de": "Reis",
   "artigo": "der",
   "pt": "o arroz",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Reise"
  },
  {
   "de": "Nudel",
   "artigo": "die",
   "pt": "o macarrão",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Nudeln"
  },
  {
   "de": "Kartoffel",
   "artigo": "die",
   "pt": "a batata",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Kartoffeln"
  },
  {
   "de": "Tomate",
   "artigo": "die",
   "pt": "o tomate",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Tomaten"
  },
  {
   "de": "Zwiebel",
   "artigo": "die",
   "pt": "a cebola",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Zwiebeln"
  },
  {
   "de": "Knoblauch",
   "artigo": "der",
   "pt": "o alho",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Karotte",
   "artigo": "die",
   "pt": "a cenoura",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Karotten"
  },
  {
   "de": "Salat",
   "artigo": "der",
   "pt": "a salada / a alface",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Salate"
  },
  {
   "de": "Gurke",
   "artigo": "die",
   "pt": "o pepino",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Gurken"
  },
  {
   "de": "Apfel",
   "artigo": "der",
   "pt": "a maçã",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Äpfel"
  },
  {
   "de": "Banane",
   "artigo": "die",
   "pt": "a banana",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Bananen"
  },
  {
   "de": "Orange",
   "artigo": "die",
   "pt": "a laranja",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Orangen"
  },
  {
   "de": "Zitrone",
   "artigo": "die",
   "pt": "o limão",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Zitronen"
  },
  {
   "de": "Erdbeere",
   "artigo": "die",
   "pt": "o morango",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Erdbeeren"
  },
  {
   "de": "Birne",
   "artigo": "die",
   "pt": "a pera",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Birnen"
  },
  {
   "de": "Traube",
   "artigo": "die",
   "pt": "a uva",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Trauben"
  },
  {
   "de": "Kirsche",
   "artigo": "die",
   "pt": "a cereja",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Kirschen"
  },
  {
   "de": "Ananas",
   "artigo": "die",
   "pt": "o abacaxi",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Ananas"
  },
  {
   "de": "Melone",
   "artigo": "die",
   "pt": "o melão",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Melonen"
  },
  {
   "de": "Pfirsich",
   "artigo": "der",
   "pt": "o pêssego",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Pfirsiche"
  },
  {
   "de": "Pflaume",
   "artigo": "die",
   "pt": "a ameixa",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Pflaumen"
  },
  {
   "de": "Suppe",
   "artigo": "die",
   "pt": "a sopa",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Suppen"
  },
  {
   "de": "Kuchen",
   "artigo": "der",
   "pt": "o bolo",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Kuchen"
  },
  {
   "de": "Torte",
   "artigo": "die",
   "pt": "a torta",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Torten"
  },
  {
   "de": "Eis",
   "artigo": "das",
   "pt": "o sorvete / o gelo",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Eis"
  },
  {
   "de": "Schokolade",
   "artigo": "die",
   "pt": "o chocolate",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Schokoladen"
  },
  {
   "de": "Zucker",
   "artigo": "der",
   "pt": "o açúcar",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Zucker"
  },
  {
   "de": "Salz",
   "artigo": "das",
   "pt": "o sal",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Salze"
  },
  {
   "de": "Pfeffer",
   "artigo": "der",
   "pt": "a pimenta-do-reino",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Pfeffer"
  },
  {
   "de": "Öl",
   "artigo": "das",
   "pt": "o óleo",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Öle"
  },
  {
   "de": "Essig",
   "artigo": "der",
   "pt": "o vinagre",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Essige"
  },
  {
   "de": "Mehl",
   "artigo": "das",
   "pt": "a farinha",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Mehle"
  },
  {
   "de": "Honig",
   "artigo": "der",
   "pt": "o mel",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Honige"
  },
  {
   "de": "Marmelade",
   "artigo": "die",
   "pt": "a geleia",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Marmeladen"
  },
  {
   "de": "Sahne",
   "artigo": "die",
   "pt": "o creme de leite",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Pizza",
   "artigo": "die",
   "pt": "a pizza",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Pizzas"
  },
  {
   "de": "Soße",
   "artigo": "die",
   "pt": "o molho",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Soßen"
  },
  {
   "de": "Senf",
   "artigo": "der",
   "pt": "a mostarda",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Senfe"
  },
  {
   "de": "Gemüse",
   "artigo": "das",
   "pt": "os legumes / as verduras",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Gemüse"
  },
  {
   "de": "Obst",
   "artigo": "das",
   "pt": "as frutas",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Pilz",
   "artigo": "der",
   "pt": "o cogumelo",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Pilze"
  },
  {
   "de": "Bohne",
   "artigo": "die",
   "pt": "o feijão",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Bohnen"
  },
  {
   "de": "Erbse",
   "artigo": "die",
   "pt": "a ervilha",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Erbsen"
  },
  {
   "de": "Mais",
   "artigo": "der",
   "pt": "o milho",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Maise"
  },
  {
   "de": "Kohl",
   "artigo": "der",
   "pt": "o repolho",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Kohle"
  },
  {
   "de": "Spinat",
   "artigo": "der",
   "pt": "o espinafre",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Spinate"
  },
  {
   "de": "Steak",
   "artigo": "das",
   "pt": "o bife",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Steaks"
  },
  {
   "de": "Würstchen",
   "artigo": "das",
   "pt": "a salsichinha",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Würstchen"
  },
  {
   "de": "Quark",
   "artigo": "der",
   "pt": "o quark (queijo fresco)",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Müsli",
   "artigo": "das",
   "pt": "a granola",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Müsli"
  },
  {
   "de": "Toast",
   "artigo": "der",
   "pt": "a torrada",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Toasts"
  },
  {
   "de": "Getränk",
   "artigo": "das",
   "pt": "a bebida",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Getränke"
  },
  {
   "de": "Wasser",
   "artigo": "das",
   "pt": "a água",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Wasser"
  },
  {
   "de": "Kaffee",
   "artigo": "der",
   "pt": "o café",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Kaffees"
  },
  {
   "de": "Tee",
   "artigo": "der",
   "pt": "o chá",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Tees"
  },
  {
   "de": "Saft",
   "artigo": "der",
   "pt": "o suco",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Säfte"
  },
  {
   "de": "Bier",
   "artigo": "das",
   "pt": "a cerveja",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Biere"
  },
  {
   "de": "Wein",
   "artigo": "der",
   "pt": "o vinho",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Weine"
  },
  {
   "de": "Limonade",
   "artigo": "die",
   "pt": "o refrigerante",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Limonaden"
  },
  {
   "de": "Frühstück",
   "artigo": "das",
   "pt": "o café da manhã",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Frühstücke"
  },
  {
   "de": "Mittagessen",
   "artigo": "das",
   "pt": "o almoço",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Mittagessen"
  },
  {
   "de": "Abendessen",
   "artigo": "das",
   "pt": "o jantar",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Abendessen"
  },
  {
   "de": "Mahlzeit",
   "artigo": "die",
   "pt": "a refeição",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Mahlzeiten"
  },
  {
   "de": "Rezept",
   "artigo": "das",
   "pt": "a receita",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Rezepte"
  },
  {
   "de": "Hunger",
   "artigo": "der",
   "pt": "a fome",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Durst",
   "artigo": "der",
   "pt": "a sede",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": ""
  },
  {
   "de": "Nachtisch",
   "artigo": "der",
   "pt": "a sobremesa",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Nachtische"
  },
  {
   "de": "Speisekarte",
   "artigo": "die",
   "pt": "o cardápio",
-  "categoria": "comida"
+  "categoria": "comida",
+  "plural": "Speisekarten"
  },
  {
   "de": "Single",
   "artigo": "der",
   "pt": "o solteiro",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Singles"
  },
  {
   "de": "Hausfrau",
   "artigo": "die",
   "pt": "a dona de casa",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Hausfrauen"
  },
  {
   "de": "Rentner",
   "artigo": "der",
   "pt": "o aposentado",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Rentner"
  },
  {
   "de": "Rentnerin",
   "artigo": "die",
   "pt": "a aposentada",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Rentnerinnen"
  },
  {
   "de": "Vorname",
   "artigo": "der",
   "pt": "o primeiro nome",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Vornamen"
  },
  {
   "de": "Nachname",
   "artigo": "der",
   "pt": "o sobrenome",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Nachnamen"
  },
  {
   "de": "Mann",
   "artigo": "der",
   "pt": "o homem / o marido",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Männer"
  },
  {
   "de": "Frau",
   "artigo": "die",
   "pt": "a mulher / a esposa",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Frauen"
  },
  {
   "de": "Kind",
   "artigo": "das",
   "pt": "a criança",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Kinder"
  },
  {
   "de": "Junge",
   "artigo": "der",
   "pt": "o menino",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Jungen"
  },
  {
   "de": "Mädchen",
   "artigo": "das",
   "pt": "a menina",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Mädchen"
  },
  {
   "de": "Baby",
   "artigo": "das",
   "pt": "o bebê",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Babys"
  },
  {
   "de": "Mutter",
   "artigo": "die",
   "pt": "a mãe",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Mütter"
  },
  {
   "de": "Vater",
   "artigo": "der",
   "pt": "o pai",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Väter"
  },
  {
   "de": "Bruder",
   "artigo": "der",
   "pt": "o irmão",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Brüder"
  },
  {
   "de": "Schwester",
   "artigo": "die",
   "pt": "a irmã",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Schwestern"
  },
  {
   "de": "Sohn",
   "artigo": "der",
   "pt": "o filho",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Söhne"
  },
  {
   "de": "Tochter",
   "artigo": "die",
   "pt": "a filha",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Töchter"
  },
  {
   "de": "Oma",
   "artigo": "die",
   "pt": "a vovó",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Omas"
  },
  {
   "de": "Opa",
   "artigo": "der",
   "pt": "o vovô",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Opas"
  },
  {
   "de": "Großmutter",
   "artigo": "die",
   "pt": "a avó",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Großmütter"
  },
  {
   "de": "Großvater",
   "artigo": "der",
   "pt": "o avô",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Großväter"
  },
  {
   "de": "Onkel",
   "artigo": "der",
   "pt": "o tio",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Onkel"
  },
  {
   "de": "Tante",
   "artigo": "die",
   "pt": "a tia",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Tanten"
  },
  {
   "de": "Cousin",
   "artigo": "der",
   "pt": "o primo",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Cousins"
  },
  {
   "de": "Cousine",
   "artigo": "die",
   "pt": "a prima",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Cousinen"
  },
  {
   "de": "Neffe",
   "artigo": "der",
   "pt": "o sobrinho",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Neffen"
  },
  {
   "de": "Nichte",
   "artigo": "die",
   "pt": "a sobrinha",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Nichten"
  },
  {
   "de": "Enkel",
   "artigo": "der",
   "pt": "o neto",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Enkel"
  },
  {
   "de": "Enkelin",
   "artigo": "die",
   "pt": "a neta",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Enkelinnen"
  },
  {
   "de": "Ehemann",
   "artigo": "der",
   "pt": "o marido",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Ehemänner"
  },
  {
   "de": "Ehefrau",
   "artigo": "die",
   "pt": "a esposa",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Ehefrauen"
  },
  {
   "de": "Freund",
   "artigo": "der",
   "pt": "o amigo / o namorado",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Freunde"
  },
  {
   "de": "Freundin",
   "artigo": "die",
   "pt": "a amiga / a namorada",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Freundinnen"
  },
  {
   "de": "Nachbar",
   "artigo": "der",
   "pt": "o vizinho",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Nachbarn"
  },
  {
   "de": "Nachbarin",
   "artigo": "die",
   "pt": "a vizinha",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Nachbarinnen"
  },
  {
   "de": "Familie",
   "artigo": "die",
   "pt": "a família",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Familien"
  },
  {
   "de": "Mensch",
   "artigo": "der",
   "pt": "o ser humano",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Menschen"
  },
  {
   "de": "Person",
   "artigo": "die",
   "pt": "a pessoa",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Personen"
  },
  {
   "de": "Gast",
   "artigo": "der",
   "pt": "o convidado / o hóspede",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Gäste"
  },
  {
   "de": "Herr",
   "artigo": "der",
   "pt": "o senhor",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Herren"
  },
  {
   "de": "Dame",
   "artigo": "die",
   "pt": "a senhora",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Damen"
  },
  {
   "de": "Bürger",
   "artigo": "der",
   "pt": "o cidadão",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Bürger"
  },
  {
   "de": "Partner",
   "artigo": "der",
   "pt": "o parceiro",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Partner"
  },
  {
   "de": "Partnerin",
   "artigo": "die",
   "pt": "a parceira",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Partnerinnen"
  },
  {
   "de": "Schwiegervater",
   "artigo": "der",
   "pt": "o sogro",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Schwiegerväter"
  },
  {
   "de": "Schwiegermutter",
   "artigo": "die",
   "pt": "a sogra",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Schwiegermütter"
  },
  {
   "de": "Schwager",
   "artigo": "der",
   "pt": "o cunhado",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Schwäger"
  },
  {
   "de": "Schwägerin",
   "artigo": "die",
   "pt": "a cunhada",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Schwägerinnen"
  },
  {
   "de": "Zwilling",
   "artigo": "der",
   "pt": "o gêmeo",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Zwillinge"
  },
  {
   "de": "Mitbewohner",
   "artigo": "der",
   "pt": "o colega de casa",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Mitbewohner"
  },
  {
   "de": "Mitbewohnerin",
   "artigo": "die",
   "pt": "a colega de casa",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Mitbewohnerinnen"
  },
  {
   "de": "Besuch",
   "artigo": "der",
   "pt": "a visita",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Besuche"
  },
  {
   "de": "Feind",
   "artigo": "der",
   "pt": "o inimigo",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Feinde"
  },
  {
   "de": "Held",
   "artigo": "der",
   "pt": "o herói",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Helden"
  },
  {
   "de": "Paar",
   "artigo": "das",
   "pt": "o casal",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Paare"
  },
  {
   "de": "Teenager",
   "artigo": "der",
   "pt": "o adolescente",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Teenager"
  },
  {
   "de": "König",
   "artigo": "der",
   "pt": "o rei",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Könige"
  },
  {
   "de": "Königin",
   "artigo": "die",
   "pt": "a rainha",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Königinnen"
  },
  {
   "de": "Braut",
   "artigo": "die",
   "pt": "a noiva",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Bräute"
  },
  {
   "de": "Bräutigam",
   "artigo": "der",
   "pt": "o noivo",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Bräutigame"
  },
  {
   "de": "Einwohner",
   "artigo": "der",
   "pt": "o habitante",
-  "categoria": "pessoas"
+  "categoria": "pessoas",
+  "plural": "Einwohner"
  },
  {
   "de": "Augenbraue",
   "artigo": "die",
   "pt": "a sobrancelha",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Augenbrauen"
  },
  {
   "de": "Augenlid",
   "artigo": "das",
   "pt": "a pálpebra",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Augenlider"
  },
  {
   "de": "Wimper",
   "artigo": "die",
   "pt": "o cílio",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Wimpern"
  },
  {
   "de": "Nacken",
   "artigo": "der",
   "pt": "a nuca",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Nacken"
  },
  {
   "de": "Hüfte",
   "artigo": "die",
   "pt": "o quadril",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Hüften"
  },
  {
   "de": "Po",
   "artigo": "der",
   "pt": "o bumbum",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Pos"
  },
  {
   "de": "Handgelenk",
   "artigo": "das",
   "pt": "o pulso",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Handgelenke"
  },
  {
   "de": "Atem",
   "artigo": "der",
   "pt": "a respiração",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": ""
  },
  {
   "de": "Schweiß",
   "artigo": "der",
   "pt": "o suor",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Schweiße"
  },
  {
   "de": "Träne",
   "artigo": "die",
   "pt": "a lágrima",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Tränen"
  },
  {
   "de": "Zahnarzt",
   "artigo": "der",
   "pt": "o dentista",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Zahnärzte"
  },
  {
   "de": "Kopf",
   "artigo": "der",
   "pt": "a cabeça",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Köpfe"
  },
  {
   "de": "Gesicht",
   "artigo": "das",
   "pt": "o rosto",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Gesichter"
  },
  {
   "de": "Auge",
   "artigo": "das",
   "pt": "o olho",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Augen"
  },
  {
   "de": "Ohr",
   "artigo": "das",
   "pt": "a orelha",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Ohren"
  },
  {
   "de": "Nase",
   "artigo": "die",
   "pt": "o nariz",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Nasen"
  },
  {
   "de": "Mund",
   "artigo": "der",
   "pt": "a boca",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Münder"
  },
  {
   "de": "Lippe",
   "artigo": "die",
   "pt": "o lábio",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Lippen"
  },
  {
   "de": "Zahn",
   "artigo": "der",
   "pt": "o dente",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Zähne"
  },
  {
   "de": "Zunge",
   "artigo": "die",
   "pt": "a língua",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Zungen"
  },
  {
   "de": "Haar",
   "artigo": "das",
   "pt": "o cabelo",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Haare"
  },
  {
   "de": "Bart",
   "artigo": "der",
   "pt": "a barba",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Bärte"
  },
  {
   "de": "Stirn",
   "artigo": "die",
   "pt": "a testa",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Stirnen"
  },
  {
   "de": "Wange",
   "artigo": "die",
   "pt": "a bochecha",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Wangen"
  },
  {
   "de": "Kinn",
   "artigo": "das",
   "pt": "o queixo",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Kinne"
  },
  {
   "de": "Hals",
   "artigo": "der",
   "pt": "o pescoço / a garganta",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Hälse"
  },
  {
   "de": "Schulter",
   "artigo": "die",
   "pt": "o ombro",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Schultern"
  },
  {
   "de": "Arm",
   "artigo": "der",
   "pt": "o braço",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Arme"
  },
  {
   "de": "Ellbogen",
   "artigo": "der",
   "pt": "o cotovelo",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Ellbogen"
  },
  {
   "de": "Hand",
   "artigo": "die",
   "pt": "a mão",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Hände"
  },
  {
   "de": "Finger",
   "artigo": "der",
   "pt": "o dedo",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Finger"
  },
  {
   "de": "Daumen",
   "artigo": "der",
   "pt": "o polegar",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Daumen"
  },
  {
   "de": "Fingernagel",
   "artigo": "der",
   "pt": "a unha",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Fingernägel"
  },
  {
   "de": "Brust",
   "artigo": "die",
   "pt": "o peito",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Brüste"
  },
  {
   "de": "Bauch",
   "artigo": "der",
   "pt": "a barriga",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Bäuche"
  },
  {
   "de": "Rücken",
   "artigo": "der",
   "pt": "as costas",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Rücken"
  },
  {
   "de": "Bein",
   "artigo": "das",
   "pt": "a perna",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Beine"
  },
  {
   "de": "Knie",
   "artigo": "das",
   "pt": "o joelho",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Knie"
  },
  {
   "de": "Fuß",
   "artigo": "der",
   "pt": "o pé",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Füße"
  },
  {
   "de": "Zehe",
   "artigo": "die",
   "pt": "o dedo do pé",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Zehen"
  },
  {
   "de": "Ferse",
   "artigo": "die",
   "pt": "o calcanhar",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Fersen"
  },
  {
   "de": "Herz",
   "artigo": "das",
   "pt": "o coração",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Herzen"
  },
  {
   "de": "Blut",
   "artigo": "das",
   "pt": "o sangue",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Blute"
  },
  {
   "de": "Haut",
   "artigo": "die",
   "pt": "a pele",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Häute"
  },
  {
   "de": "Knochen",
   "artigo": "der",
   "pt": "o osso",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Knochen"
  },
  {
   "de": "Muskel",
   "artigo": "der",
   "pt": "o músculo",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Muskeln"
  },
  {
   "de": "Gehirn",
   "artigo": "das",
   "pt": "o cérebro",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Gehirne"
  },
  {
   "de": "Lunge",
   "artigo": "die",
   "pt": "o pulmão",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Lungen"
  },
  {
   "de": "Magen",
   "artigo": "der",
   "pt": "o estômago",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Mägen"
  },
  {
   "de": "Leber",
   "artigo": "die",
   "pt": "o fígado",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Lebern"
  },
  {
   "de": "Niere",
   "artigo": "die",
   "pt": "o rim",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Nieren"
  },
  {
   "de": "Gelenk",
   "artigo": "das",
   "pt": "a articulação",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Gelenke"
  },
  {
   "de": "Körper",
   "artigo": "der",
   "pt": "o corpo",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Körper"
  },
  {
   "de": "Gesundheit",
   "artigo": "die",
   "pt": "a saúde",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": ""
  },
  {
   "de": "Krankheit",
   "artigo": "die",
   "pt": "a doença",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Krankheiten"
  },
  {
   "de": "Schmerz",
   "artigo": "der",
   "pt": "a dor",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Schmerzen"
  },
  {
   "de": "Fieber",
   "artigo": "das",
   "pt": "a febre",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Fieber"
  },
  {
   "de": "Erkältung",
   "artigo": "die",
   "pt": "o resfriado",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Erkältungen"
  },
  {
   "de": "Husten",
   "artigo": "der",
   "pt": "a tosse",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Husten"
  },
  {
   "de": "Schnupfen",
   "artigo": "der",
   "pt": "a coriza",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Schnupfen"
  },
  {
   "de": "Grippe",
   "artigo": "die",
   "pt": "a gripe",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Grippen"
  },
  {
   "de": "Wunde",
   "artigo": "die",
   "pt": "a ferida",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Wunden"
  },
  {
   "de": "Medikament",
   "artigo": "das",
   "pt": "o remédio",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Medikamente"
  },
  {
   "de": "Tablette",
   "artigo": "die",
   "pt": "o comprimido",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Tabletten"
  },
  {
   "de": "Pflaster",
   "artigo": "das",
   "pt": "o curativo (band-aid)",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Pflaster"
  },
  {
   "de": "Spritze",
   "artigo": "die",
   "pt": "a injeção",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Spritzen"
  },
  {
   "de": "Verletzung",
   "artigo": "die",
   "pt": "o ferimento",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Verletzungen"
  },
  {
   "de": "Allergie",
   "artigo": "die",
   "pt": "a alergia",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Allergien"
  },
  {
   "de": "Krankenwagen",
   "artigo": "der",
   "pt": "a ambulância",
-  "categoria": "corpo"
+  "categoria": "corpo",
+  "plural": "Krankenwagen"
  },
  {
   "de": "Kündigung",
   "artigo": "die",
   "pt": "a demissão",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kündigungen"
  },
  {
   "de": "Überstunde",
   "artigo": "die",
   "pt": "a hora extra",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Überstunden"
  },
  {
   "de": "Rente",
   "artigo": "die",
   "pt": "a aposentadoria",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Renten"
  },
  {
   "de": "Arbeitsplatz",
   "artigo": "der",
   "pt": "o local de trabalho",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Arbeitsplätze"
  },
  {
   "de": "Arbeitgeber",
   "artigo": "der",
   "pt": "o empregador",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Arbeitgeber"
  },
  {
   "de": "Arbeitnehmer",
   "artigo": "der",
   "pt": "o empregado",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Arbeitnehmer"
  },
  {
   "de": "Arbeit",
   "artigo": "die",
   "pt": "o trabalho",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Arbeiten"
  },
  {
   "de": "Beruf",
   "artigo": "der",
   "pt": "a profissão",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Berufe"
  },
  {
   "de": "Job",
   "artigo": "der",
   "pt": "o emprego",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Jobs"
  },
  {
   "de": "Chef",
   "artigo": "der",
   "pt": "o chefe",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Chefs"
  },
  {
   "de": "Chefin",
   "artigo": "die",
   "pt": "a chefe",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Chefinnen"
  },
  {
   "de": "Kollege",
   "artigo": "der",
   "pt": "o colega",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kollegen"
  },
  {
   "de": "Kollegin",
   "artigo": "die",
   "pt": "a colega",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kolleginnen"
  },
  {
   "de": "Büro",
   "artigo": "das",
   "pt": "o escritório",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Büros"
  },
  {
   "de": "Firma",
   "artigo": "die",
   "pt": "a empresa",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Firmen"
  },
  {
   "de": "Unternehmen",
   "artigo": "das",
   "pt": "a empresa",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Unternehmen"
  },
  {
   "de": "Betrieb",
   "artigo": "der",
   "pt": "a empresa / a fábrica",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Betriebe"
  },
  {
   "de": "Geld",
   "artigo": "das",
   "pt": "o dinheiro",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Gelder"
  },
  {
   "de": "Lohn",
   "artigo": "der",
   "pt": "o salário",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Löhne"
  },
  {
   "de": "Gehalt",
   "artigo": "das",
   "pt": "o salário",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Gehälter"
  },
  {
   "de": "Rechnung",
   "artigo": "die",
   "pt": "a conta (fatura)",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Rechnungen"
  },
  {
   "de": "Vertrag",
   "artigo": "der",
   "pt": "o contrato",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Verträge"
  },
  {
   "de": "Termin",
   "artigo": "der",
   "pt": "o horário marcado",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Termine"
  },
  {
   "de": "Besprechung",
   "artigo": "die",
   "pt": "a reunião",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Besprechungen"
  },
  {
   "de": "Meeting",
   "artigo": "das",
   "pt": "a reunião",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Meetings"
  },
  {
   "de": "Bewerbung",
   "artigo": "die",
   "pt": "a candidatura",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Bewerbungen"
  },
  {
   "de": "Lebenslauf",
   "artigo": "der",
   "pt": "o currículo",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Lebensläufe"
  },
  {
   "de": "Vorstellungsgespräch",
   "artigo": "das",
   "pt": "a entrevista de emprego",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Vorstellungsgespräche"
  },
  {
   "de": "Stelle",
   "artigo": "die",
   "pt": "a vaga / o lugar",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Stellen"
  },
  {
   "de": "Praktikum",
   "artigo": "das",
   "pt": "o estágio",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Praktika"
  },
  {
   "de": "Praktikant",
   "artigo": "der",
   "pt": "o estagiário",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Praktikanten"
  },
  {
   "de": "Ausbildung",
   "artigo": "die",
   "pt": "a formação profissional",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Ausbildungen"
  },
  {
   "de": "Feierabend",
   "artigo": "der",
   "pt": "o fim do expediente",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Feierabende"
  },
  {
   "de": "Pause",
   "artigo": "die",
   "pt": "o intervalo",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Pausen"
  },
  {
   "de": "Schicht",
   "artigo": "die",
   "pt": "o turno",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Schichten"
  },
  {
   "de": "Kunde",
   "artigo": "der",
   "pt": "o cliente",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kunden"
  },
  {
   "de": "Kundin",
   "artigo": "die",
   "pt": "a cliente",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kundinnen"
  },
  {
   "de": "Auftrag",
   "artigo": "der",
   "pt": "o pedido / a encomenda",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Aufträge"
  },
  {
   "de": "Projekt",
   "artigo": "das",
   "pt": "o projeto",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Projekte"
  },
  {
   "de": "Aufgabe",
   "artigo": "die",
   "pt": "a tarefa",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Aufgaben"
  },
  {
   "de": "Erfolg",
   "artigo": "der",
   "pt": "o sucesso",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Erfolge"
  },
  {
   "de": "Steuer",
   "artigo": "die",
   "pt": "o imposto",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Steuern"
  },
  {
   "de": "Versicherung",
   "artigo": "die",
   "pt": "o seguro",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Versicherungen"
  },
  {
   "de": "Konto",
   "artigo": "das",
   "pt": "a conta bancária",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Konten"
  },
  {
   "de": "Kasse",
   "artigo": "die",
   "pt": "o caixa",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kassen"
  },
  {
   "de": "Preis",
   "artigo": "der",
   "pt": "o preço",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Preise"
  },
  {
   "de": "Arzt",
   "artigo": "der",
   "pt": "o médico",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Ärzte"
  },
  {
   "de": "Ärztin",
   "artigo": "die",
   "pt": "a médica",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Ärztinnen"
  },
  {
   "de": "Lehrer",
   "artigo": "der",
   "pt": "o professor",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Lehrer"
  },
  {
   "de": "Lehrerin",
   "artigo": "die",
   "pt": "a professora",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Lehrerinnen"
  },
  {
   "de": "Koch",
   "artigo": "der",
   "pt": "o cozinheiro",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Köche"
  },
  {
   "de": "Köchin",
   "artigo": "die",
   "pt": "a cozinheira",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Köchinnen"
  },
  {
   "de": "Verkäufer",
   "artigo": "der",
   "pt": "o vendedor",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Verkäufer"
  },
  {
   "de": "Verkäuferin",
   "artigo": "die",
   "pt": "a vendedora",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Verkäuferinnen"
  },
  {
   "de": "Kellner",
   "artigo": "der",
   "pt": "o garçom",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kellner"
  },
  {
   "de": "Kellnerin",
   "artigo": "die",
   "pt": "a garçonete",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Kellnerinnen"
  },
  {
   "de": "Polizist",
   "artigo": "der",
   "pt": "o policial",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Polizisten"
  },
  {
   "de": "Ingenieur",
   "artigo": "der",
   "pt": "o engenheiro",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Ingenieure"
  },
  {
   "de": "Entwickler",
   "artigo": "der",
   "pt": "o desenvolvedor",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Entwickler"
  },
  {
   "de": "Programmierer",
   "artigo": "der",
   "pt": "o programador",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Programmierer"
  },
  {
   "de": "Fahrer",
   "artigo": "der",
   "pt": "o motorista",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Fahrer"
  },
  {
   "de": "Bäcker",
   "artigo": "der",
   "pt": "o padeiro",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Bäcker"
  },
  {
   "de": "Friseur",
   "artigo": "der",
   "pt": "o cabeleireiro",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Friseure"
  },
  {
   "de": "Handwerker",
   "artigo": "der",
   "pt": "o artesão / o técnico",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Handwerker"
  },
  {
   "de": "Mechaniker",
   "artigo": "der",
   "pt": "o mecânico",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Mechaniker"
  },
  {
   "de": "Krankenschwester",
   "artigo": "die",
   "pt": "a enfermeira",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Krankenschwestern"
  },
  {
   "de": "Anwalt",
   "artigo": "der",
   "pt": "o advogado",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Anwälte"
  },
  {
   "de": "Journalist",
   "artigo": "der",
   "pt": "o jornalista",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Journalisten"
  },
  {
   "de": "Journalistin",
   "artigo": "die",
   "pt": "a jornalista",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Journalistinnen"
  },
  {
   "de": "Student",
   "artigo": "der",
   "pt": "o estudante (universitário)",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Studenten"
  },
  {
   "de": "Studentin",
   "artigo": "die",
   "pt": "a estudante (universitária)",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Studentinnen"
  },
  {
   "de": "Mitarbeiter",
   "artigo": "der",
   "pt": "o funcionário",
-  "categoria": "trabalho"
+  "categoria": "trabalho",
+  "plural": "Mitarbeiter"
  },
  {
   "de": "Stadt",
   "artigo": "die",
   "pt": "a cidade",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Städte"
  },
  {
   "de": "Dorf",
   "artigo": "das",
   "pt": "a vila / a aldeia",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Dörfer"
  },
  {
   "de": "Straße",
   "artigo": "die",
   "pt": "a rua",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Straßen"
  },
  {
   "de": "Platz",
   "artigo": "der",
   "pt": "a praça / o lugar",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Plätze"
  },
  {
   "de": "Ecke",
   "artigo": "die",
   "pt": "a esquina / o canto",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Ecken"
  },
  {
   "de": "Bahnhof",
   "artigo": "der",
   "pt": "a estação de trem",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Bahnhöfe"
  },
  {
   "de": "Flughafen",
   "artigo": "der",
   "pt": "o aeroporto",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Flughäfen"
  },
  {
   "de": "Haltestelle",
   "artigo": "die",
   "pt": "o ponto de ônibus",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Haltestellen"
  },
  {
   "de": "Kirche",
   "artigo": "die",
   "pt": "a igreja",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Kirchen"
  },
  {
   "de": "Dom",
   "artigo": "der",
   "pt": "a catedral",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Dome"
  },
  {
   "de": "Schule",
   "artigo": "die",
   "pt": "a escola",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Schulen"
  },
  {
   "de": "Universität",
   "artigo": "die",
   "pt": "a universidade",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Universitäten"
  },
  {
   "de": "Krankenhaus",
   "artigo": "das",
   "pt": "o hospital",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Krankenhäuser"
  },
  {
   "de": "Apotheke",
   "artigo": "die",
   "pt": "a farmácia",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Apotheken"
  },
  {
   "de": "Bank",
   "artigo": "die",
   "pt": "o banco",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Banken"
  },
  {
   "de": "Post",
   "artigo": "die",
   "pt": "os correios",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Posten"
  },
  {
   "de": "Supermarkt",
   "artigo": "der",
   "pt": "o supermercado",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Supermärkte"
  },
  {
   "de": "Geschäft",
   "artigo": "das",
   "pt": "a loja",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Geschäfte"
  },
  {
   "de": "Laden",
   "artigo": "der",
   "pt": "a lojinha",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Läden"
  },
  {
   "de": "Bäckerei",
   "artigo": "die",
   "pt": "a padaria",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Bäckereien"
  },
  {
   "de": "Metzgerei",
   "artigo": "die",
   "pt": "o açougue",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Metzgereien"
  },
  {
   "de": "Restaurant",
   "artigo": "das",
   "pt": "o restaurante",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Restaurants"
  },
  {
   "de": "Café",
   "artigo": "das",
   "pt": "a cafeteria",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Cafés"
  },
  {
   "de": "Kneipe",
   "artigo": "die",
   "pt": "o bar",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Kneipen"
  },
  {
   "de": "Hotel",
   "artigo": "das",
   "pt": "o hotel",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Hotels"
  },
  {
   "de": "Kino",
   "artigo": "das",
   "pt": "o cinema",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Kinos"
  },
  {
   "de": "Theater",
   "artigo": "das",
   "pt": "o teatro",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Theater"
  },
  {
   "de": "Museum",
   "artigo": "das",
   "pt": "o museu",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Museen"
  },
  {
   "de": "Bibliothek",
   "artigo": "die",
   "pt": "a biblioteca",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Bibliotheken"
  },
  {
   "de": "Park",
   "artigo": "der",
   "pt": "o parque",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Parks"
  },
  {
   "de": "Spielplatz",
   "artigo": "der",
   "pt": "o parquinho",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Spielplätze"
  },
  {
   "de": "Schwimmbad",
   "artigo": "das",
   "pt": "a piscina pública",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Schwimmbäder"
  },
  {
   "de": "Stadion",
   "artigo": "das",
   "pt": "o estádio",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Stadien"
  },
  {
   "de": "Brücke",
   "artigo": "die",
   "pt": "a ponte",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Brücken"
  },
  {
   "de": "Markt",
   "artigo": "der",
   "pt": "a feira / o mercado",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Märkte"
  },
  {
   "de": "Polizei",
   "artigo": "die",
   "pt": "a polícia",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Polizeien"
  },
  {
   "de": "Rathaus",
   "artigo": "das",
   "pt": "a prefeitura",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Rathäuser"
  },
  {
   "de": "Amt",
   "artigo": "das",
   "pt": "a repartição pública",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Ämter"
  },
  {
   "de": "Botschaft",
   "artigo": "die",
   "pt": "a embaixada",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Botschaften"
  },
  {
   "de": "Gebäude",
   "artigo": "das",
   "pt": "o prédio",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Gebäude"
  },
  {
   "de": "Turm",
   "artigo": "der",
   "pt": "a torre",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Türme"
  },
  {
   "de": "Schloss",
   "artigo": "das",
   "pt": "o castelo / a fechadura",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Schlösser"
  },
  {
   "de": "Burg",
   "artigo": "die",
   "pt": "a fortaleza (castelo)",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Burgen"
  },
  {
   "de": "Mauer",
   "artigo": "die",
   "pt": "o muro",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Mauern"
  },
  {
   "de": "Brunnen",
   "artigo": "der",
   "pt": "a fonte / o poço",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Brunnen"
  },
  {
   "de": "Denkmal",
   "artigo": "das",
   "pt": "o monumento",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Denkmale"
  },
  {
   "de": "Fabrik",
   "artigo": "die",
   "pt": "a fábrica",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Fabriken"
  },
  {
   "de": "Zentrum",
   "artigo": "das",
   "pt": "o centro",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Zentren"
  },
  {
   "de": "Innenstadt",
   "artigo": "die",
   "pt": "o centro da cidade",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Innenstädte"
  },
  {
   "de": "Stadtteil",
   "artigo": "der",
   "pt": "o bairro",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Stadtteile"
  },
  {
   "de": "Hauptstadt",
   "artigo": "die",
   "pt": "a capital",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Hauptstädte"
  },
  {
   "de": "Kreuzung",
   "artigo": "die",
   "pt": "o cruzamento",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Kreuzungen"
  },
  {
   "de": "Bürgersteig",
   "artigo": "der",
   "pt": "a calçada",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Bürgersteige"
  },
  {
   "de": "Parkplatz",
   "artigo": "der",
   "pt": "o estacionamento",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Parkplätze"
  },
  {
   "de": "Tankstelle",
   "artigo": "die",
   "pt": "o posto de gasolina",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Tankstellen"
  },
  {
   "de": "Werkstatt",
   "artigo": "die",
   "pt": "a oficina",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Werkstätten"
  },
  {
   "de": "Einkaufszentrum",
   "artigo": "das",
   "pt": "o shopping",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Einkaufszentren"
  },
  {
   "de": "Friedhof",
   "artigo": "der",
   "pt": "o cemitério",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Friedhöfe"
  },
  {
   "de": "Gefängnis",
   "artigo": "das",
   "pt": "a prisão",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Gefängnisse"
  },
  {
   "de": "Feuerwehr",
   "artigo": "die",
   "pt": "os bombeiros",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Feuerwehren"
  },
  {
   "de": "Viertel",
   "artigo": "das",
   "pt": "o bairro",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Viertel"
  },
  {
   "de": "Gasse",
   "artigo": "die",
   "pt": "a viela",
-  "categoria": "cidade"
+  "categoria": "cidade",
+  "plural": "Gassen"
  },
  {
   "de": "Rückfahrt",
   "artigo": "die",
   "pt": "a volta (viagem de volta)",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Rückfahrten"
  },
  {
   "de": "Landung",
   "artigo": "die",
   "pt": "o pouso",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Landungen"
  },
  {
   "de": "Abflug",
   "artigo": "der",
   "pt": "a decolagem (partida do voo)",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Abflüge"
  },
  {
   "de": "Wagen",
   "artigo": "der",
   "pt": "o carro / o vagão",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Wagen"
  },
  {
   "de": "Fahrgast",
   "artigo": "der",
   "pt": "o passageiro (de ônibus/trem)",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Fahrgäste"
  },
  {
   "de": "Auto",
   "artigo": "das",
   "pt": "o carro",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Autos"
  },
  {
   "de": "Bus",
   "artigo": "der",
   "pt": "o ônibus",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Busse"
  },
  {
   "de": "Zug",
   "artigo": "der",
   "pt": "o trem",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Züge"
  },
  {
   "de": "Bahn",
   "artigo": "die",
   "pt": "o trem / a ferrovia",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Bahnen"
  },
  {
   "de": "Straßenbahn",
   "artigo": "die",
   "pt": "o bonde",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Straßenbahnen"
  },
  {
   "de": "U-Bahn",
   "artigo": "die",
   "pt": "o metrô",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "U-Bahnen"
  },
  {
   "de": "S-Bahn",
   "artigo": "die",
   "pt": "o trem urbano",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "S-Bahnen"
  },
  {
   "de": "Fahrrad",
   "artigo": "das",
   "pt": "a bicicleta",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Fahrräder"
  },
  {
   "de": "Flugzeug",
   "artigo": "das",
   "pt": "o avião",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Flugzeuge"
  },
  {
   "de": "Schiff",
   "artigo": "das",
   "pt": "o navio",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Schiffe"
  },
  {
   "de": "Boot",
   "artigo": "das",
   "pt": "o barco",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Boote"
  },
  {
   "de": "Taxi",
   "artigo": "das",
   "pt": "o táxi",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Taxis"
  },
  {
   "de": "Motorrad",
   "artigo": "das",
   "pt": "a moto",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Motorräder"
  },
  {
   "de": "Lastwagen",
   "artigo": "der",
   "pt": "o caminhão",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Lastwagen"
  },
  {
   "de": "Roller",
   "artigo": "der",
   "pt": "a patinete / a scooter",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Roller"
  },
  {
   "de": "Fähre",
   "artigo": "die",
   "pt": "a balsa",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Fähren"
  },
  {
   "de": "Hubschrauber",
   "artigo": "der",
   "pt": "o helicóptero",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Hubschrauber"
  },
  {
   "de": "Fahrkarte",
   "artigo": "die",
   "pt": "a passagem",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Fahrkarten"
  },
  {
   "de": "Ticket",
   "artigo": "das",
   "pt": "o bilhete",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Tickets"
  },
  {
   "de": "Fahrplan",
   "artigo": "der",
   "pt": "o horário (de transporte)",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Fahrpläne"
  },
  {
   "de": "Bahnsteig",
   "artigo": "der",
   "pt": "a plataforma",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Bahnsteige"
  },
  {
   "de": "Gleis",
   "artigo": "das",
   "pt": "o trilho / a linha",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Gleise"
  },
  {
   "de": "Abfahrt",
   "artigo": "die",
   "pt": "a partida",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Abfahrten"
  },
  {
   "de": "Ankunft",
   "artigo": "die",
   "pt": "a chegada",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Ankünfte"
  },
  {
   "de": "Verspätung",
   "artigo": "die",
   "pt": "o atraso",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Verspätungen"
  },
  {
   "de": "Weg",
   "artigo": "der",
   "pt": "o caminho",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Wege"
  },
  {
   "de": "Ampel",
   "artigo": "die",
   "pt": "o semáforo",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Ampeln"
  },
  {
   "de": "Autobahn",
   "artigo": "die",
   "pt": "a rodovia",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Autobahnen"
  },
  {
   "de": "Stau",
   "artigo": "der",
   "pt": "o engarrafamento",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Staus"
  },
  {
   "de": "Kurve",
   "artigo": "die",
   "pt": "a curva",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Kurven"
  },
  {
   "de": "Rad",
   "artigo": "das",
   "pt": "a roda",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Räder"
  },
  {
   "de": "Reifen",
   "artigo": "der",
   "pt": "o pneu",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Reifen"
  },
  {
   "de": "Lenkrad",
   "artigo": "das",
   "pt": "o volante",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Lenkräder"
  },
  {
   "de": "Motor",
   "artigo": "der",
   "pt": "o motor",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Motoren"
  },
  {
   "de": "Benzin",
   "artigo": "das",
   "pt": "a gasolina",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Benzine"
  },
  {
   "de": "Führerschein",
   "artigo": "der",
   "pt": "a carteira de motorista",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Führerscheine"
  },
  {
   "de": "Unfall",
   "artigo": "der",
   "pt": "o acidente",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Unfälle"
  },
  {
   "de": "Reise",
   "artigo": "die",
   "pt": "a viagem",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Reisen"
  },
  {
   "de": "Koffer",
   "artigo": "der",
   "pt": "a mala",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Koffer"
  },
  {
   "de": "Pass",
   "artigo": "der",
   "pt": "o passaporte",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Pässe"
  },
  {
   "de": "Gepäck",
   "artigo": "das",
   "pt": "a bagagem",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": ""
  },
  {
   "de": "Grenze",
   "artigo": "die",
   "pt": "a fronteira",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Grenzen"
  },
  {
   "de": "Stadtplan",
   "artigo": "der",
   "pt": "o mapa da cidade",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Stadtpläne"
  },
  {
   "de": "Richtung",
   "artigo": "die",
   "pt": "a direção",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Richtungen"
  },
  {
   "de": "Entfernung",
   "artigo": "die",
   "pt": "a distância",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Entfernungen"
  },
  {
   "de": "Kilometer",
   "artigo": "der",
   "pt": "o quilômetro",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Kilometer"
  },
  {
   "de": "Geschwindigkeit",
   "artigo": "die",
   "pt": "a velocidade",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Geschwindigkeiten"
  },
  {
   "de": "Gurt",
   "artigo": "der",
   "pt": "o cinto (de segurança)",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Gurte"
  },
  {
   "de": "Panne",
   "artigo": "die",
   "pt": "a pane",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Pannen"
  },
  {
   "de": "Hafen",
   "artigo": "der",
   "pt": "o porto",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Häfen"
  },
  {
   "de": "Flug",
   "artigo": "der",
   "pt": "o voo",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Flüge"
  },
  {
   "de": "Passagier",
   "artigo": "der",
   "pt": "o passageiro",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Passagiere"
  },
  {
   "de": "Pilot",
   "artigo": "der",
   "pt": "o piloto",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Piloten"
  },
  {
   "de": "Station",
   "artigo": "die",
   "pt": "a estação",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Stationen"
  },
  {
   "de": "Ausflug",
   "artigo": "der",
   "pt": "o passeio",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Ausflüge"
  },
  {
   "de": "Fahrt",
   "artigo": "die",
   "pt": "a viagem / o trajeto",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Fahrten"
  },
  {
   "de": "Tourist",
   "artigo": "der",
   "pt": "o turista",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Touristen"
  },
  {
   "de": "Unterkunft",
   "artigo": "die",
   "pt": "a hospedagem",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Unterkünfte"
  },
  {
   "de": "Buchung",
   "artigo": "die",
   "pt": "a reserva",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Buchungen"
  },
  {
   "de": "Sitzplatz",
   "artigo": "der",
   "pt": "o assento",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Sitzplätze"
  },
  {
   "de": "Schalter",
   "artigo": "der",
   "pt": "o balcão (de atendimento)",
-  "categoria": "transporte"
+  "categoria": "transporte",
+  "plural": "Schalter"
  },
  {
   "de": "Hagel",
   "artigo": "der",
   "pt": "o granizo",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": ""
  },
  {
   "de": "Frost",
   "artigo": "der",
   "pt": "a geada",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Fröste"
  },
  {
   "de": "Hitze",
   "artigo": "die",
   "pt": "o calor",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Hitzen"
  },
  {
   "de": "Kälte",
   "artigo": "die",
   "pt": "o frio",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": ""
  },
  {
   "de": "Sturm",
   "artigo": "der",
   "pt": "a tempestade (vento)",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Stürme"
  },
  {
   "de": "Pfütze",
   "artigo": "die",
   "pt": "a poça",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Pfützen"
  },
  {
   "de": "Busch",
   "artigo": "der",
   "pt": "o arbusto",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Büsche"
  },
  {
   "de": "Tanne",
   "artigo": "die",
   "pt": "o pinheiro",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Tannen"
  },
  {
   "de": "Eiche",
   "artigo": "die",
   "pt": "o carvalho",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Eichen"
  },
  {
   "de": "Kaktus",
   "artigo": "der",
   "pt": "o cacto",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Kakteen"
  },
  {
   "de": "Gebirge",
   "artigo": "das",
   "pt": "a cordilheira",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Gebirge"
  },
  {
   "de": "Sonne",
   "artigo": "die",
   "pt": "o sol",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Sonnen"
  },
  {
   "de": "Mond",
   "artigo": "der",
   "pt": "a lua",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Monde"
  },
  {
   "de": "Stern",
   "artigo": "der",
   "pt": "a estrela",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Sterne"
  },
  {
   "de": "Himmel",
   "artigo": "der",
   "pt": "o céu",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Himmel"
  },
  {
   "de": "Wetter",
   "artigo": "das",
   "pt": "o tempo (clima)",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wetter"
  },
  {
   "de": "Regen",
   "artigo": "der",
   "pt": "a chuva",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Regen"
  },
  {
   "de": "Schnee",
   "artigo": "der",
   "pt": "a neve",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": ""
  },
  {
   "de": "Wind",
   "artigo": "der",
   "pt": "o vento",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Winde"
  },
  {
   "de": "Wolke",
   "artigo": "die",
   "pt": "a nuvem",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wolken"
  },
  {
   "de": "Gewitter",
   "artigo": "das",
   "pt": "a tempestade",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Gewitter"
  },
  {
   "de": "Blitz",
   "artigo": "der",
   "pt": "o relâmpago",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Blitze"
  },
  {
   "de": "Donner",
   "artigo": "der",
   "pt": "o trovão",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Donner"
  },
  {
   "de": "Nebel",
   "artigo": "der",
   "pt": "a neblina",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Nebel"
  },
  {
   "de": "Temperatur",
   "artigo": "die",
   "pt": "a temperatura",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Temperaturen"
  },
  {
   "de": "Baum",
   "artigo": "der",
   "pt": "a árvore",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Bäume"
  },
  {
   "de": "Blume",
   "artigo": "die",
   "pt": "a flor",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Blumen"
  },
  {
   "de": "Gras",
   "artigo": "das",
   "pt": "a grama",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Gräser"
  },
  {
   "de": "Blatt",
   "artigo": "das",
   "pt": "a folha",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Blätter"
  },
  {
   "de": "Ast",
   "artigo": "der",
   "pt": "o galho",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Äste"
  },
  {
   "de": "Wurzel",
   "artigo": "die",
   "pt": "a raiz",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wurzeln"
  },
  {
   "de": "Rose",
   "artigo": "die",
   "pt": "a rosa",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Rosen"
  },
  {
   "de": "Wald",
   "artigo": "der",
   "pt": "a floresta",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wälder"
  },
  {
   "de": "Berg",
   "artigo": "der",
   "pt": "a montanha",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Berge"
  },
  {
   "de": "Hügel",
   "artigo": "der",
   "pt": "a colina",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Hügel"
  },
  {
   "de": "Tal",
   "artigo": "das",
   "pt": "o vale",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Täler"
  },
  {
   "de": "Fluss",
   "artigo": "der",
   "pt": "o rio",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Flüsse"
  },
  {
   "de": "See",
   "artigo": "der",
   "pt": "o lago",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Seen"
  },
  {
   "de": "Meer",
   "artigo": "das",
   "pt": "o mar",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Meere"
  },
  {
   "de": "Ozean",
   "artigo": "der",
   "pt": "o oceano",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Ozeane"
  },
  {
   "de": "Strand",
   "artigo": "der",
   "pt": "a praia",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Strände"
  },
  {
   "de": "Insel",
   "artigo": "die",
   "pt": "a ilha",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Inseln"
  },
  {
   "de": "Küste",
   "artigo": "die",
   "pt": "a costa",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Küsten"
  },
  {
   "de": "Welle",
   "artigo": "die",
   "pt": "a onda",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wellen"
  },
  {
   "de": "Sand",
   "artigo": "der",
   "pt": "a areia",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Sande"
  },
  {
   "de": "Stein",
   "artigo": "der",
   "pt": "a pedra",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Steine"
  },
  {
   "de": "Felsen",
   "artigo": "der",
   "pt": "a rocha",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Felsen"
  },
  {
   "de": "Wüste",
   "artigo": "die",
   "pt": "o deserto",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wüsten"
  },
  {
   "de": "Feld",
   "artigo": "das",
   "pt": "o campo (de plantação)",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Felder"
  },
  {
   "de": "Wiese",
   "artigo": "die",
   "pt": "o prado",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wiesen"
  },
  {
   "de": "Natur",
   "artigo": "die",
   "pt": "a natureza",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Naturen"
  },
  {
   "de": "Feuer",
   "artigo": "das",
   "pt": "o fogo",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Feuer"
  },
  {
   "de": "Luft",
   "artigo": "die",
   "pt": "o ar",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Lüfte"
  },
  {
   "de": "Erde",
   "artigo": "die",
   "pt": "a terra",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Erden"
  },
  {
   "de": "Welt",
   "artigo": "die",
   "pt": "o mundo",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Welten"
  },
  {
   "de": "Land",
   "artigo": "das",
   "pt": "o país / o campo",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Länder"
  },
  {
   "de": "Planet",
   "artigo": "der",
   "pt": "o planeta",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Planeten"
  },
  {
   "de": "Universum",
   "artigo": "das",
   "pt": "o universo",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Universen"
  },
  {
   "de": "Umwelt",
   "artigo": "die",
   "pt": "o meio ambiente",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Umwelten"
  },
  {
   "de": "Sonnenschein",
   "artigo": "der",
   "pt": "a luz do sol",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": ""
  },
  {
   "de": "Regenbogen",
   "artigo": "der",
   "pt": "o arco-íris",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Regenbogen"
  },
  {
   "de": "Landschaft",
   "artigo": "die",
   "pt": "a paisagem",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Landschaften"
  },
  {
   "de": "Wasserfall",
   "artigo": "der",
   "pt": "a cachoeira",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Wasserfälle"
  },
  {
   "de": "Höhle",
   "artigo": "die",
   "pt": "a caverna",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Höhlen"
  },
  {
   "de": "Vulkan",
   "artigo": "der",
   "pt": "o vulcão",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Vulkane"
  },
  {
   "de": "Klima",
   "artigo": "das",
   "pt": "o clima",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Klimas"
  },
  {
   "de": "Jahreszeit",
   "artigo": "die",
   "pt": "a estação do ano",
-  "categoria": "natureza"
+  "categoria": "natureza",
+  "plural": "Jahreszeiten"
  },
  {
   "de": "Weile",
   "artigo": "die",
   "pt": "o tempinho (um tempo)",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": ""
  },
  {
   "de": "Mal",
   "artigo": "das",
   "pt": "a vez",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Male"
  },
  {
   "de": "Frist",
   "artigo": "die",
   "pt": "o prazo",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Fristen"
  },
  {
   "de": "Verabredung",
   "artigo": "die",
   "pt": "o encontro marcado",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Verabredungen"
  },
  {
   "de": "Sonnenaufgang",
   "artigo": "der",
   "pt": "o nascer do sol",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Sonnenaufgänge"
  },
  {
   "de": "Sonnenuntergang",
   "artigo": "der",
   "pt": "o pôr do sol",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Sonnenuntergänge"
  },
  {
   "de": "Jugend",
   "artigo": "die",
   "pt": "a juventude",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": ""
  },
  {
   "de": "Kindheit",
   "artigo": "die",
   "pt": "a infância",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": ""
  },
  {
   "de": "Alter",
   "artigo": "das",
   "pt": "a idade / a velhice",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Alter"
  },
  {
   "de": "Zeit",
   "artigo": "die",
   "pt": "o tempo",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Zeiten"
  },
  {
   "de": "Tag",
   "artigo": "der",
   "pt": "o dia",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Tage"
  },
  {
   "de": "Nacht",
   "artigo": "die",
   "pt": "a noite (madrugada)",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Nächte"
  },
  {
   "de": "Morgen",
   "artigo": "der",
   "pt": "a manhã",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Morgen"
  },
  {
   "de": "Vormittag",
   "artigo": "der",
   "pt": "a manhã (antes do meio-dia)",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Vormittage"
  },
  {
   "de": "Mittag",
   "artigo": "der",
   "pt": "o meio-dia",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Mittage"
  },
  {
   "de": "Nachmittag",
   "artigo": "der",
   "pt": "a tarde",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Nachmittage"
  },
  {
   "de": "Abend",
   "artigo": "der",
   "pt": "o fim de tarde / a noite",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Abende"
  },
  {
   "de": "Mitternacht",
   "artigo": "die",
   "pt": "a meia-noite",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Mitternächte"
  },
  {
   "de": "Woche",
   "artigo": "die",
   "pt": "a semana",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Wochen"
  },
  {
   "de": "Monat",
   "artigo": "der",
   "pt": "o mês",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Monate"
  },
  {
   "de": "Jahr",
   "artigo": "das",
   "pt": "o ano",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Jahre"
  },
  {
   "de": "Jahrhundert",
   "artigo": "das",
   "pt": "o século",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Jahrhunderte"
  },
  {
   "de": "Jahrzehnt",
   "artigo": "das",
   "pt": "a década",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Jahrzehnte"
  },
  {
   "de": "Stunde",
   "artigo": "die",
   "pt": "a hora",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Stunden"
  },
  {
   "de": "Minute",
   "artigo": "die",
   "pt": "o minuto",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Minuten"
  },
  {
   "de": "Sekunde",
   "artigo": "die",
   "pt": "o segundo",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Sekunden"
  },
  {
   "de": "Moment",
   "artigo": "der",
   "pt": "o momento",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Momente"
  },
  {
   "de": "Augenblick",
   "artigo": "der",
   "pt": "o instante",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Augenblicke"
  },
  {
   "de": "Montag",
   "artigo": "der",
   "pt": "a segunda-feira",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Montage"
  },
  {
   "de": "Dienstag",
   "artigo": "der",
   "pt": "a terça-feira",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Dienstage"
  },
  {
   "de": "Mittwoch",
   "artigo": "der",
   "pt": "a quarta-feira",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Mittwoche"
  },
  {
   "de": "Donnerstag",
   "artigo": "der",
   "pt": "a quinta-feira",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Donnerstage"
  },
  {
   "de": "Freitag",
   "artigo": "der",
   "pt": "a sexta-feira",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Freitage"
  },
  {
   "de": "Samstag",
   "artigo": "der",
   "pt": "o sábado",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Samstage"
  },
  {
   "de": "Sonntag",
   "artigo": "der",
   "pt": "o domingo",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Sonntage"
  },
  {
   "de": "Januar",
   "artigo": "der",
   "pt": "janeiro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Januare"
  },
  {
   "de": "Februar",
   "artigo": "der",
   "pt": "fevereiro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Februare"
  },
  {
   "de": "März",
   "artigo": "der",
   "pt": "março",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Märze"
  },
  {
   "de": "April",
   "artigo": "der",
   "pt": "abril",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Aprile"
  },
  {
   "de": "Mai",
   "artigo": "der",
   "pt": "maio",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Maie"
  },
  {
   "de": "Juni",
   "artigo": "der",
   "pt": "junho",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Junis"
  },
  {
   "de": "Juli",
   "artigo": "der",
   "pt": "julho",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Julis"
  },
  {
   "de": "August",
   "artigo": "der",
   "pt": "agosto",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Auguste"
  },
  {
   "de": "September",
   "artigo": "der",
   "pt": "setembro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "September"
  },
  {
   "de": "Oktober",
   "artigo": "der",
   "pt": "outubro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Oktober"
  },
  {
   "de": "November",
   "artigo": "der",
   "pt": "novembro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "November"
  },
  {
   "de": "Dezember",
   "artigo": "der",
   "pt": "dezembro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Dezember"
  },
  {
   "de": "Frühling",
   "artigo": "der",
   "pt": "a primavera",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Frühlinge"
  },
  {
   "de": "Sommer",
   "artigo": "der",
   "pt": "o verão",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Sommer"
  },
  {
   "de": "Herbst",
   "artigo": "der",
   "pt": "o outono",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Herbste"
  },
  {
   "de": "Winter",
   "artigo": "der",
   "pt": "o inverno",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Winter"
  },
  {
   "de": "Wochenende",
   "artigo": "das",
   "pt": "o fim de semana",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Wochenenden"
  },
  {
   "de": "Urlaub",
   "artigo": "der",
   "pt": "as férias",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Urlaube"
  },
  {
   "de": "Feiertag",
   "artigo": "der",
   "pt": "o feriado",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Feiertage"
  },
  {
   "de": "Geburtstag",
   "artigo": "der",
   "pt": "o aniversário",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Geburtstage"
  },
  {
   "de": "Datum",
   "artigo": "das",
   "pt": "a data",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Daten"
  },
  {
   "de": "Kalender",
   "artigo": "der",
   "pt": "o calendário",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Kalender"
  },
  {
   "de": "Vergangenheit",
   "artigo": "die",
   "pt": "o passado",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Vergangenheiten"
  },
  {
   "de": "Zukunft",
   "artigo": "die",
   "pt": "o futuro",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Zukünfte"
  },
  {
   "de": "Gegenwart",
   "artigo": "die",
   "pt": "o presente",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": ""
  },
  {
   "de": "Anfang",
   "artigo": "der",
   "pt": "o começo",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Anfänge"
  },
  {
   "de": "Ende",
   "artigo": "das",
   "pt": "o fim",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Enden"
  },
  {
   "de": "Uhrzeit",
   "artigo": "die",
   "pt": "o horário",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Uhrzeiten"
  },
  {
   "de": "Alltag",
   "artigo": "der",
   "pt": "o dia a dia",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Alltage"
  },
  {
   "de": "Dauer",
   "artigo": "die",
   "pt": "a duração",
-  "categoria": "tempo"
+  "categoria": "tempo",
+  "plural": "Dauern"
  },
  {
   "de": "Qualle",
   "artigo": "die",
   "pt": "a água-viva",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Quallen"
  },
  {
   "de": "Hamster",
   "artigo": "der",
   "pt": "o hamster",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Hamster"
  },
  {
   "de": "Pony",
   "artigo": "das",
   "pt": "o pônei",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Ponys"
  },
  {
   "de": "Kröte",
   "artigo": "die",
   "pt": "o sapo (cururu)",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Kröten"
  },
  {
   "de": "Marienkäfer",
   "artigo": "der",
   "pt": "a joaninha",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Marienkäfer"
  },
  {
   "de": "Hund",
   "artigo": "der",
   "pt": "o cachorro",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Hunde"
  },
  {
   "de": "Katze",
   "artigo": "die",
   "pt": "o gato",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Katzen"
  },
  {
   "de": "Pferd",
   "artigo": "das",
   "pt": "o cavalo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Pferde"
  },
  {
   "de": "Kuh",
   "artigo": "die",
   "pt": "a vaca",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Kühe"
  },
  {
   "de": "Schwein",
   "artigo": "das",
   "pt": "o porco",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Schweine"
  },
  {
   "de": "Huhn",
   "artigo": "das",
   "pt": "a galinha",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Hühner"
  },
  {
   "de": "Hahn",
   "artigo": "der",
   "pt": "o galo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Hähne"
  },
  {
   "de": "Vogel",
   "artigo": "der",
   "pt": "o pássaro",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Vögel"
  },
  {
   "de": "Maus",
   "artigo": "die",
   "pt": "o rato / o mouse",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Mäuse"
  },
  {
   "de": "Ratte",
   "artigo": "die",
   "pt": "a ratazana",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Ratten"
  },
  {
   "de": "Bär",
   "artigo": "der",
   "pt": "o urso",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Bären"
  },
  {
   "de": "Löwe",
   "artigo": "der",
   "pt": "o leão",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Löwen"
  },
  {
   "de": "Tiger",
   "artigo": "der",
   "pt": "o tigre",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Tiger"
  },
  {
   "de": "Elefant",
   "artigo": "der",
   "pt": "o elefante",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Elefanten"
  },
  {
   "de": "Affe",
   "artigo": "der",
   "pt": "o macaco",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Affen"
  },
  {
   "de": "Giraffe",
   "artigo": "die",
   "pt": "a girafa",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Giraffen"
  },
  {
   "de": "Zebra",
   "artigo": "das",
   "pt": "a zebra",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Zebras"
  },
  {
   "de": "Krokodil",
   "artigo": "das",
   "pt": "o crocodilo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Krokodile"
  },
  {
   "de": "Schlange",
   "artigo": "die",
   "pt": "a cobra / a fila",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Schlangen"
  },
  {
   "de": "Frosch",
   "artigo": "der",
   "pt": "o sapo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Frösche"
  },
  {
   "de": "Schildkröte",
   "artigo": "die",
   "pt": "a tartaruga",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Schildkröten"
  },
  {
   "de": "Biene",
   "artigo": "die",
   "pt": "a abelha",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Bienen"
  },
  {
   "de": "Spinne",
   "artigo": "die",
   "pt": "a aranha",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Spinnen"
  },
  {
   "de": "Fliege",
   "artigo": "die",
   "pt": "a mosca",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Fliegen"
  },
  {
   "de": "Mücke",
   "artigo": "die",
   "pt": "o mosquito",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Mücken"
  },
  {
   "de": "Schmetterling",
   "artigo": "der",
   "pt": "a borboleta",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Schmetterlinge"
  },
  {
   "de": "Ameise",
   "artigo": "die",
   "pt": "a formiga",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Ameisen"
  },
  {
   "de": "Käfer",
   "artigo": "der",
   "pt": "o besouro",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Käfer"
  },
  {
   "de": "Wurm",
   "artigo": "der",
   "pt": "a minhoca",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Würmer"
  },
  {
   "de": "Schnecke",
   "artigo": "die",
   "pt": "o caracol",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Schnecken"
  },
  {
   "de": "Tier",
   "artigo": "das",
   "pt": "o animal",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Tiere"
  },
  {
   "de": "Ente",
   "artigo": "die",
   "pt": "o pato",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Enten"
  },
  {
   "de": "Gans",
   "artigo": "die",
   "pt": "o ganso",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Gänse"
  },
  {
   "de": "Schaf",
   "artigo": "das",
   "pt": "a ovelha",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Schafe"
  },
  {
   "de": "Ziege",
   "artigo": "die",
   "pt": "a cabra",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Ziegen"
  },
  {
   "de": "Esel",
   "artigo": "der",
   "pt": "o burro",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Esel"
  },
  {
   "de": "Hase",
   "artigo": "der",
   "pt": "a lebre",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Hasen"
  },
  {
   "de": "Kaninchen",
   "artigo": "das",
   "pt": "o coelho",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Kaninchen"
  },
  {
   "de": "Eichhörnchen",
   "artigo": "das",
   "pt": "o esquilo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Eichhörnchen"
  },
  {
   "de": "Fuchs",
   "artigo": "der",
   "pt": "a raposa",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Füchse"
  },
  {
   "de": "Wolf",
   "artigo": "der",
   "pt": "o lobo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Wölfe"
  },
  {
   "de": "Reh",
   "artigo": "das",
   "pt": "a corça",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Rehe"
  },
  {
   "de": "Hirsch",
   "artigo": "der",
   "pt": "o cervo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Hirsche"
  },
  {
   "de": "Eule",
   "artigo": "die",
   "pt": "a coruja",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Eulen"
  },
  {
   "de": "Adler",
   "artigo": "der",
   "pt": "a águia",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Adler"
  },
  {
   "de": "Taube",
   "artigo": "die",
   "pt": "a pomba",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Tauben"
  },
  {
   "de": "Papagei",
   "artigo": "der",
   "pt": "o papagaio",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Papageien"
  },
  {
   "de": "Pinguin",
   "artigo": "der",
   "pt": "o pinguim",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Pinguine"
  },
  {
   "de": "Hai",
   "artigo": "der",
   "pt": "o tubarão",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Haie"
  },
  {
   "de": "Wal",
   "artigo": "der",
   "pt": "a baleia",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Wale"
  },
  {
   "de": "Delfin",
   "artigo": "der",
   "pt": "o golfinho",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Delfine"
  },
  {
   "de": "Robbe",
   "artigo": "die",
   "pt": "a foca",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Robben"
  },
  {
   "de": "Haustier",
   "artigo": "das",
   "pt": "o animal de estimação",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Haustiere"
  },
  {
   "de": "Igel",
   "artigo": "der",
   "pt": "o ouriço",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Igel"
  },
  {
   "de": "Fledermaus",
   "artigo": "die",
   "pt": "o morcego",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Fledermäuse"
  },
  {
   "de": "Kamel",
   "artigo": "das",
   "pt": "o camelo",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Kamele"
  },
  {
   "de": "Känguru",
   "artigo": "das",
   "pt": "o canguru",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Kängurus"
  },
  {
   "de": "Storch",
   "artigo": "der",
   "pt": "a cegonha",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Störche"
  },
  {
   "de": "Möwe",
   "artigo": "die",
   "pt": "a gaivota",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Möwen"
  },
  {
   "de": "Insekt",
   "artigo": "das",
   "pt": "o inseto",
-  "categoria": "animais"
+  "categoria": "animais",
+  "plural": "Insekten"
  },
  {
   "de": "Pulli",
   "artigo": "der",
   "pt": "o moletom",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Pullis"
  },
  {
   "de": "Schürze",
   "artigo": "die",
   "pt": "o avental",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Schürzen"
  },
  {
   "de": "Kostüm",
   "artigo": "das",
   "pt": "a fantasia / o tailleur",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Kostüme"
  },
  {
   "de": "Halskette",
   "artigo": "die",
   "pt": "o colar",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Halsketten"
  },
  {
   "de": "Sohle",
   "artigo": "die",
   "pt": "a sola",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Sohlen"
  },
  {
   "de": "Ärmel",
   "artigo": "der",
   "pt": "a manga",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Ärmel"
  },
  {
   "de": "Kragen",
   "artigo": "der",
   "pt": "a gola",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Kragen"
  },
  {
   "de": "Kleidung",
   "artigo": "die",
   "pt": "a roupa",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Kleidungen"
  },
  {
   "de": "Hemd",
   "artigo": "das",
   "pt": "a camisa",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Hemden"
  },
  {
   "de": "Bluse",
   "artigo": "die",
   "pt": "a blusa",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Blusen"
  },
  {
   "de": "T-Shirt",
   "artigo": "das",
   "pt": "a camiseta",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "T-Shirts"
  },
  {
   "de": "Hose",
   "artigo": "die",
   "pt": "a calça",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Hosen"
  },
  {
   "de": "Jeans",
   "artigo": "die",
   "pt": "a calça jeans",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Jeans"
  },
  {
   "de": "Rock",
   "artigo": "der",
   "pt": "a saia",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Röcke"
  },
  {
   "de": "Kleid",
   "artigo": "das",
   "pt": "o vestido",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Kleider"
  },
  {
   "de": "Jacke",
   "artigo": "die",
   "pt": "a jaqueta",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Jacken"
  },
  {
   "de": "Mantel",
   "artigo": "der",
   "pt": "o casaco",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Mäntel"
  },
  {
   "de": "Anzug",
   "artigo": "der",
   "pt": "o terno",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Anzüge"
  },
  {
   "de": "Krawatte",
   "artigo": "die",
   "pt": "a gravata",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Krawatten"
  },
  {
   "de": "Schuh",
   "artigo": "der",
   "pt": "o sapato",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Schuhe"
  },
  {
   "de": "Stiefel",
   "artigo": "der",
   "pt": "a bota",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Stiefel"
  },
  {
   "de": "Turnschuh",
   "artigo": "der",
   "pt": "o tênis",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Turnschuhe"
  },
  {
   "de": "Sandale",
   "artigo": "die",
   "pt": "a sandália",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Sandalen"
  },
  {
   "de": "Socke",
   "artigo": "die",
   "pt": "a meia",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Socken"
  },
  {
   "de": "Strumpf",
   "artigo": "der",
   "pt": "a meia (longa)",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Strümpfe"
  },
  {
   "de": "Strumpfhose",
   "artigo": "die",
   "pt": "a meia-calça",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Strumpfhosen"
  },
  {
   "de": "Unterhose",
   "artigo": "die",
   "pt": "a cueca / a calcinha",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Unterhosen"
  },
  {
   "de": "Hut",
   "artigo": "der",
   "pt": "o chapéu",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Hüte"
  },
  {
   "de": "Mütze",
   "artigo": "die",
   "pt": "o gorro",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Mützen"
  },
  {
   "de": "Kappe",
   "artigo": "die",
   "pt": "o boné",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Kappen"
  },
  {
   "de": "Schal",
   "artigo": "der",
   "pt": "o cachecol",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Schals"
  },
  {
   "de": "Handschuh",
   "artigo": "der",
   "pt": "a luva",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Handschuhe"
  },
  {
   "de": "Brille",
   "artigo": "die",
   "pt": "os óculos",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Brillen"
  },
  {
   "de": "Sonnenbrille",
   "artigo": "die",
   "pt": "os óculos de sol",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Sonnenbrillen"
  },
  {
   "de": "Tasche",
   "artigo": "die",
   "pt": "a bolsa / o bolso",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Taschen"
  },
  {
   "de": "Handtasche",
   "artigo": "die",
   "pt": "a bolsa de mão",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Handtaschen"
  },
  {
   "de": "Rucksack",
   "artigo": "der",
   "pt": "a mochila",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Rucksäcke"
  },
  {
   "de": "Gürtel",
   "artigo": "der",
   "pt": "o cinto",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Gürtel"
  },
  {
   "de": "Pullover",
   "artigo": "der",
   "pt": "a blusa de frio",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Pullover"
  },
  {
   "de": "Weste",
   "artigo": "die",
   "pt": "o colete",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Westen"
  },
  {
   "de": "Schlafanzug",
   "artigo": "der",
   "pt": "o pijama",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Schlafanzüge"
  },
  {
   "de": "Bademantel",
   "artigo": "der",
   "pt": "o roupão",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Bademäntel"
  },
  {
   "de": "Badeanzug",
   "artigo": "der",
   "pt": "o maiô",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Badeanzüge"
  },
  {
   "de": "Badehose",
   "artigo": "die",
   "pt": "a sunga",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Badehosen"
  },
  {
   "de": "Regenschirm",
   "artigo": "der",
   "pt": "o guarda-chuva",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Regenschirme"
  },
  {
   "de": "Armbanduhr",
   "artigo": "die",
   "pt": "o relógio de pulso",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Armbanduhren"
  },
  {
   "de": "Ring",
   "artigo": "der",
   "pt": "o anel",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Ringe"
  },
  {
   "de": "Kette",
   "artigo": "die",
   "pt": "o colar / a corrente",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Ketten"
  },
  {
   "de": "Ohrring",
   "artigo": "der",
   "pt": "o brinco",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Ohrringe"
  },
  {
   "de": "Armband",
   "artigo": "das",
   "pt": "a pulseira",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Armbänder"
  },
  {
   "de": "Knopf",
   "artigo": "der",
   "pt": "o botão",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Knöpfe"
  },
  {
   "de": "Reißverschluss",
   "artigo": "der",
   "pt": "o zíper",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Reißverschlüsse"
  },
  {
   "de": "Größe",
   "artigo": "die",
   "pt": "o tamanho",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Größen"
  },
  {
   "de": "Stoff",
   "artigo": "der",
   "pt": "o tecido",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Stoffe"
  },
  {
   "de": "Wolle",
   "artigo": "die",
   "pt": "a lã",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Wollen"
  },
  {
   "de": "Baumwolle",
   "artigo": "die",
   "pt": "o algodão",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Baumwollen"
  },
  {
   "de": "Leder",
   "artigo": "das",
   "pt": "o couro",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Leder"
  },
  {
   "de": "Mode",
   "artigo": "die",
   "pt": "a moda",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Moden"
  },
  {
   "de": "Geldbeutel",
   "artigo": "der",
   "pt": "a carteira",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Geldbeutel"
  },
  {
   "de": "Portemonnaie",
   "artigo": "das",
   "pt": "a carteira",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Portemonnaies"
  },
  {
   "de": "Kapuze",
   "artigo": "die",
   "pt": "o capuz",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Kapuzen"
  },
  {
   "de": "Uniform",
   "artigo": "die",
   "pt": "o uniforme",
-  "categoria": "roupas"
+  "categoria": "roupas",
+  "plural": "Uniformen"
  },
  {
   "de": "Schild",
   "artigo": "das",
   "pt": "a placa",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Schilder"
  },
  {
   "de": "Zettel",
   "artigo": "der",
   "pt": "o bilhete (papelzinho)",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Zettel"
  },
  {
   "de": "Notizbuch",
   "artigo": "das",
   "pt": "o bloco de anotações",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Notizbücher"
  },
  {
   "de": "Mappe",
   "artigo": "die",
   "pt": "a pasta (de papéis)",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Mappen"
  },
  {
   "de": "Ordner",
   "artigo": "der",
   "pt": "a pasta-arquivo",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Ordner"
  },
  {
   "de": "Lupe",
   "artigo": "die",
   "pt": "a lupa",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Lupen"
  },
  {
   "de": "Schirm",
   "artigo": "der",
   "pt": "o guarda-chuva / a tela",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Schirme"
  },
  {
   "de": "Lautsprecher",
   "artigo": "der",
   "pt": "o alto-falante",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Lautsprecher"
  },
  {
   "de": "Kopfhörer",
   "artigo": "der",
   "pt": "o fone de ouvido",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Kopfhörer"
  },
  {
   "de": "Mikrofon",
   "artigo": "das",
   "pt": "o microfone",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Mikrofone"
  },
  {
   "de": "Fernbedienung",
   "artigo": "die",
   "pt": "o controle remoto",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Fernbedienungen"
  },
  {
   "de": "Stecker",
   "artigo": "der",
   "pt": "o plugue",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Stecker"
  },
  {
   "de": "Glühbirne",
   "artigo": "die",
   "pt": "a lâmpada",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Glühbirnen"
  },
  {
   "de": "Buch",
   "artigo": "das",
   "pt": "o livro",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Bücher"
  },
  {
   "de": "Heft",
   "artigo": "das",
   "pt": "o caderno",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Hefte"
  },
  {
   "de": "Stift",
   "artigo": "der",
   "pt": "a caneta",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Stifte"
  },
  {
   "de": "Bleistift",
   "artigo": "der",
   "pt": "o lápis",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Bleistifte"
  },
  {
   "de": "Kugelschreiber",
   "artigo": "der",
   "pt": "a caneta esferográfica",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Kugelschreiber"
  },
  {
   "de": "Lineal",
   "artigo": "das",
   "pt": "a régua",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Lineale"
  },
  {
   "de": "Schere",
   "artigo": "die",
   "pt": "a tesoura",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Scheren"
  },
  {
   "de": "Kleber",
   "artigo": "der",
   "pt": "a cola",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Kleber"
  },
  {
   "de": "Papier",
   "artigo": "das",
   "pt": "o papel",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Papiere"
  },
  {
   "de": "Brief",
   "artigo": "der",
   "pt": "a carta",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Briefe"
  },
  {
   "de": "Umschlag",
   "artigo": "der",
   "pt": "o envelope",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Umschläge"
  },
  {
   "de": "Briefmarke",
   "artigo": "die",
   "pt": "o selo",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Briefmarken"
  },
  {
   "de": "Paket",
   "artigo": "das",
   "pt": "o pacote",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Pakete"
  },
  {
   "de": "Zeitung",
   "artigo": "die",
   "pt": "o jornal",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Zeitungen"
  },
  {
   "de": "Zeitschrift",
   "artigo": "die",
   "pt": "a revista",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Zeitschriften"
  },
  {
   "de": "Handy",
   "artigo": "das",
   "pt": "o celular",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Handys"
  },
  {
   "de": "Telefon",
   "artigo": "das",
   "pt": "o telefone",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Telefone"
  },
  {
   "de": "Computer",
   "artigo": "der",
   "pt": "o computador",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Computer"
  },
  {
   "de": "Tablet",
   "artigo": "das",
   "pt": "o tablet",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Tablets"
  },
  {
   "de": "Bildschirm",
   "artigo": "der",
   "pt": "a tela",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Bildschirme"
  },
  {
   "de": "Tastatur",
   "artigo": "die",
   "pt": "o teclado",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Tastaturen"
  },
  {
   "de": "Drucker",
   "artigo": "der",
   "pt": "a impressora",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Drucker"
  },
  {
   "de": "Kabel",
   "artigo": "das",
   "pt": "o cabo",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Kabel"
  },
  {
   "de": "Ladegerät",
   "artigo": "das",
   "pt": "o carregador",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Ladegeräte"
  },
  {
   "de": "Akku",
   "artigo": "der",
   "pt": "a bateria (recarregável)",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Akkus"
  },
  {
   "de": "Batterie",
   "artigo": "die",
   "pt": "a pilha",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Batterien"
  },
  {
   "de": "Fernseher",
   "artigo": "der",
   "pt": "a televisão",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Fernseher"
  },
  {
   "de": "Radio",
   "artigo": "das",
   "pt": "o rádio",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Radios"
  },
  {
   "de": "Kamera",
   "artigo": "die",
   "pt": "a câmera",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Kameras"
  },
  {
   "de": "Bild",
   "artigo": "das",
   "pt": "a imagem / o quadro",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Bilder"
  },
  {
   "de": "Foto",
   "artigo": "das",
   "pt": "a foto",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Fotos"
  },
  {
   "de": "Ball",
   "artigo": "der",
   "pt": "a bola",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Bälle"
  },
  {
   "de": "Karte",
   "artigo": "die",
   "pt": "o cartão / o mapa",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Karten"
  },
  {
   "de": "Spielzeug",
   "artigo": "das",
   "pt": "o brinquedo",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Spielzeuge"
  },
  {
   "de": "Puppe",
   "artigo": "die",
   "pt": "a boneca",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Puppen"
  },
  {
   "de": "Werkzeug",
   "artigo": "das",
   "pt": "a ferramenta",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Werkzeuge"
  },
  {
   "de": "Hammer",
   "artigo": "der",
   "pt": "o martelo",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Hämmer"
  },
  {
   "de": "Nagel",
   "artigo": "der",
   "pt": "o prego",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Nägel"
  },
  {
   "de": "Schraube",
   "artigo": "die",
   "pt": "o parafuso",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Schrauben"
  },
  {
   "de": "Säge",
   "artigo": "die",
   "pt": "a serra",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Sägen"
  },
  {
   "de": "Leiter",
   "artigo": "die",
   "pt": "a escada (de mão)",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Leitern"
  },
  {
   "de": "Seil",
   "artigo": "das",
   "pt": "a corda",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Seile"
  },
  {
   "de": "Kiste",
   "artigo": "die",
   "pt": "a caixa",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Kisten"
  },
  {
   "de": "Korb",
   "artigo": "der",
   "pt": "o cesto",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Körbe"
  },
  {
   "de": "Sack",
   "artigo": "der",
   "pt": "o saco",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Säcke"
  },
  {
   "de": "Tüte",
   "artigo": "die",
   "pt": "a sacola",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Tüten"
  },
  {
   "de": "Dose",
   "artigo": "die",
   "pt": "a lata",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Dosen"
  },
  {
   "de": "Eimer",
   "artigo": "der",
   "pt": "o balde",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Eimer"
  },
  {
   "de": "Taschenlampe",
   "artigo": "die",
   "pt": "a lanterna",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Taschenlampen"
  },
  {
   "de": "Feuerzeug",
   "artigo": "das",
   "pt": "o isqueiro",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Feuerzeuge"
  },
  {
   "de": "Zigarette",
   "artigo": "die",
   "pt": "o cigarro",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Zigaretten"
  },
  {
   "de": "Geschenk",
   "artigo": "das",
   "pt": "o presente",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Geschenke"
  },
  {
   "de": "Ding",
   "artigo": "das",
   "pt": "a coisa",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Dinge"
  },
  {
   "de": "Gegenstand",
   "artigo": "der",
   "pt": "o objeto",
-  "categoria": "objetos"
+  "categoria": "objetos",
+  "plural": "Gegenstände"
  },
  {
   "de": "Grundschule",
   "artigo": "die",
   "pt": "a escola primária",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Grundschulen"
  },
  {
   "de": "Gymnasium",
   "artigo": "das",
   "pt": "o ensino médio (Gymnasium)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Gymnasien"
  },
  {
   "de": "Professor",
   "artigo": "der",
   "pt": "o professor (universitário)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Professoren"
  },
  {
   "de": "Professorin",
   "artigo": "die",
   "pt": "a professora (universitária)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Professorinnen"
  },
  {
   "de": "Ergebnis",
   "artigo": "das",
   "pt": "o resultado",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Ergebnisse"
  },
  {
   "de": "Unterschied",
   "artigo": "der",
   "pt": "a diferença",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Unterschiede"
  },
  {
   "de": "Silbe",
   "artigo": "die",
   "pt": "a sílaba",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Silben"
  },
  {
   "de": "Verb",
   "artigo": "das",
   "pt": "o verbo",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Verben"
  },
  {
   "de": "Nomen",
   "artigo": "das",
   "pt": "o substantivo",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Nomina"
  },
  {
   "de": "Artikel",
   "artigo": "der",
   "pt": "o artigo",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Artikel"
  },
  {
   "de": "Endung",
   "artigo": "die",
   "pt": "a terminação",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Endungen"
  },
  {
   "de": "Plural",
   "artigo": "der",
   "pt": "o plural",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Plurale"
  },
  {
   "de": "Dialog",
   "artigo": "der",
   "pt": "o diálogo",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Dialoge"
  },
  {
   "de": "Klasse",
   "artigo": "die",
   "pt": "a turma / a sala de aula",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Klassen"
  },
  {
   "de": "Unterricht",
   "artigo": "der",
   "pt": "a aula",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Unterrichte"
  },
  {
   "de": "Fach",
   "artigo": "das",
   "pt": "a matéria",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Fächer"
  },
  {
   "de": "Prüfung",
   "artigo": "die",
   "pt": "a prova",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Prüfungen"
  },
  {
   "de": "Test",
   "artigo": "der",
   "pt": "o teste",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Tests"
  },
  {
   "de": "Note",
   "artigo": "die",
   "pt": "a nota",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Noten"
  },
  {
   "de": "Hausaufgabe",
   "artigo": "die",
   "pt": "o dever de casa",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Hausaufgaben"
  },
  {
   "de": "Übung",
   "artigo": "die",
   "pt": "o exercício",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Übungen"
  },
  {
   "de": "Lektion",
   "artigo": "die",
   "pt": "a lição",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Lektionen"
  },
  {
   "de": "Kurs",
   "artigo": "der",
   "pt": "o curso",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Kurse"
  },
  {
   "de": "Studium",
   "artigo": "das",
   "pt": "os estudos (faculdade)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Studien"
  },
  {
   "de": "Vorlesung",
   "artigo": "die",
   "pt": "a aula (na universidade)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Vorlesungen"
  },
  {
   "de": "Semester",
   "artigo": "das",
   "pt": "o semestre",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Semester"
  },
  {
   "de": "Zeugnis",
   "artigo": "das",
   "pt": "o boletim / o certificado",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Zeugnisse"
  },
  {
   "de": "Diplom",
   "artigo": "das",
   "pt": "o diploma",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Diplome"
  },
  {
   "de": "Tafel",
   "artigo": "die",
   "pt": "o quadro (lousa)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Tafeln"
  },
  {
   "de": "Wörterbuch",
   "artigo": "das",
   "pt": "o dicionário",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Wörterbücher"
  },
  {
   "de": "Sprache",
   "artigo": "die",
   "pt": "a língua (idioma)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Sprachen"
  },
  {
   "de": "Wort",
   "artigo": "das",
   "pt": "a palavra",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Wörter"
  },
  {
   "de": "Satz",
   "artigo": "der",
   "pt": "a frase",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Sätze"
  },
  {
   "de": "Text",
   "artigo": "der",
   "pt": "o texto",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Texte"
  },
  {
   "de": "Grammatik",
   "artigo": "die",
   "pt": "a gramática",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Grammatiken"
  },
  {
   "de": "Aussprache",
   "artigo": "die",
   "pt": "a pronúncia",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Aussprachen"
  },
  {
   "de": "Buchstabe",
   "artigo": "der",
   "pt": "a letra",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Buchstaben"
  },
  {
   "de": "Zahl",
   "artigo": "die",
   "pt": "o número (algarismo)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Zahlen"
  },
  {
   "de": "Nummer",
   "artigo": "die",
   "pt": "o número",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Nummern"
  },
  {
   "de": "Frage",
   "artigo": "die",
   "pt": "a pergunta",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Fragen"
  },
  {
   "de": "Antwort",
   "artigo": "die",
   "pt": "a resposta",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Antworten"
  },
  {
   "de": "Fehler",
   "artigo": "der",
   "pt": "o erro",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Fehler"
  },
  {
   "de": "Beispiel",
   "artigo": "das",
   "pt": "o exemplo",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Beispiele"
  },
  {
   "de": "Bedeutung",
   "artigo": "die",
   "pt": "o significado",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Bedeutungen"
  },
  {
   "de": "Übersetzung",
   "artigo": "die",
   "pt": "a tradução",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Übersetzungen"
  },
  {
   "de": "Mathematik",
   "artigo": "die",
   "pt": "a matemática",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": ""
  },
  {
   "de": "Geschichte",
   "artigo": "die",
   "pt": "a história",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Geschichten"
  },
  {
   "de": "Wissenschaft",
   "artigo": "die",
   "pt": "a ciência",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Wissenschaften"
  },
  {
   "de": "Kunst",
   "artigo": "die",
   "pt": "a arte",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Künste"
  },
  {
   "de": "Musik",
   "artigo": "die",
   "pt": "a música",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Musiken"
  },
  {
   "de": "Sport",
   "artigo": "der",
   "pt": "o esporte",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Sporte"
  },
  {
   "de": "Erdkunde",
   "artigo": "die",
   "pt": "a geografia",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": ""
  },
  {
   "de": "Biologie",
   "artigo": "die",
   "pt": "a biologia",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": ""
  },
  {
   "de": "Chemie",
   "artigo": "die",
   "pt": "a química",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Chemien"
  },
  {
   "de": "Physik",
   "artigo": "die",
   "pt": "a física",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": ""
  },
  {
   "de": "Wissen",
   "artigo": "das",
   "pt": "o conhecimento",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": ""
  },
  {
   "de": "Idee",
   "artigo": "die",
   "pt": "a ideia",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Ideen"
  },
  {
   "de": "Thema",
   "artigo": "das",
   "pt": "o tema",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Themen"
  },
  {
   "de": "Seite",
   "artigo": "die",
   "pt": "a página / o lado",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Seiten"
  },
  {
   "de": "Kapitel",
   "artigo": "das",
   "pt": "o capítulo",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Kapitel"
  },
  {
   "de": "Liste",
   "artigo": "die",
   "pt": "a lista",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Listen"
  },
  {
   "de": "Information",
   "artigo": "die",
   "pt": "a informação",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Informationen"
  },
  {
   "de": "Erklärung",
   "artigo": "die",
   "pt": "a explicação",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Erklärungen"
  },
  {
   "de": "Problem",
   "artigo": "das",
   "pt": "o problema",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Probleme"
  },
  {
   "de": "Lösung",
   "artigo": "die",
   "pt": "a solução",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Lösungen"
  },
  {
   "de": "Schüler",
   "artigo": "der",
   "pt": "o aluno",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Schüler"
  },
  {
   "de": "Schülerin",
   "artigo": "die",
   "pt": "a aluna",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Schülerinnen"
  },
  {
   "de": "Kindergarten",
   "artigo": "der",
   "pt": "o jardim de infância",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Kindergärten"
  },
  {
   "de": "Abschluss",
   "artigo": "der",
   "pt": "a conclusão (de curso)",
-  "categoria": "escola"
+  "categoria": "escola",
+  "plural": "Abschlüsse"
  },
  {
   "de": "Strandkorb",
   "artigo": "der",
   "pt": "a cadeira de praia (cesto)",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Strandkörbe"
  },
  {
   "de": "Kartenspiel",
   "artigo": "das",
   "pt": "o jogo de cartas",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Kartenspiele"
  },
  {
   "de": "Würfel",
   "artigo": "der",
   "pt": "o dado",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Würfel"
  },
  {
   "de": "Lagerfeuer",
   "artigo": "das",
   "pt": "a fogueira",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Lagerfeuer"
  },
  {
   "de": "Zirkus",
   "artigo": "der",
   "pt": "o circo",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Zirkusse"
  },
  {
   "de": "Zoo",
   "artigo": "der",
   "pt": "o zoológico",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Zoos"
  },
  {
   "de": "Freizeitpark",
   "artigo": "der",
   "pt": "o parque de diversões",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Freizeitparks"
  },
  {
   "de": "Kreuzworträtsel",
   "artigo": "das",
   "pt": "as palavras cruzadas",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Kreuzworträtsel"
  },
  {
   "de": "Festival",
   "artigo": "das",
   "pt": "o festival",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Festivals"
  },
  {
   "de": "Tanzkurs",
   "artigo": "der",
   "pt": "a aula de dança",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Tanzkurse"
  },
  {
   "de": "Schwimmen",
   "artigo": "das",
   "pt": "a natação",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": ""
  },
  {
   "de": "Radfahren",
   "artigo": "das",
   "pt": "o ciclismo (andar de bicicleta)",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": ""
  },
  {
   "de": "Verein",
   "artigo": "der",
   "pt": "o clube / a associação",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Vereine"
  },
  {
   "de": "Hobby",
   "artigo": "das",
   "pt": "o hobby",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Hobbys"
  },
  {
   "de": "Freizeit",
   "artigo": "die",
   "pt": "o tempo livre",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Freizeiten"
  },
  {
   "de": "Film",
   "artigo": "der",
   "pt": "o filme",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Filme"
  },
  {
   "de": "Lied",
   "artigo": "das",
   "pt": "a canção",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Lieder"
  },
  {
   "de": "Konzert",
   "artigo": "das",
   "pt": "o show",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Konzerte"
  },
  {
   "de": "Band",
   "artigo": "die",
   "pt": "a banda",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Bands"
  },
  {
   "de": "Instrument",
   "artigo": "das",
   "pt": "o instrumento",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Instrumente"
  },
  {
   "de": "Gitarre",
   "artigo": "die",
   "pt": "o violão",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Gitarren"
  },
  {
   "de": "Klavier",
   "artigo": "das",
   "pt": "o piano",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Klaviere"
  },
  {
   "de": "Trommel",
   "artigo": "die",
   "pt": "o tambor",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Trommeln"
  },
  {
   "de": "Tanz",
   "artigo": "der",
   "pt": "a dança",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Tänze"
  },
  {
   "de": "Party",
   "artigo": "die",
   "pt": "a festa",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Partys"
  },
  {
   "de": "Fest",
   "artigo": "das",
   "pt": "a festa / a celebração",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Feste"
  },
  {
   "de": "Feier",
   "artigo": "die",
   "pt": "a comemoração",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Feiern"
  },
  {
   "de": "Hochzeit",
   "artigo": "die",
   "pt": "o casamento",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Hochzeiten"
  },
  {
   "de": "Fußball",
   "artigo": "der",
   "pt": "o futebol",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Fußbälle"
  },
  {
   "de": "Tor",
   "artigo": "das",
   "pt": "o gol / o portão",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Tore"
  },
  {
   "de": "Mannschaft",
   "artigo": "die",
   "pt": "o time",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Mannschaften"
  },
  {
   "de": "Spiel",
   "artigo": "das",
   "pt": "o jogo",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Spiele"
  },
  {
   "de": "Sieg",
   "artigo": "der",
   "pt": "a vitória",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Siege"
  },
  {
   "de": "Niederlage",
   "artigo": "die",
   "pt": "a derrota",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Niederlagen"
  },
  {
   "de": "Training",
   "artigo": "das",
   "pt": "o treino",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Trainings"
  },
  {
   "de": "Fitnessstudio",
   "artigo": "das",
   "pt": "a academia",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Fitnessstudios"
  },
  {
   "de": "Spaziergang",
   "artigo": "der",
   "pt": "a caminhada (passeio)",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Spaziergänge"
  },
  {
   "de": "Wanderung",
   "artigo": "die",
   "pt": "a trilha",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Wanderungen"
  },
  {
   "de": "Picknick",
   "artigo": "das",
   "pt": "o piquenique",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Picknicke"
  },
  {
   "de": "Zelt",
   "artigo": "das",
   "pt": "a barraca",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Zelte"
  },
  {
   "de": "Roman",
   "artigo": "der",
   "pt": "o romance",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Romane"
  },
  {
   "de": "Gedicht",
   "artigo": "das",
   "pt": "o poema",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Gedichte"
  },
  {
   "de": "Märchen",
   "artigo": "das",
   "pt": "o conto de fadas",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Märchen"
  },
  {
   "de": "Witz",
   "artigo": "der",
   "pt": "a piada",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Witze"
  },
  {
   "de": "Rätsel",
   "artigo": "das",
   "pt": "o enigma",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Rätsel"
  },
  {
   "de": "Malerei",
   "artigo": "die",
   "pt": "a pintura",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Malereien"
  },
  {
   "de": "Gemälde",
   "artigo": "das",
   "pt": "o quadro (pintura)",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Gemälde"
  },
  {
   "de": "Ausstellung",
   "artigo": "die",
   "pt": "a exposição",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Ausstellungen"
  },
  {
   "de": "Bühne",
   "artigo": "die",
   "pt": "o palco",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Bühnen"
  },
  {
   "de": "Schauspieler",
   "artigo": "der",
   "pt": "o ator",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Schauspieler"
  },
  {
   "de": "Schauspielerin",
   "artigo": "die",
   "pt": "a atriz",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Schauspielerinnen"
  },
  {
   "de": "Sänger",
   "artigo": "der",
   "pt": "o cantor",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Sänger"
  },
  {
   "de": "Sängerin",
   "artigo": "die",
   "pt": "a cantora",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Sängerinnen"
  },
  {
   "de": "Serie",
   "artigo": "die",
   "pt": "a série",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Serien"
  },
  {
   "de": "Sendung",
   "artigo": "die",
   "pt": "o programa (de TV)",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Sendungen"
  },
  {
   "de": "Programm",
   "artigo": "das",
   "pt": "o programa",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Programme"
  },
  {
   "de": "Kanal",
   "artigo": "der",
   "pt": "o canal",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Kanäle"
  },
  {
   "de": "Video",
   "artigo": "das",
   "pt": "o vídeo",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Videos"
  },
  {
   "de": "Internet",
   "artigo": "das",
   "pt": "a internet",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": ""
  },
  {
   "de": "Webseite",
   "artigo": "die",
   "pt": "o site",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Webseiten"
  },
  {
   "de": "App",
   "artigo": "die",
   "pt": "o aplicativo",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Apps"
  },
  {
   "de": "Schach",
   "artigo": "das",
   "pt": "o xadrez",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Schachs"
  },
  {
   "de": "Eintrittskarte",
   "artigo": "die",
   "pt": "o ingresso",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Eintrittskarten"
  },
  {
   "de": "Abenteuer",
   "artigo": "das",
   "pt": "a aventura",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Abenteuer"
  },
  {
   "de": "Urlaubsort",
   "artigo": "der",
   "pt": "o destino de férias",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Urlaubsorte"
  },
  {
   "de": "Reiseleitung",
   "artigo": "die",
   "pt": "o guia turístico",
-  "categoria": "lazer"
+  "categoria": "lazer",
+  "plural": "Reiseleitungen"
  },
  {
   "de": "Vorteil",
   "artigo": "der",
   "pt": "a vantagem",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Vorteile"
  },
  {
   "de": "Nachteil",
   "artigo": "der",
   "pt": "a desvantagem",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Nachteile"
  },
  {
   "de": "Recht",
   "artigo": "das",
   "pt": "o direito",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Rechte"
  },
  {
   "de": "Pflicht",
   "artigo": "die",
   "pt": "o dever",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Pflichten"
  },
  {
   "de": "Streit",
   "artigo": "der",
   "pt": "a briga",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Streite"
  },
  {
   "de": "Freundschaft",
   "artigo": "die",
   "pt": "a amizade",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Freundschaften"
  },
  {
   "de": "Vertrauen",
   "artigo": "das",
   "pt": "a confiança",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Respekt",
   "artigo": "der",
   "pt": "o respeito",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Zufriedenheit",
   "artigo": "die",
   "pt": "a satisfação",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Langeweile",
   "artigo": "die",
   "pt": "o tédio",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Liebe",
   "artigo": "die",
   "pt": "o amor",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Lieben"
  },
  {
   "de": "Glück",
   "artigo": "das",
   "pt": "a felicidade / a sorte",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Freude",
   "artigo": "die",
   "pt": "a alegria",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Freuden"
  },
  {
   "de": "Angst",
   "artigo": "die",
   "pt": "o medo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Ängste"
  },
  {
   "de": "Wut",
   "artigo": "die",
   "pt": "a raiva",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Trauer",
   "artigo": "die",
   "pt": "a tristeza (luto)",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Gefühl",
   "artigo": "das",
   "pt": "o sentimento",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Gefühle"
  },
  {
   "de": "Hoffnung",
   "artigo": "die",
   "pt": "a esperança",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Hoffnungen"
  },
  {
   "de": "Traum",
   "artigo": "der",
   "pt": "o sonho",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Träume"
  },
  {
   "de": "Freiheit",
   "artigo": "die",
   "pt": "a liberdade",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Freiheiten"
  },
  {
   "de": "Frieden",
   "artigo": "der",
   "pt": "a paz",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Frieden"
  },
  {
   "de": "Krieg",
   "artigo": "der",
   "pt": "a guerra",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Kriege"
  },
  {
   "de": "Wahrheit",
   "artigo": "die",
   "pt": "a verdade",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Wahrheiten"
  },
  {
   "de": "Lüge",
   "artigo": "die",
   "pt": "a mentira",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Lügen"
  },
  {
   "de": "Leben",
   "artigo": "das",
   "pt": "a vida",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Leben"
  },
  {
   "de": "Tod",
   "artigo": "der",
   "pt": "a morte",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Tode"
  },
  {
   "de": "Hilfe",
   "artigo": "die",
   "pt": "a ajuda",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Hilfen"
  },
  {
   "de": "Grund",
   "artigo": "der",
   "pt": "o motivo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Gründe"
  },
  {
   "de": "Ziel",
   "artigo": "das",
   "pt": "o objetivo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Ziele"
  },
  {
   "de": "Plan",
   "artigo": "der",
   "pt": "o plano",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Pläne"
  },
  {
   "de": "Wunsch",
   "artigo": "der",
   "pt": "o desejo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Wünsche"
  },
  {
   "de": "Meinung",
   "artigo": "die",
   "pt": "a opinião",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Meinungen"
  },
  {
   "de": "Entscheidung",
   "artigo": "die",
   "pt": "a decisão",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Entscheidungen"
  },
  {
   "de": "Möglichkeit",
   "artigo": "die",
   "pt": "a possibilidade",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Möglichkeiten"
  },
  {
   "de": "Chance",
   "artigo": "die",
   "pt": "a chance",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Chancen"
  },
  {
   "de": "Risiko",
   "artigo": "das",
   "pt": "o risco",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Risikos"
  },
  {
   "de": "Gefahr",
   "artigo": "die",
   "pt": "o perigo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Gefahren"
  },
  {
   "de": "Erfahrung",
   "artigo": "die",
   "pt": "a experiência",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Erfahrungen"
  },
  {
   "de": "Erinnerung",
   "artigo": "die",
   "pt": "a lembrança",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Erinnerungen"
  },
  {
   "de": "Geduld",
   "artigo": "die",
   "pt": "a paciência",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Mut",
   "artigo": "der",
   "pt": "a coragem",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Ruhe",
   "artigo": "die",
   "pt": "a calma / o silêncio",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Lärm",
   "artigo": "der",
   "pt": "o barulho",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Stimme",
   "artigo": "die",
   "pt": "a voz",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Stimmen"
  },
  {
   "de": "Ton",
   "artigo": "der",
   "pt": "o som",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Töne"
  },
  {
   "de": "Farbe",
   "artigo": "die",
   "pt": "a cor",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Farben"
  },
  {
   "de": "Form",
   "artigo": "die",
   "pt": "a forma",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Formen"
  },
  {
   "de": "Gewicht",
   "artigo": "das",
   "pt": "o peso",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Gewichte"
  },
  {
   "de": "Länge",
   "artigo": "die",
   "pt": "o comprimento",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Längen"
  },
  {
   "de": "Menge",
   "artigo": "die",
   "pt": "a quantidade",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Mengen"
  },
  {
   "de": "Stück",
   "artigo": "das",
   "pt": "o pedaço",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Stücke"
  },
  {
   "de": "Name",
   "artigo": "der",
   "pt": "o nome",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Namen"
  },
  {
   "de": "Adresse",
   "artigo": "die",
   "pt": "o endereço",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Adressen"
  },
  {
   "de": "Sache",
   "artigo": "die",
   "pt": "a coisa / o assunto",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Sachen"
  },
  {
   "de": "Art",
   "artigo": "die",
   "pt": "o tipo / o jeito",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Arten"
  },
  {
   "de": "Regel",
   "artigo": "die",
   "pt": "a regra",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Regeln"
  },
  {
   "de": "Gesetz",
   "artigo": "das",
   "pt": "a lei",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Gesetze"
  },
  {
   "de": "Kultur",
   "artigo": "die",
   "pt": "a cultura",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Kulturen"
  },
  {
   "de": "Sinn",
   "artigo": "der",
   "pt": "o sentido",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Sinne"
  },
  {
   "de": "Überraschung",
   "artigo": "die",
   "pt": "a surpresa",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Überraschungen"
  },
  {
   "de": "Sorge",
   "artigo": "die",
   "pt": "a preocupação",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Sorgen"
  },
  {
   "de": "Stress",
   "artigo": "der",
   "pt": "o estresse",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Stresse"
  },
  {
   "de": "Müdigkeit",
   "artigo": "die",
   "pt": "o cansaço",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Lächeln",
   "artigo": "das",
   "pt": "o sorriso",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Lächeln"
  },
  {
   "de": "Kuss",
   "artigo": "der",
   "pt": "o beijo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Küsse"
  },
  {
   "de": "Umarmung",
   "artigo": "die",
   "pt": "o abraço",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Umarmungen"
  },
  {
   "de": "Geheimnis",
   "artigo": "das",
   "pt": "o segredo",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Geheimnisse"
  },
  {
   "de": "Ordnung",
   "artigo": "die",
   "pt": "a ordem",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Ordnungen"
  },
  {
   "de": "Chaos",
   "artigo": "das",
   "pt": "o caos",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Spaß",
   "artigo": "der",
   "pt": "a diversão",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Späße"
  },
  {
   "de": "Lust",
   "artigo": "die",
   "pt": "a vontade",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Lüste"
  },
  {
   "de": "Rat",
   "artigo": "der",
   "pt": "o conselho",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Räte"
  },
  {
   "de": "Bitte",
   "artigo": "die",
   "pt": "o pedido",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Bitten"
  },
  {
   "de": "Dank",
   "artigo": "der",
   "pt": "o agradecimento",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": ""
  },
  {
   "de": "Entschuldigung",
   "artigo": "die",
   "pt": "a desculpa",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Entschuldigungen"
  },
  {
   "de": "Nachricht",
   "artigo": "die",
   "pt": "a notícia / a mensagem",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Nachrichten"
  },
  {
   "de": "Gespräch",
   "artigo": "das",
   "pt": "a conversa",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Gespräche"
  },
  {
   "de": "Einladung",
   "artigo": "die",
   "pt": "o convite",
-  "categoria": "geral"
+  "categoria": "geral",
+  "plural": "Einladungen"
  }
 ]

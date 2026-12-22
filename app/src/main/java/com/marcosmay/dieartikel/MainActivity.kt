@@ -16,10 +16,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.marcosmay.dieartikel.ui.theme.DieArtikelTheme
@@ -42,7 +39,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Tela { ABERTURA, INICIO, QUIZ, FINAL }
+enum class Tela { ABERTURA, INICIO, PESQUISA, QUIZ, FINAL }
 
 @Composable
 fun DieArtikelApp(modifier: Modifier = Modifier) {
@@ -70,6 +67,12 @@ fun DieArtikelApp(modifier: Modifier = Modifier) {
                 rodada++
                 tela = Tela.QUIZ
             },
+            aoPesquisar = { tela = Tela.PESQUISA },
+            modifier = modifier
+        )
+
+        Tela.PESQUISA -> TelaPesquisa(
+            aoVoltar = { tela = Tela.INICIO },
             modifier = modifier
         )
 
@@ -161,17 +164,8 @@ fun TelaQuiz(
                 .padding(horizontal = 24.dp, vertical = 32.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Text(
-                text = buildAnnotatedString {
-                    if (respondeu) {
-                        withStyle(SpanStyle(color = Verde)) { append(palavraAtual.artigo + " ") }
-                    }
-                    append(palavraAtual.alemao)
-                },
-                fontSize = 44.sp,
-                fontWeight = FontWeight.ExtraBold,
-                color = Tinta
-            )
+            PalavraDoQuiz(palavra = palavraAtual, respondeu = respondeu)
+
             Spacer(modifier = Modifier.height(8.dp))
             TextButton(onClick = { mostrarTraducao = !mostrarTraducao }) {
                 Text(

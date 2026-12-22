@@ -12,6 +12,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.SpanStyle
@@ -58,6 +59,7 @@ fun Pilula(
 @Composable
 fun TelaInicial(
     aoComecar: (palavras: List<Palavra>, quantidade: Int) -> Unit,
+    aoPesquisar: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val todasCategorias = remember { listaDePalavras.map { it.categoria }.distinct().sorted() }
@@ -79,7 +81,7 @@ fun TelaInicial(
         else -> quantidades.last { it <= total }
     }
 
-    // Animação: o Dieter balança de um lado para o outro, sem parar
+    // Animação: o Dieter balança de um lado para o outro
     val balanco = rememberInfiniteTransition(label = "balanco")
     val angulo by balanco.animateFloat(
         initialValue = -5f,
@@ -96,15 +98,23 @@ fun TelaInicial(
             .fillMaxSize()
             .padding(24.dp)
     ) {
-        Text(
-            text = buildAnnotatedString {
-                append("Die")
-                withStyle(SpanStyle(color = Marinho)) { append("Artikel") }
-            },
-            fontSize = 28.sp,
-            fontWeight = FontWeight.ExtraBold,
-            color = Tinta
-        )
+        // Nome do app + botão de pesquisa
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                text = buildAnnotatedString {
+                    append("Die")
+                    withStyle(SpanStyle(color = Marinho)) { append("Artikel") }
+                },
+                fontSize = 28.sp,
+                fontWeight = FontWeight.ExtraBold,
+                color = Tinta
+            )
+            Pilula(texto = "🔍 Pesquisar", selecionado = false, onClick = aoPesquisar)
+        }
 
         Spacer(modifier = Modifier.height(8.dp))
 
@@ -117,7 +127,7 @@ fun TelaInicial(
                     .size(width = 110.dp, height = 116.dp)
                     .graphicsLayer {
                         rotationZ = angulo
-                        transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0.5f, 1f)
+                        transformOrigin = TransformOrigin(0.5f, 1f)
                     }
             )
             Spacer(modifier = Modifier.width(8.dp))

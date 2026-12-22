@@ -20,17 +20,14 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import java.text.Normalizer
 
-// Deixa o texto "simples" para comparar: minúsculo, sem acento, ä vira ae...
 fun normalizar(texto: String): String {
     val alemao = texto.lowercase().trim()
         .replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
     return Normalizer.normalize(alemao, Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "")
 }
 
-// Procura no banco pelo alemão ou pela tradução
 fun pesquisar(busca: String): List<Palavra> {
     var termo = normalizar(busca)
-    // Se a pessoa digitou o artigo junto ("das auto"), tira o artigo
     listOf("der ", "die ", "das ").forEach { artigo ->
         if (termo.startsWith(artigo)) termo = termo.removePrefix(artigo)
     }
@@ -38,7 +35,6 @@ fun pesquisar(busca: String): List<Palavra> {
 
     return listaDePalavras
         .filter { normalizar(it.alemao).contains(termo) || normalizar(it.traducao).contains(termo) }
-        // Primeiro as palavras que COMEÇAM com o que foi digitado, depois em ordem alfabética
         .sortedWith(compareBy({ !normalizar(it.alemao).startsWith(termo) }, { it.alemao }))
 }
 
@@ -47,9 +43,9 @@ fun TelaPesquisa(
     aoVoltar: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // O botão "voltar" do próprio celular também volta para o início
     BackHandler { aoVoltar() }
 
+    val falador = lembrarFalador()
     var busca by remember { mutableStateOf("") }
     val resultados = remember(busca) { pesquisar(busca) }
 
@@ -100,13 +96,15 @@ fun TelaPesquisa(
             else -> {
                 Text("${resultados.size} resultado(s)", fontSize = 14.sp, color = TextoSuave)
                 Spacer(modifier = Modifier.height(8.dp))
-                // LazyColumn: lista que só desenha o que aparece na tela (rápida, mesmo com muitas palavras)
                 LazyColumn(
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                     contentPadding = PaddingValues(bottom = 16.dp)
                 ) {
                     items(resultados, key = { it.alemao }) { palavra ->
-                        CartaoResultado(palavra)
+                        CartaoResultado(
+                            palavra = palavra,
+                            aoOuvir = { falador.falar("${palavra.artigo} ${palavra.alemao}") }
+                        )
                     }
                 }
             }
@@ -114,14 +112,13 @@ fun TelaPesquisa(
     }
 }
 
-// Um cartão branco com: artigo + palavra, tradução e a categoria
 @Composable
-fun CartaoResultado(palavra: Palavra) {
+fun CartaoResultado(palavra: Palavra, aoOuvir: () -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .background(Branco, RoundedCornerShape(16.dp))
-            .padding(horizontal = 16.dp, vertical = 14.dp),
+            .padding(start = 16.dp, end = 8.dp, top = 10.dp, bottom = 10.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Column(modifier = Modifier.weight(1f)) {
@@ -136,16 +133,20 @@ fun CartaoResultado(palavra: Palavra) {
                 fontWeight = FontWeight.Bold,
                 color = Tinta
             )
-            Text(palavra.traducao, fontSize = 15.sp, color = TextoSuave)
+            Text(palavra.traducao, fontSize = 15.sp, color = TextoMedio)
+            Text(textoDoPlural(palavra), fontSize = 14.sp, color = TextoSuave)
+            Spacer(modifier = Modifier.height(4.dp))
+            Text(
+                text = palavra.categoria.replaceFirstChar { it.uppercase() },
+                fontSize = 12.sp,
+                color = TextoSuave,
+                modifier = Modifier
+                    .background(Trilho, RoundedCornerShape(10.dp))
+                    .padding(horizontal = 10.dp, vertical = 2.dp)
+            )
         }
-        Text(
-            text = palavra.categoria.replaceFirstChar { it.uppercase() },
-            fontSize = 12.sp,
-            color = TextoSuave,
-            modifier = Modifier
-                .background(Trilho, RoundedCornerShape(10.dp))
-                .padding(horizontal = 10.dp, vertical = 4.dp)
-        )
+        TextButton(onClick = aoOuvir) {
+            Text("🔊", fontSize = 22.sp)
+        }
     }
 }
-
