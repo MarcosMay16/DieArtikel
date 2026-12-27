@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DieArtikel" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Fundo da abertura do Android igual ao fundo do app -->
+        <item name="android:windowSplashScreenBackground">#F5F7FC</item>
+        <!-- Sem ícone: quem aparece é o logo do Dieter, logo em seguida -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_vazio</item>
+        <item name="android:windowBackground">#F5F7FC</item>
+    </style>
+</resources>
